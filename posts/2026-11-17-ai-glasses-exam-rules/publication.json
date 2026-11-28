@@ -1,7 +1,7 @@
 {
   "url": "https://dop3n.tistory.com/181",
   "published_at": "2026-11-17T22:08:30+09:00",
-  "revised_date_kst": "2026-11-28",
+  "revised_date_kst": "2026-11-29",
   "visibility": "public",
   "snapshot": "Published article content in Markdown, including the revised introduction and 12-row timeline; the supplemental HTML preserves the seven-card layout, hELLO heading override and 640 px maximum on the native body photo, and includes the approved timeline. Preserve the existing native Tistory photo token and representative thumbnail when republishing.",
   "sha256": {
@@ -13,7 +13,7 @@
   "layout_source": "cards-published.html",
   "latest_revision_verification": {
     "confirmed_by": "Dot public-page readback",
-    "date_kst": "2026-11-28",
+    "date_kst": "2026-11-29",
     "change": "G-TELP regular test card 02-1 before Seoul Women’s University and November 26 security notice before the TOEIC row",
     "notice_date": "2026-11-26",
     "exam_cards": 7,
