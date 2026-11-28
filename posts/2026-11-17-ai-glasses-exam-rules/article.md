@@ -35,6 +35,19 @@ url: https://dop3n.tistory.com/181
 
 입실 통제와 기기 제출 안내 후에도 AI 안경 등 AI 스마트기기를 소지하거나 사용한 사실이 확인되면 퇴실 처리하며, 해당 성적은 무효가 되고 4년간 응시가 제한됩니다. 토익스피킹·라이팅은 11월 28일 정기시험부터 감독자가 안경을 확인하고 봉인 씰을 붙입니다. 책상에는 시험센터가 제공하는 메모지와 사인펜, 규정 신분증만 둘 수 있습니다. [토익스피킹·라이팅 공식 공지](https://www.toeicswt.co.kr/news/noticeView.php?noticeCode=10111&currentPage=1) [한국토익위원회 시험관리규정 제14조](https://exam.toeic.co.kr/news/noticeView.php?noticeCode=10050)
 
+### 지텔프 정기시험
+
+**준비물**
+
+지텔프 정기시험은 규정 신분증, 컴퓨터용 수성사인펜, 수정테이프를 직접 준비합니다.
+
+**현장 확인과 착용 제한**
+
+- 감독관이 안경과 수정테이프, 옷 단추를 확인한 뒤 스티커를 붙입니다.
+- 아날로그를 포함한 손목시계와 액세서리는 착용할 수 없습니다.
+
+**출처** [11월 26일 보안 공지](https://introduce.g-telp.co.kr/sub04/board_view.asp?SelType=&SelVal=&board_id=notice&board_idx=57960&curpage=1) · [제595회 정기시험 안내](https://introduce.g-telp.co.kr/sub04/board_view.asp?SelType=&SelVal=&board_id=notice&board_idx=57920&curpage=1)
+
 ### 서울여대 논술고사
 
 서울여대의 2027학년도 논술고사 안내입니다. [서울여대 논술고사 공지](https://admission.swu.ac.kr/bbs/board.php?bo_table=notice&wr_id=29299)
@@ -111,6 +124,7 @@ url: https://dop3n.tistory.com/181
 | 날짜 | 발표·변경 내용 |
 | --- | --- |
 | 2026.11.27 | **교육부 국회 보고** 교육부는 11월 25일 기준 2027학년도 수능 부정행위가 총 474건이며, 이 중 스마트기기 관련 적발은 112건이라고 보고했습니다. 중대한 부정행위에 대한 수능 응시 제한을 최대 10년으로 늘리는 방안도 추진 중입니다. 10년 제한은 아직 시행되지 않았습니다. [연합뉴스 집계 보도](https://www.yna.co.kr/amp/view/AKR20261127043000530) · [연합뉴스 국회 교육위 보도](https://www.yna.co.kr/amp/view/AKR20261127077951001) |
+| 2026.11.26 | **지텔프 정기시험** 지텔프코리아가 안경·수정테이프·옷 단추 점검과 손목시계·액세서리 착용 제한을 공지했습니다. [지텔프코리아 보안 공지](https://introduce.g-telp.co.kr/sub04/board_view.asp?SelType=&SelVal=&board_id=notice&board_idx=57960&curpage=1) |
 | 2026.11.26 | **토익 정기시험** 11월 29일 제584회부터 일반 안경을 검사해 안경테에 스티커를 붙이고, 책상 위 물품을 네 종류로 제한합니다. [한국토익위원회 공지](https://exam.toeic.co.kr/news/noticeView.php?noticeCode=10110) |
 | 2026.11.25 | **인천 임용·수능 시험지** 인천교육청은 11월 28일 중등교사 임용 1차 입실 마감을 **08:20에서 08:10으로** 앞당겼습니다. 교육부는 수능 시험지 보관 기간을 1년에서 5년으로 늘리는 규정 개정을 추진한다고 밝혔습니다. [인천 변경 공고](https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?bbsAllTy=exam&bbsAllView=Y&mi=12237&nttSn=3389550) · [교육부 발표](https://www.korea.kr/news/policyNewsView.do?newsId=148976496) |
 | 2026.11.24 | **고교 기말고사·경비지도사** 교육부는 전국 고교 2학기 기말고사부터 전자기기 수거와 매 교시 안경·복장 점검을 우선 적용한다고 밝혔습니다. 고용노동부는 11월 21일 대책을 처음 적용한 경비지도사 시험에서 전자기기 관련 위반 6건을 적발했다고 발표했습니다. [교육부](https://www.korea.kr/news/policyNewsView.do?newsId=148976387) · [고용노동부](https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20295) |
