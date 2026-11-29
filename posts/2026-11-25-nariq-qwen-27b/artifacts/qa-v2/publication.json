@@ -27,10 +27,25 @@
       "toc_ol_style_attributes_preserved": true,
       "original_body_photo_and_thumbnail_preserved": true,
       "canonical_url_and_original_publication_time_preserved": true
+    },
+    "latest_revision": {
+      "verified_by": "Dot public-page readback",
+      "date_kst": "2026-11-29",
+      "change": "Introduced the three weight precisions before the coding recommendation and removed the later duplicate definition.",
+      "evaluation_link_preserved_at_end_of_second_paragraph": true,
+      "public_tables": 2,
+      "all_table_cells_unchanged": true,
+      "public_toc_links_preserved": 3,
+      "legacy_anchors_preserved": 5,
+      "calibration_anchor_id": "코딩-에이전트의-작업-기록으로-양자화를-보정하는-법",
+      "calibration_anchor_opening_sentence": "개발팀은 원본과 압축 모델에 같은 코드와 오류 메시지를 보여 준 뒤, 답변을 쓰거나 도구를 호출할 때 두 모델이 다음에 어떤 내용을 출력할 가능성이 높은지 비교했습니다.",
+      "body_image_id": "bzAHi6",
+      "representative_image_id": "cyyNjx",
+      "original_published_at_kst": "2026-11-25T20:51:24+09:00"
     }
   },
   "sha256": {
-    "article.md": "2e70b21380e223a900cb420d66f277737ced153a1ff41f77a239e184adeaff24",
+    "article.md": "fa6e75a62f3ecacb9ebd6704e511274def28ac813e0356e42de2da1a35547f7c",
     "assets/post.css": "3ff85c1bb4a45fb5d573917c6e252b672d388c858d3344accf225bab64a24c06",
     "assets/nariq-memory.png": "333f21d3fb8148b732cd99c17fbe2d904850582817b44c8328aadfdafc2cb5c2",
     "assets/nariq-hugging-face-cover.jpg": "ff3d00fb12b70009c4c2081637bbd7cc226bbff2a2d57703ccef673713fa72ad"
@@ -45,5 +60,6 @@
     ],
     "placement": "representative image only",
     "verified_on_published_page": true
-  }
+  },
+  "revised_date_kst": "2026-11-29"
 }
