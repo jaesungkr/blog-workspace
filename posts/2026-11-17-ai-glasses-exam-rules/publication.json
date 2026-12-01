@@ -1,17 +1,31 @@
 {
   "url": "https://dop3n.tistory.com/181",
   "published_at": "2026-11-17T22:08:30+09:00",
-  "revised_date_kst": "2026-11-29",
+  "revised_date_kst": "2026-12-01",
   "visibility": "public",
-  "snapshot": "Published article content in Markdown, including the revised introduction and 12-row timeline; the supplemental HTML preserves the seven-card layout, hELLO heading override and 640 px maximum on the native body photo, and includes the approved timeline. Preserve the existing native Tistory photo token and representative thumbnail when republishing.",
+  "snapshot": "Published article content in Markdown, including the revised introduction and 13-row timeline; the supplemental HTML preserves the eight-card layout, hELLO heading override and 640 px maximum on the native body photo, and includes the approved timeline. Preserve the existing native Tistory photo token and representative thumbnail when republishing.",
   "sha256": {
-    "article.md": "3ece92c3869cce906824c9c9527696f311e40bcce7452090d3347e1cef351dc8",
+    "article.md": "791a9830ce814e82b6d5f9c269da218877cdf4b6ab1b7e9c43cabffacf966489",
     "assets/exam-smart-glasses.png": "5661756921681ad3677b7dfea7f34e865b7ee2a77fef0799de1fee4da9b1d130",
-    "cards-published.html": "60b67127b8b967ea6cd06ff9cc65c204535d0cc4cca4d95ce994ca2ca4554faf"
+    "cards-published.html": "3addd6d9f07678061882f6260ef9a4ac05049beb4168768d1d2f9ef7d0c92428"
   },
   "representative_image": "assets/exam-smart-glasses.png",
   "layout_source": "cards-published.html",
   "latest_revision_verification": {
+    "confirmed_by": "Dot public-page readback",
+    "date_kst": "2026-12-01",
+    "change": "Gwangju Regional Correctional Headquarters grade 9 written exam card 01-1 before TOEIC, and November 27 notice row before G-TELP",
+    "notice_date": "2026-11-27",
+    "exam_date": "2026-12-19",
+    "exam_cards": 8,
+    "history_rows": 13,
+    "new_card_occurrences": 1,
+    "new_row_occurrences": 1,
+    "editor_original_restored_after_removing_both_insertions": true,
+    "existing_body_image_count": 1,
+    "published_at": "2026-11-17T22:08:30+09:00"
+  },
+  "previous_revision_verification": {
     "confirmed_by": "Dot public-page readback",
     "date_kst": "2026-11-29",
     "change": "G-TELP regular test card 02-1 before Seoul Women’s University and November 26 security notice before the TOEIC row",
@@ -26,18 +40,6 @@
     "og_representative_image_id": "dm3bmU",
     "published_at": "2026-11-17T22:08:30+09:00"
   },
-  "previous_revision_verification": {
-    "confirmed_by": "Dot public-page readback",
-    "date_kst": "2026-11-28",
-    "change": "TOEIC Speaking and Writing notice in the regular TOEIC card",
-    "official_notice_links": 1,
-    "exam_cards": 6,
-    "history_rows": 11,
-    "body_photo_width_px": 640,
-    "representative_image_preserved": true,
-    "og_representative_image_id": "dm3bmU",
-    "published_at": "2026-11-17T22:08:30+09:00"
-  },
   "revision_history": [
     {
       "confirmed_by": "Dot public-page readback",
@@ -48,6 +50,18 @@
       "published_at_display_kst": "2026-11-17 22:08",
       "body_photo_width_px": 640,
       "representative_image_preserved": true
+    },
+    {
+      "confirmed_by": "Dot public-page readback",
+      "date_kst": "2026-11-28",
+      "change": "TOEIC Speaking and Writing notice in the regular TOEIC card",
+      "official_notice_links": 1,
+      "exam_cards": 6,
+      "history_rows": 11,
+      "body_photo_width_px": 640,
+      "representative_image_preserved": true,
+      "og_representative_image_id": "dm3bmU",
+      "published_at": "2026-11-17T22:08:30+09:00"
     }
   ]
 }

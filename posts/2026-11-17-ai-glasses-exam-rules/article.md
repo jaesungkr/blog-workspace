@@ -22,6 +22,19 @@ url: https://dop3n.tistory.com/181
 - **입실 마감**은 11월 28일 오전 8시 10분입니다. 스마트안경 등을 확인하기 위해 마감이 10분 앞당겨졌습니다. 인천의 국립·공립·사립 응시자 모두에게 적용됩니다. [인천교육청 11월 25일 변경 공고](https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?bbsAllTy=exam&bbsAllView=Y&mi=12237&nttSn=3389550)
 - **가져온 전자기기**는 전원을 끄고 1교시 시작 전에 감독관에게 제출합니다. 매 교시 시작 전에는 스마트안경을 가지고 있거나 착용했는지 확인합니다. [11월 20일 응시자 유의사항 PDF](https://www.ice.go.kr/upload/ice/na/bbs_1777/2026/11/d805080018564e09a3351943a3bb70c3.pdf)
 
+### 광주지방교정청 교정직 9급(교도) 경력경쟁채용 필기시험
+
+**시험일과 장소**
+
+2026년 12월 19일 시험장은 **서울 송파구 문정중학교**입니다.
+
+**안경과 필기구**
+
+- **안경을 쓰고 응시하면** 시험 시작 전에 렌즈를 포함한 안경 외관을 점검받습니다. 시험 도중 안경을 새로 쓰려면 먼저 감독관의 확인과 허락을 받아야 합니다.
+- **필기구**는 시험장에서 나눠 주는 것을 사용합니다. 시험 중에는 개인 필기구를 지닐 수 없습니다.
+
+**출처** [광주지방교정청 11월 27일 공고](https://www.moj.go.kr/bbs/moj/186/612700/artclView.do) · [공고문 PDF 2~3쪽](https://www.immigration.go.kr/bbs/moj/186/502463/download.do)
+
 ### 토익 정기시험
 
 11월 29일 제584회부터 책상 위에 둘 수 있는 물건은 다음 네 종류입니다. [한국토익위원회 공지](https://exam.toeic.co.kr/news/noticeView.php?noticeCode=10110) · [정기시험 일정](https://exam.toeic.co.kr/receipt/examSchList.php)
@@ -124,6 +137,7 @@ url: https://dop3n.tistory.com/181
 | 날짜 | 발표·변경 내용 |
 | --- | --- |
 | 2026.11.27 | **교육부 국회 보고** 교육부는 11월 25일 기준 2027학년도 수능 부정행위가 총 474건이며, 이 중 스마트기기 관련 적발은 112건이라고 보고했습니다. 중대한 부정행위에 대한 수능 응시 제한을 최대 10년으로 늘리는 방안도 추진 중입니다. 10년 제한은 아직 시행되지 않았습니다. [연합뉴스 집계 보도](https://www.yna.co.kr/amp/view/AKR20261127043000530) · [연합뉴스 국회 교육위 보도](https://www.yna.co.kr/amp/view/AKR20261127077951001) |
+| 2026.11.27 | **광주지방교정청 교정직 9급 경력경쟁채용** 12월 19일 필기시험의 안경 점검 절차와 시험장 제공 필기구 사용을 안내했습니다. [광주지방교정청 공고](https://www.moj.go.kr/bbs/moj/186/612700/artclView.do) |
 | 2026.11.26 | **지텔프 정기시험** 지텔프코리아가 안경·수정테이프·옷 단추 점검과 손목시계·액세서리 착용 제한을 공지했습니다. [지텔프코리아 보안 공지](https://introduce.g-telp.co.kr/sub04/board_view.asp?SelType=&SelVal=&board_id=notice&board_idx=57960&curpage=1) |
 | 2026.11.26 | **토익 정기시험** 11월 29일 제584회부터 일반 안경을 검사해 안경테에 스티커를 붙이고, 책상 위 물품을 네 종류로 제한합니다. [한국토익위원회 공지](https://exam.toeic.co.kr/news/noticeView.php?noticeCode=10110) |
 | 2026.11.25 | **인천 임용·수능 시험지** 인천교육청은 11월 28일 중등교사 임용 1차 입실 마감을 **08:20에서 08:10으로** 앞당겼습니다. 교육부는 수능 시험지 보관 기간을 1년에서 5년으로 늘리는 규정 개정을 추진한다고 밝혔습니다. [인천 변경 공고](https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?bbsAllTy=exam&bbsAllView=Y&mi=12237&nttSn=3389550) · [교육부 발표](https://www.korea.kr/news/policyNewsView.do?newsId=148976496) |
