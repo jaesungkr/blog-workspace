@@ -12,6 +12,7 @@ import tempfile
 from pathlib import Path
 
 from render_rich_post_v2 import render_outputs
+from skill_session_v2 import check_session
 from rich_post_v2_common import validate_bundle
 
 
@@ -96,6 +97,7 @@ def main() -> int:
         require_final_pass=True,
         require_remote_verification=args.require_second_fetch,
     )
+    before["errors"].extend(check_session(post_dir, "publish"))
     if before["meta"].get("status") != "reviewing":
         before["errors"].append("finalize only a `reviewing` candidate")
     if before["errors"]:

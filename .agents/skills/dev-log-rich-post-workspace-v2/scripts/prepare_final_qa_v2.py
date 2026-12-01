@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from render_rich_post_v2 import render_outputs
+from skill_session_v2 import check_session
 from rich_post_v2_common import (
     SKILL_DIR,
     atomic_write_json,
@@ -31,7 +32,7 @@ def main() -> int:
         return 2
     post_dir = Path(sys.argv[1]).expanduser().resolve()
     result = validate_bundle(post_dir)
-    errors = list(result["errors"])
+    errors = result["errors"] + check_session(post_dir, "qa")
     if result["meta"].get("status") != "reviewing":
         errors.append("prepare final QA while status is `reviewing`")
     if result["article_path"].is_file():

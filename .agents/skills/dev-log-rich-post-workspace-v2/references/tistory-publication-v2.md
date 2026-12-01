@@ -119,6 +119,9 @@ URL, and date. For an existing post, retain its URL/date unless the requested
 change includes those fields. New articles default to public publication now
 unless the author specified another setting.
 
+Immediately before the click, run
+`python3 .agents/skills/dev-log-rich-post-workspace-v2/scripts/skill_session_v2.py check <post-dir> publish`
+in the dedicated article session and require exit 0.
 Under the recorded author approval, click the final publish/save control and
 wait for an observable success state. If the result is ambiguous, inspect the
 post list or resulting URL only to establish whether publication succeeded

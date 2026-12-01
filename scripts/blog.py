@@ -550,6 +550,14 @@ def cmd_render(args: argparse.Namespace) -> int:
         print(f"렌더링 중단: 오류 {errors}개, 경고 {warnings}개")
         return 1
 
+    post_format = scalar(meta, "format")
+    if post_format == "rich-post-v2" or (not post_format and (post_dir / "workflow-v2.json").is_file()):
+        renderer = ROOT / ".agents/skills/dev-log-rich-post-workspace-v2/scripts/render_rich_post_v2.py"
+        return subprocess.run(
+            [sys.executable, str(renderer), str(post_dir), "--require-publish-urls",
+             "--preview-media-source", "remote"], cwd=ROOT, check=False,
+        ).returncode
+
     slug = scalar(meta, "slug")
     output = ROOT / "dist" / f"{slug}.html"
     command = [

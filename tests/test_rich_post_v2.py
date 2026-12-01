@@ -1,11 +1,14 @@
 import binascii
 import hashlib
 import json
+import os
+import shutil
 import struct
 import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 import zlib
 from contextlib import redirect_stdout, redirect_stderr
 from io import StringIO
@@ -27,6 +30,7 @@ from rich_post_v2_common import (
     native_tistory_reference,
 )
 from tistory_media_map_v2 import run_set_url
+import skill_session_v2 as session
 
 
 def png_bytes(width=760, height=480):
@@ -140,6 +144,104 @@ summary: "v2 게이트를 검증합니다."
             encoding="utf-8",
         )
 
+    def article_session(self, stage=None):
+        thread = "test-rich-post:" + self.temp.name
+        env = patch.dict(os.environ, CODEX_THREAD_ID=thread)
+        env.start()
+        self.addCleanup(env.stop)
+        self.addCleanup(shutil.rmtree, ROOT / "work/skill-session-v2" / session.digest(thread.encode()), True)
+        if stage:
+            with redirect_stdout(StringIO()):
+                for name in session.STAGES[stage]:
+                    session.read_source(self.post, name)
+
+    def session_cli(self, script, *args):
+        return subprocess.run([sys.executable, str(SCRIPTS / script), *map(str, args)],
+                              capture_output=True, text=True)
+
+    def test_active_entry_points_stop_without_receipts(self):
+        self.article_session()
+        out = self.post / "out"
+        checks = (
+            ("skill_session_v2.py", "check", self.post, "draft"),
+            ("skill_session_v2.py", "handoff", self.post),
+            ("record_source_pass_v2.py", self.post, "--by", "reviewer"),
+            ("render_rich_post_v2.py", self.post, "--output-dir", out),
+            ("prepare_final_qa_v2.py", self.post),
+            ("tistory_media_map_v2.py", "plan", self.post),
+            ("finalize_rich_post_v2.py", self.post, "--output-dir", out,
+             "--paste-file", out / "paste.txt"),
+            ("skill_session_v2.py", "check", self.post, "publish"),
+        )
+        for script, *args in checks:
+            with self.subTest(script=script, args=args):
+                result = self.session_cli(script, *args)
+                self.assertEqual(1, result.returncode)
+                self.assertIn("missing skill-session evidence", result.stderr)
+                if script == "skill_session_v2.py":
+                    self.assertEqual("", result.stdout)
+        self.assertFalse(out.exists())
+        self.assertFalse((self.post / "artifacts/qa-v2/source-pass.json").exists())
+        self.assertIn("status: reviewing", (self.post / "article.md").read_text())
+
+    def test_skill_read_binds_bytes_path_bundle_and_session(self):
+        self.article_session()
+        for name in session.STAGES["render"]:
+            result = self.session_cli("skill_session_v2.py", "read", self.post, name)
+            self.assertEqual(0, result.returncode, result.stderr)
+            self.assertEqual((ROOT / name).read_text(), result.stdout)
+        self.assertEqual([], session.check_session(self.post, "render"))
+        delivered = self.session_cli("skill_session_v2.py", "handoff", self.post)
+        self.assertEqual(0, delivered.returncode)
+        self.assertEqual((self.post / "article.md").read_text(), delivered.stdout)
+        self.assertTrue(session.check_session(self.post, "publish"))
+        out = self.post / "out"
+        name = session.V2 / "SKILL.md"
+        receipt = session.receipt(session.session_dir(self.post), name)
+        valid = json.loads(receipt.read_text())
+        for field in ("sha256", "path", "bundle", "session"):
+            with self.subTest(field=field):
+                receipt.write_text(json.dumps({**valid, field: "wrong"}))
+                result = self.session_cli("render_rich_post_v2.py", self.post, "--output-dir", out)
+                self.assertEqual(1, result.returncode)
+                self.assertIn(str(name), result.stderr)
+                self.assertFalse(out.exists())
+        receipt.write_text(json.dumps(valid))
+        result = self.session_cli("render_rich_post_v2.py", self.post, "--output-dir", out)
+        self.assertEqual(0, result.returncode, result.stderr)
+        self.assertTrue((out / "v2-test-tistory-fragment.html").is_file())
+        with patch.dict(os.environ, CODEX_THREAD_ID=""):
+            self.assertIn("missing CODEX_THREAD_ID", session.check_session(self.post, "draft")[0])
+        with patch.dict(os.environ, CODEX_THREAD_ID="other-" + self.temp.name):
+            self.assertIn("missing skill-session evidence", session.check_session(self.post, "draft")[0])
+        self.assertIn("different article", session.check_session(self.post.parent, "draft")[0])
+
+    def test_blog_render_routes_a_ready_v2_bundle_through_the_session_gate(self):
+        self.article_session()
+        article = self.post / "article.md"
+        article.write_text(article.read_text().replace(
+            "status: reviewing", "status: ready\npublished_url: \"\"\ntags: [테스트]\nsources: [https://example.com]"
+        ))
+        (self.post / "audit.md").write_text("- [x] 원고 검토 완료\n")
+        (self.post / "artifacts").mkdir()
+        result = subprocess.run([sys.executable, str(ROOT / "scripts/blog.py"), "render", str(article)],
+                                capture_output=True, text=True)
+        self.assertEqual(1, result.returncode)
+        self.assertIn("missing skill-session evidence", result.stderr)
+
+    def test_routed_skills_are_required_before_render(self):
+        self.article_session("publish")
+        self.assertEqual([], session.check_session(self.post, "publish"))
+        self.workflow.update(generated_lead=True, infographic=True)
+        self.write_workflow()
+        errors = session.check_session(self.post, "render")
+        for name in (*session.HERO, *session.INFOGRAPHIC, *session.CREATORS):
+            self.assertIn(str(name), "\n".join(errors))
+        with redirect_stdout(StringIO()):
+            for name in (*session.HERO, *session.INFOGRAPHIC, session.CREATORS[0]):
+                session.read_source(self.post, name)
+        self.assertEqual([], session.check_session(self.post, "publish"))
+
     def test_meditation_thumbnail_stays_outside_the_fragment(self):
         article = self.post / "article.md"
         source = article.read_text().replace("category: Log", "category: Reflections").replace(
@@ -240,6 +342,7 @@ summary: "v2 게이트를 검증합니다."
         self.assertEqual(before, path.read_bytes())
 
     def test_captured_native_block_can_be_bound_and_rendered_through_cli(self):
+        self.article_session("editor")
         item = self.bind_native_fixture()
         native = item["tistory_embed"]
         url = item["tistory_url"]
@@ -359,6 +462,7 @@ summary: "v2 게이트를 검증합니다."
         self.assertTrue(any('native attachment must include nonempty alt' in e for e in errors))
 
     def test_cli_can_repair_selected_native_alt_but_keeps_other_errors(self):
+        self.article_session("editor")
         item = self.bind_native_fixture()
         path = self.post / "media.json"
         manifest = json.loads(path.read_text(encoding="utf-8"))
@@ -466,6 +570,7 @@ summary: "v2 게이트를 검증합니다."
         )
 
     def test_source_pass_is_bound_and_article_edit_invalidates_it(self):
+        self.article_session("handoff")
         completed = subprocess.run(
             [
                 sys.executable,

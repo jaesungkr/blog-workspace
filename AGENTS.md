@@ -49,6 +49,47 @@ framework that belongs on this blog.
   completed bundle, push it to `origin/master`, and verify the remote commit
   unless the user explicitly requests local-only work or the push is blocked.
 
+## Dedicated Codex session for active v2 articles
+
+Start a Codex session in this checkout for one article. Read the tracked v2
+orchestrator first. For a new article use its v2 initializer to scaffold the
+bundle, then bind the session immediately. For revisions bind the existing
+bundle before editing. Use the following from the repository root:
+
+```bash
+v2=.agents/skills/dev-log-rich-post-workspace-v2
+post=posts/YYYY-MM-DD-slug
+python3 "$v2/scripts/skill_session_v2.py" read "$post" "$v2/SKILL.md"
+python3 "$v2/scripts/skill_session_v2.py" check "$post" draft
+```
+
+The check lists missing document paths. Run `read "$post" <path>` for each
+one and read the complete output in this session, continuing any truncated
+output from the actual file. Rerun the check until it exits 0 before writing
+the brief or prose. Read each subsequent specialist and routed reference
+before doing its work. When an infographic is routed, read its selected creator
+and independent validator. The `diagram-design/SKILL.md` argument resolves
+under the Codex skills directory. Independent reviewers retain their own roles.
+
+For draft handoff (including chat), use
+`python3 "$v2/scripts/skill_session_v2.py" handoff "$post"`; this emits
+`article.md` only after the source-stage reads pass. Use `check "$post" render`
+before local previews, `editor` before entering the Tistory editor, `qa` before
+final browser QA and `publish` immediately before the approved publish click.
+Pause on failure.
+The coordinating assistant returns the work to the article session for these
+checks. The article-specific author approval and existing QA gates still apply.
+
+Receipts in ignored `work/skill-session-v2/` bind the Codex thread, bundle,
+canonical document paths and SHA-256 of the bytes shown. The helper relies
+on the runtime's `CODEX_THREAD_ID`. A new session must read the files again.
+The v2 source recorder, renderer, editor queue and finalizer enforce the
+relevant checks in code. Chat replies, direct filesystem edits and browser
+clicks depend on following this entry procedure. Anyone controlling the
+local files or environment can forge a receipt, and displaying a file does
+not establish comprehension or independent review. Generic archive checks
+remain available without an active writing session.
+
 ## Repository model
 
 - One post lives in `posts/YYYY-MM-DD-slug/`.
@@ -68,7 +109,8 @@ framework that belongs on this blog.
 ## Useful commands
 
 ```bash
-python3 scripts/blog.py new my-post --title "제목" --category Log --subcategory "개발 · 디지털"
+python3 .agents/skills/dev-log-rich-post-workspace-v2/scripts/init_bundle_v2.py my-post \
+  --title "제목" --category Log --subcategory "개발 · 디지털"
 python3 scripts/blog.py check posts/YYYY-MM-DD-my-post
 python3 scripts/blog.py check --all
 python3 scripts/blog.py render posts/YYYY-MM-DD-my-post

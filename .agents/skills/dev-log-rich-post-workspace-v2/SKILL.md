@@ -31,6 +31,12 @@ This is the repository's default complete-post workflow when selected by
 for this workflow; keep the global implicit-invocation policy unchanged. Do
 not silently migrate an existing `format: rich-post` bundle.
 
+Follow the article-session read and check commands in the repository
+`AGENTS.md`. Read the draft inputs before writing. Check `handoff` before
+sharing prose, `render` before a preview, `editor` before editor access, and
+`publish` before the authorized public action. A recorded skill read never
+grants publication approval.
+
 ## Preserve the canonical article format
 
 Always render publication HTML with this skill's `render_rich_post_v2.py` and

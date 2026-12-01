@@ -8,6 +8,7 @@ import json
 import sys
 from pathlib import Path
 
+from skill_session_v2 import check_session
 from rich_post_v2_common import (
     atomic_write_json,
     is_tistory_media_url,
@@ -148,6 +149,7 @@ def main() -> int:
 
     post_dir = Path(args.post_dir).resolve()
     result = validate_bundle(post_dir)
+    result["errors"].extend(check_session(post_dir, "editor"))
     if result["article_path"].is_file():
         validate_source_pass(post_dir, result["article_path"], result["errors"])
     if args.command == "set-embed":

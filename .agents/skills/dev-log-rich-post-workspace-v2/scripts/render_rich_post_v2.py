@@ -14,6 +14,7 @@ import unicodedata
 from pathlib import Path
 from typing import Any
 
+from skill_session_v2 import check_session
 from rich_post_v2_common import (
     REPO_ROOT,
     SKILL_DIR,
@@ -479,6 +480,8 @@ def main() -> int:
     result = validate_bundle(
         Path(args.post_dir), require_publish_urls=args.require_publish_urls
     )
+    stage = "publish" if result["require_publish_urls"] else "render"
+    result["errors"].extend(check_session(result["post_dir"], stage))
     for warning in result["warnings"]:
         print(f"WARNING: {warning}", file=sys.stderr)
     if result["errors"]:

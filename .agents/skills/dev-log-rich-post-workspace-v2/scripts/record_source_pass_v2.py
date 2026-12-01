@@ -9,6 +9,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from skill_session_v2 import check_session
 from rich_post_v2_common import (
     ANY_DIRECTIVE_RE,
     DIRECTIVE_RE,
@@ -53,7 +54,7 @@ def main() -> int:
         print("ERROR: --by must name the actual source reviewer", file=sys.stderr)
         return 1
 
-    errors: list[str] = []
+    errors = check_session(post_dir, "handoff")
     article_path = post_dir / "article.md"
     brief_path = post_dir / "brief.md"
     evidence_path = post_dir / "evidence.md"
