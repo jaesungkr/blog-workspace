@@ -10,8 +10,8 @@
     "source_taxonomy": "Trends > AI 뉴스 · 테크 · 산업",
     "mapping_note": "Existing live category matching approved topic; source taxonomy unchanged."
   },
-  "published_at": "2026-11-08T23:56+09:00",
-  "publication_time_precision": "minute, as displayed by the Tistory post list",
+  "published_at": "2026-11-08T23:56:12+09:00",
+  "publication_time_precision": "second, confirmed on the public page by Dot",
   "archive_recovered_on": "2026-11-10",
   "original_publication_confirmed_by": "Matching Tistory management-list title, article URL, and publication time recorded at publication.",
   "source_article_sha256": "3d96c35dde6f97f1d2017a75a6b946507ae11a64283f6bc5854956f27ec43b31",
@@ -19,6 +19,28 @@
   "submitted_or_revised_fragment_sha256": "02f7630b84afb2419ef0bad5628f13645fa9f36a77c3e27b2cc1510f38d9d1b7",
   "public_sanitized_fragment_sha256": "e5ade17506e99de17a3a1e41d50cc9b00c00f810bf6817e7168a38545ae5e93a",
   "latest_revision": {
+    "date_kst": "2026-12-01",
+    "scope": "Korail reservation correction in four locations",
+    "confirmed_by": "Dot public-page readback",
+    "published_rail_booking_anecdote_preserved": true,
+    "korail_removed_from_current_linked_services_examples": true,
+    "correction_links": [
+      "https://www.khan.co.kr/article/202611121711011",
+      "https://www.etnews.com/20261123000347",
+      "https://smart.letskorail.com/ebizmk/notice/detail.do?bbrdId=000000000032&ptwtSqno=1904"
+    ],
+    "body_image_count": 3,
+    "og_image_unchanged": true,
+    "published_at": "2026-11-08T23:56:12+09:00",
+    "editor_html_restored_byte_for_byte_by_reversing_four_edits": true,
+    "archive_kind": "Text synchronized to the published correction in the existing sanitized HTML archive",
+    "files": {
+      "article.md": "c792ab82ab2bf1694a9a74fd83d9f8f1aa835ec73369dd188cc947fc2877d2c5",
+      "delivery/saved-editor-sanitized.html": "44c9908f2375c7c9c099ed12fa8e5238209a27a0d1a08208dee12f088aaa7bc1"
+    }
+  },
+  "postpublication_visual_qa": "Not repeated for archive recovery.",
+  "previous_recorded_revision": {
     "representative_image": {
       "source_page": "https://pickle.com/press-kit",
       "source_url": "https://pickle.com/press-kit-files/pickle-characters-group.png",
@@ -35,6 +57,5 @@
     "body_text_preserved": true,
     "body_html_normalized_by_editor": true,
     "recorded_at": "2026-11-08T15:17:24.638599+00:00"
-  },
-  "postpublication_visual_qa": "Not repeated for archive recovery."
+  }
 }
