@@ -1,17 +1,47 @@
 {
   "url": "https://dop3n.tistory.com/181",
   "published_at": "2026-11-17T22:08:30+09:00",
-  "revised_date_kst": "2026-12-01",
+  "revised_date_kst": "2026-12-02",
   "visibility": "public",
-  "snapshot": "Published article content in Markdown, including the revised introduction and 13-row timeline; the supplemental HTML preserves the eight-card layout, hELLO heading override and 640 px maximum on the native body photo, and includes the approved timeline. Preserve the existing native Tistory photo token and representative thumbnail when republishing.",
+  "snapshot": "Published title and article text in Markdown. The supplemental HTML preserves the eight exam cards, hELLO heading override, 640 px body-photo styling and 14-row timeline. The native photo token stays in the Tistory editor.",
   "sha256": {
-    "article.md": "791a9830ce814e82b6d5f9c269da218877cdf4b6ab1b7e9c43cabffacf966489",
+    "article.md": "6bb45fee316d412aaf9ef7b676e704f10d269d46bc3fb39947bcd5d307762a29",
     "assets/exam-smart-glasses.png": "5661756921681ad3677b7dfea7f34e865b7ee2a77fef0799de1fee4da9b1d130",
-    "cards-published.html": "3addd6d9f07678061882f6260ef9a4ac05049beb4168768d1d2f9ef7d0c92428"
+    "cards-published.html": "87838f7d6ac4c525bb5a77a8cd10ebeec2fbc7a21ec6ff657afb0bcb933eab6f"
   },
   "representative_image": "assets/exam-smart-glasses.png",
   "layout_source": "cards-published.html",
   "latest_revision_verification": {
+    "confirmed_by": "Dot editor and public-page readback",
+    "date_kst": "2026-12-02",
+    "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
+    "change": "Revised the title and opening, dated the first TOEIC application and Incheon exam, and identified the December 13 TOEIC session and December 19 Gwangju exam. Distinguished the November 25 count of 112 smart-device cases out of 474 total from the November 20 announcement of 111 electronic-device cases. Added the November 30 subcommittee vote on the proposed ten-year suspension.",
+    "checked_date_kst": "2026-12-02",
+    "published_at": "2026-11-17T22:08:30+09:00",
+    "original_entry_slug_preserved": true,
+    "exam_cards": 8,
+    "history_rows": 14,
+    "new_row_date": "2026-11-30",
+    "new_row_occurrences": 1,
+    "november_30_report_links": 2,
+    "body_photo_width_px": 640,
+    "body_photo_id": "bo8qDA",
+    "representative_image_preserved": true,
+    "og_representative_image_id": "dm3bmU",
+    "guarded_body_replacements": 11,
+    "editor_readback_matched": true,
+    "inverse_patch_restored_original": true,
+    "source_verification": {
+      "skill": "dev-log-rich-post-workspace-v2",
+      "independent_reviewer": "Codex source_review",
+      "source_result": "pass",
+      "handoff_sha256": "1b8a7d38e7d4c2c204da98d88e1e1792857db54d67cf0c11c7b3753013eac47f",
+      "reviewed_article_content_sha256": "4ac93f5682071e29348fad326a4701b1f73eb4ca33154447f00d5a9afd3007d0",
+      "published_and_reviewed_markdown_body_sha256": "e35b491d4fd54c0e767d912d369204361f2a66921b9eeb60e5e499133ce8d467",
+      "note": "The archived Markdown uses the existing published frontmatter. Its title and body match the reviewed handoff. The HTML is the reviewed supplemental layout; the editor retained its native tag and attribute serialization."
+    }
+  },
+  "previous_revision_verification": {
     "confirmed_by": "Dot public-page readback",
     "date_kst": "2026-12-01",
     "change": "Gwangju Regional Correctional Headquarters grade 9 written exam card 01-1 before TOEIC, and November 27 notice row before G-TELP",
@@ -23,21 +53,6 @@
     "new_row_occurrences": 1,
     "editor_original_restored_after_removing_both_insertions": true,
     "existing_body_image_count": 1,
-    "published_at": "2026-11-17T22:08:30+09:00"
-  },
-  "previous_revision_verification": {
-    "confirmed_by": "Dot public-page readback",
-    "date_kst": "2026-11-29",
-    "change": "G-TELP regular test card 02-1 before Seoul Women’s University and November 26 security notice before the TOEIC row",
-    "notice_date": "2026-11-26",
-    "exam_cards": 7,
-    "history_rows": 12,
-    "new_row_occurrences": 1,
-    "new_card_official_links": 2,
-    "body_photo_width_px": 640,
-    "body_photo_id": "bo8qDA",
-    "representative_image_preserved": true,
-    "og_representative_image_id": "dm3bmU",
     "published_at": "2026-11-17T22:08:30+09:00"
   },
   "revision_history": [
@@ -59,6 +74,21 @@
       "exam_cards": 6,
       "history_rows": 11,
       "body_photo_width_px": 640,
+      "representative_image_preserved": true,
+      "og_representative_image_id": "dm3bmU",
+      "published_at": "2026-11-17T22:08:30+09:00"
+    },
+    {
+      "confirmed_by": "Dot public-page readback",
+      "date_kst": "2026-11-29",
+      "change": "G-TELP regular test card 02-1 before Seoul Women’s University and November 26 security notice before the TOEIC row",
+      "notice_date": "2026-11-26",
+      "exam_cards": 7,
+      "history_rows": 12,
+      "new_row_occurrences": 1,
+      "new_card_official_links": 2,
+      "body_photo_width_px": 640,
+      "body_photo_id": "bo8qDA",
       "representative_image_preserved": true,
       "og_representative_image_id": "dm3bmU",
       "published_at": "2026-11-17T22:08:30+09:00"
