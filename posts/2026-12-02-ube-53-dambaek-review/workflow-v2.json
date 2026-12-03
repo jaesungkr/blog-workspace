@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "standard-rich",
+  "scope": "complete",
+  "primary_reader": "카페에서 보라색 우베 메뉴를 보고 재료와 유래가 궁금해진 독자",
+  "direct_capture": false,
+  "gif": false,
+  "generated_lead": false,
+  "infographic": false,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": false,
+  "include_768": false,
+  "second_remote_fetch": false,
+  "decision_note": "2026-12-02 승인된 53번 글의 정식 v2 전환. 원래 제목·본문의 여섯 지정 구간 외 문구와 표 셀·링크를 보존한다. 본문 사진은 첫 표와 1절 사이에 그대로 두며, 대표 이미지의 별도 첨부 선택을 유지한다. 기존 첨부를 재사용한다.",
+  "publication_mode": "codex-browser"
+}

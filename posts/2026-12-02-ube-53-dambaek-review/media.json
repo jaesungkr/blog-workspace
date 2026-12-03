@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "lead_id": "original-figure",
+  "items": [
+    {
+      "id": "original-figure",
+      "kind": "image",
+      "origin": "user_supplied",
+      "role": "lead",
+      "status": "captured",
+      "claim_ids": [
+        "C01"
+      ],
+      "placement": "도입부 첫 요약 표 다음, 1절 제목 앞",
+      "rights": "게시물 소유자가 동일한 53번 본문 첨부의 계속 사용을 승인함.",
+      "publish_path": "assets/ube-history-nutrition-culture-hero-v2.png",
+      "width": 1672,
+      "height": 941,
+      "display_width": 679,
+      "sha256": "f140eca438946f8055da0558d54c3a56a4708d7b1c15c5354d145273d809fcf6",
+      "processing": [],
+      "redactions": [],
+      "alt": "보라색 우베 라떼와 으깬 우베, 단면이 보이는 우베가 한 사진에 담겨 있다.",
+      "caption": "잘라 본 우베, 으깬 우베, 우베 라떼."
+    }
+  ]
+}

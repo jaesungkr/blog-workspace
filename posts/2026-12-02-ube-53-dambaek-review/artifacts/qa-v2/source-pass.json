@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "result": "pass",
+  "checked_at": "2026-12-03T05:28:05.216820Z",
+  "checked_by": "Codex source_review",
+  "article_content_sha256": "57b0278d4c1069a073ba1906495cb5636cdfbe45d52544a1e6c3063755cac1aa",
+  "brief_sha256": "c5a7a1a9515c13ca6538e91369ab7c5de8f6ae175866f069e27a008ef4e6c720",
+  "evidence_sha256": "f2c607d9d4b21ff753b0548cfd489b6483e9c0b21f8139d9d3210f806f9b59a0",
+  "note": "기발행 53번 형식 전환과 승인 여섯 문구 보존. Dot의 로그인 편집기 관찰 및 독립 로컬 원고 대조. 원래 7개 강조, 8개 소제목, 무병합 4개 표, 8개 목록 항목, 외부 링크 5곳, 첫 표 뒤 사진 위치 보존. 기존 사실 전체의 재검증이나 이미지·페이지 시각 검수는 포함하지 않음."
+}
