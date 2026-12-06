@@ -1,17 +1,52 @@
 {
   "url": "https://dop3n.tistory.com/181",
   "published_at": "2026-11-17T22:08:30+09:00",
-  "revised_date_kst": "2026-12-02",
+  "revised_date_kst": "2026-12-06",
   "visibility": "public",
-  "snapshot": "Published title and article text in Markdown. The supplemental HTML preserves the eight exam cards, hELLO heading override, 640 px body-photo styling and 14-row timeline. The native photo token stays in the Tistory editor.",
+  "snapshot": "Published title and text in Markdown. The supplemental HTML preserves the nine exam cards, hELLO heading override, 640 px body-photo styling and 15-row timeline. The native photo token stays in the Tistory editor.",
   "sha256": {
-    "article.md": "6bb45fee316d412aaf9ef7b676e704f10d269d46bc3fb39947bcd5d307762a29",
+    "article.md": "8cd5b1f7811e70bf87b26d6a1a8994a458ed2d73369b7055ad769982b5f5b180",
     "assets/exam-smart-glasses.png": "5661756921681ad3677b7dfea7f34e865b7ee2a77fef0799de1fee4da9b1d130",
-    "cards-published.html": "87838f7d6ac4c525bb5a77a8cd10ebeec2fbc7a21ec6ff657afb0bcb933eab6f"
+    "cards-published.html": "aff7b90cd4a46039b34ec2bb4e14ada5fccbd2c1c1bd005533cfc7aaf65f7c68"
   },
   "representative_image": "assets/exam-smart-glasses.png",
   "layout_source": "cards-published.html",
   "latest_revision_verification": {
+    "confirmed_by": "Dot authenticated editor readback and reloaded public page",
+    "date_kst": "2026-12-06",
+    "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
+    "published_at": "2026-11-17T22:08:30+09:00",
+    "change": "Added a university finals navigation link, scoped the verification dates, inserted one card for the two December 4 school notices and prepended one December 4 timeline row.",
+    "notice_date": "2026-12-04",
+    "school_notices_checked_date_kst": "2026-12-06",
+    "other_guidance_checked_date_kst": "2026-12-02",
+    "exam_cards": 9,
+    "history_rows": 15,
+    "new_row_date": "2026-12-04",
+    "new_row_occurrences": 1,
+    "new_card_occurrences": 1,
+    "new_card_anchor": "대학-2학기-기말고사",
+    "new_card_official_links": 2,
+    "body_photo_id": "bo8qDA",
+    "og_representative_image_id": "dm3bmU",
+    "guarded_body_replacements": 4,
+    "native_editor_chars_before": 37857,
+    "native_editor_chars_after": 39646,
+    "editor_readback_matched": true,
+    "inverse_patch_restored_original": true,
+    "source_verification": {
+      "skill": "dev-log-rich-post-workspace-v2",
+      "prose_polish": "Dambaek v0.3.0",
+      "independent_reviewer": "Codex source_review",
+      "source_result": "pass",
+      "handoff_sha256": "58b3210426f4c423fd12d8a7ee21d81ee84df47c81c437f198e9ce6eca89dc91",
+      "reviewed_article_content_sha256": "d5cc8eb97133fc167e3eaca90a218bb7692c64ec66fb5da729ff6b1e2ae5f022",
+      "published_and_reviewed_markdown_body_sha256": "7bb31d43e712a5ff78b8b8ec624d0c555f39a2fa36c890f50b710404adae9234",
+      "editor_patch_sha256": "a53c1abfb0a035d2defe4fda3925981ef09986945842417360969ad0ce35c49e",
+      "note": "The title and body match the reviewed source. The supplemental HTML uses its existing table markup. In the native editor the December 4 row was inserted after the line-separated table header and tbody boundary, before the November 30 row."
+    }
+  },
+  "previous_revision_verification": {
     "confirmed_by": "Dot editor and public-page readback",
     "date_kst": "2026-12-02",
     "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
@@ -40,20 +75,6 @@
       "published_and_reviewed_markdown_body_sha256": "e35b491d4fd54c0e767d912d369204361f2a66921b9eeb60e5e499133ce8d467",
       "note": "The archived Markdown uses the existing published frontmatter. Its title and body match the reviewed handoff. The HTML is the reviewed supplemental layout; the editor retained its native tag and attribute serialization."
     }
-  },
-  "previous_revision_verification": {
-    "confirmed_by": "Dot public-page readback",
-    "date_kst": "2026-12-01",
-    "change": "Gwangju Regional Correctional Headquarters grade 9 written exam card 01-1 before TOEIC, and November 27 notice row before G-TELP",
-    "notice_date": "2026-11-27",
-    "exam_date": "2026-12-19",
-    "exam_cards": 8,
-    "history_rows": 13,
-    "new_card_occurrences": 1,
-    "new_row_occurrences": 1,
-    "editor_original_restored_after_removing_both_insertions": true,
-    "existing_body_image_count": 1,
-    "published_at": "2026-11-17T22:08:30+09:00"
   },
   "revision_history": [
     {
@@ -91,6 +112,20 @@
       "body_photo_id": "bo8qDA",
       "representative_image_preserved": true,
       "og_representative_image_id": "dm3bmU",
+      "published_at": "2026-11-17T22:08:30+09:00"
+    },
+    {
+      "confirmed_by": "Dot public-page readback",
+      "date_kst": "2026-12-01",
+      "change": "Gwangju Regional Correctional Headquarters grade 9 written exam card 01-1 before TOEIC, and November 27 notice row before G-TELP",
+      "notice_date": "2026-11-27",
+      "exam_date": "2026-12-19",
+      "exam_cards": 8,
+      "history_rows": 13,
+      "new_card_occurrences": 1,
+      "new_row_occurrences": 1,
+      "editor_original_restored_after_removing_both_insertions": true,
+      "existing_body_image_count": 1,
       "published_at": "2026-11-17T22:08:30+09:00"
     }
   ]
