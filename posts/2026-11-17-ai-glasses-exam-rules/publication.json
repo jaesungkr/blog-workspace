@@ -3,15 +3,48 @@
   "published_at": "2026-11-17T22:08:30+09:00",
   "revised_date_kst": "2026-12-06",
   "visibility": "public",
-  "snapshot": "Published title and text in Markdown. The supplemental HTML preserves the nine exam cards, hELLO heading override, 640 px body-photo styling and 15-row timeline. The native photo token stays in the Tistory editor.",
+  "snapshot": "Published title and text in Markdown. The supplemental HTML preserves the ten exam cards, hELLO heading override, 640 px body-photo styling and 16-row timeline. The native photo token stays in the Tistory editor.",
   "sha256": {
-    "article.md": "8cd5b1f7811e70bf87b26d6a1a8994a458ed2d73369b7055ad769982b5f5b180",
+    "article.md": "177dc8448779b9765eae9a3a39e82a6f6078aad8ca6f035a482e8f16407f541f",
     "assets/exam-smart-glasses.png": "5661756921681ad3677b7dfea7f34e865b7ee2a77fef0799de1fee4da9b1d130",
-    "cards-published.html": "aff7b90cd4a46039b34ec2bb4e14ada5fccbd2c1c1bd005533cfc7aaf65f7c68"
+    "cards-published.html": "1af2a8c748cbc6e35e17770868a1633dec99b6a0bbd43dc7cb3eefc856191ef8"
   },
   "representative_image": "assets/exam-smart-glasses.png",
   "layout_source": "cards-published.html",
   "latest_revision_verification": {
+    "confirmed_by": "Dot authenticated editor readback and fresh public-page DOM",
+    "date_kst": "2026-12-06",
+    "archive_verified_at_utc": "2026-12-06T14:46:49+00:00",
+    "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
+    "published_at": "2026-11-17T22:08:30+09:00",
+    "change": "Inserted the 2027 bar exam navigation link, exam card and November 30 Ministry of Justice notice row immediately after the December 4 university finals row.",
+    "notice_date": "2026-11-30",
+    "exam_cards": 10,
+    "history_rows": 16,
+    "new_row_date": "2026-11-30",
+    "new_row_occurrences": 1,
+    "new_card_occurrences": 1,
+    "new_card_anchor": "제16회-변호사시험",
+    "new_intro_link_occurrences": 1,
+    "new_card_official_links": 2,
+    "body_photo_id": "bo8qDA",
+    "og_representative_image_id": "dm3bmU",
+    "guarded_body_insertions": 3,
+    "editor_readback_matched": true,
+    "inverse_patch_restored_original": true,
+    "source_verification": {
+      "skill": "dev-log-rich-post-workspace-v2",
+      "prose_polish": "Dambaek v0.3.0",
+      "independent_reviewer": "Codex source_review",
+      "source_result": "pass",
+      "handoff_sha256": "64be9594f5e5ab108ec5cbf7a50049e6608157d0bebc74a681715f3e7fa876b5",
+      "reviewed_article_content_sha256": "464f5badd396134eff83a39a529ca5af808f13383701b3f6eed443bbe79a7077",
+      "published_and_reviewed_markdown_body_sha256": "26ac529405cf550125d676ccc7885920fc88a83d58b32a7faef485c950f27d9b",
+      "editor_patch_sha256": "238ec174659b3cca4dcc2d27dcfe027333438522cc580feaf824f065fde24e24",
+      "note": "Archived title and body match the reviewed source. The supplemental layout reproduces the three verified insertions using the archive’s existing HTML serialization."
+    }
+  },
+  "previous_revision_verification": {
     "confirmed_by": "Dot authenticated editor readback and reloaded public page",
     "date_kst": "2026-12-06",
     "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
@@ -44,36 +77,6 @@
       "published_and_reviewed_markdown_body_sha256": "7bb31d43e712a5ff78b8b8ec624d0c555f39a2fa36c890f50b710404adae9234",
       "editor_patch_sha256": "a53c1abfb0a035d2defe4fda3925981ef09986945842417360969ad0ce35c49e",
       "note": "The title and body match the reviewed source. The supplemental HTML uses its existing table markup. In the native editor the December 4 row was inserted after the line-separated table header and tbody boundary, before the November 30 row."
-    }
-  },
-  "previous_revision_verification": {
-    "confirmed_by": "Dot editor and public-page readback",
-    "date_kst": "2026-12-02",
-    "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
-    "change": "Revised the title and opening, dated the first TOEIC application and Incheon exam, and identified the December 13 TOEIC session and December 19 Gwangju exam. Distinguished the November 25 count of 112 smart-device cases out of 474 total from the November 20 announcement of 111 electronic-device cases. Added the November 30 subcommittee vote on the proposed ten-year suspension.",
-    "checked_date_kst": "2026-12-02",
-    "published_at": "2026-11-17T22:08:30+09:00",
-    "original_entry_slug_preserved": true,
-    "exam_cards": 8,
-    "history_rows": 14,
-    "new_row_date": "2026-11-30",
-    "new_row_occurrences": 1,
-    "november_30_report_links": 2,
-    "body_photo_width_px": 640,
-    "body_photo_id": "bo8qDA",
-    "representative_image_preserved": true,
-    "og_representative_image_id": "dm3bmU",
-    "guarded_body_replacements": 11,
-    "editor_readback_matched": true,
-    "inverse_patch_restored_original": true,
-    "source_verification": {
-      "skill": "dev-log-rich-post-workspace-v2",
-      "independent_reviewer": "Codex source_review",
-      "source_result": "pass",
-      "handoff_sha256": "1b8a7d38e7d4c2c204da98d88e1e1792857db54d67cf0c11c7b3753013eac47f",
-      "reviewed_article_content_sha256": "4ac93f5682071e29348fad326a4701b1f73eb4ca33154447f00d5a9afd3007d0",
-      "published_and_reviewed_markdown_body_sha256": "e35b491d4fd54c0e767d912d369204361f2a66921b9eeb60e5e499133ce8d467",
-      "note": "The archived Markdown uses the existing published frontmatter. Its title and body match the reviewed handoff. The HTML is the reviewed supplemental layout; the editor retained its native tag and attribute serialization."
     }
   },
   "revision_history": [
@@ -127,6 +130,36 @@
       "editor_original_restored_after_removing_both_insertions": true,
       "existing_body_image_count": 1,
       "published_at": "2026-11-17T22:08:30+09:00"
+    },
+    {
+      "confirmed_by": "Dot editor and public-page readback",
+      "date_kst": "2026-12-02",
+      "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
+      "change": "Revised the title and opening, dated the first TOEIC application and Incheon exam, and identified the December 13 TOEIC session and December 19 Gwangju exam. Distinguished the November 25 count of 112 smart-device cases out of 474 total from the November 20 announcement of 111 electronic-device cases. Added the November 30 subcommittee vote on the proposed ten-year suspension.",
+      "checked_date_kst": "2026-12-02",
+      "published_at": "2026-11-17T22:08:30+09:00",
+      "original_entry_slug_preserved": true,
+      "exam_cards": 8,
+      "history_rows": 14,
+      "new_row_date": "2026-11-30",
+      "new_row_occurrences": 1,
+      "november_30_report_links": 2,
+      "body_photo_width_px": 640,
+      "body_photo_id": "bo8qDA",
+      "representative_image_preserved": true,
+      "og_representative_image_id": "dm3bmU",
+      "guarded_body_replacements": 11,
+      "editor_readback_matched": true,
+      "inverse_patch_restored_original": true,
+      "source_verification": {
+        "skill": "dev-log-rich-post-workspace-v2",
+        "independent_reviewer": "Codex source_review",
+        "source_result": "pass",
+        "handoff_sha256": "1b8a7d38e7d4c2c204da98d88e1e1792857db54d67cf0c11c7b3753013eac47f",
+        "reviewed_article_content_sha256": "4ac93f5682071e29348fad326a4701b1f73eb4ca33154447f00d5a9afd3007d0",
+        "published_and_reviewed_markdown_body_sha256": "e35b491d4fd54c0e767d912d369204361f2a66921b9eeb60e5e499133ce8d467",
+        "note": "The archived Markdown uses the existing published frontmatter. Its title and body match the reviewed handoff. The HTML is the reviewed supplemental layout; the editor retained its native tag and attribute serialization."
+      }
     }
   ]
 }
