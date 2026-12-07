@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "lead_id": "lead",
+  "items": [
+    {
+      "id": "lead",
+      "kind": "image",
+      "origin": "generated",
+      "role": "lead",
+      "source_url": "",
+      "claim_ids": [
+        "C01"
+      ],
+      "actor": "OpenAI ImageGen",
+      "raw_path": "assets/egg-coated-tofu.png",
+      "publish_path": "assets/egg-coated-tofu.png",
+      "width": 1672,
+      "height": 941,
+      "display_width": 916,
+      "placement": "after:opening",
+      "alt": "달걀물을 입혀 부친 두부의 흰 단면과 반으로 자른 삶은 달걀이 한 접시에 담겨 있습니다.",
+      "caption": "한 접시에 담은 달걀과 두부. AI로 만든 예시 이미지입니다.",
+      "rights": "Original AI-generated editorial illustration for dev.log.",
+      "processing": [],
+      "redactions": [],
+      "sha256": "04acb07aad56afb1980727bc4cbd2b6c90f9a923f15e3f534ebc157689875da1",
+      "status": "validated"
+    }
+  ]
+}

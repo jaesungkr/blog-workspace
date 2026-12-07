@@ -1,0 +1,10 @@
+{
+  "post_id": 190,
+  "scope": "12월 3일 최종 검토본의 공개 발행",
+  "source": "작성자의 글별 게시 승인을 전달한 Dot 세션",
+  "approved_article_file_sha256": "7933a9e0045843c2a327f75a9286deae0db0729ba8fbe633d325c85f23c82a00",
+  "release_source_pass_sha256": "0dfb9bb8c37b724ee32698f90203d98c69016490e89276b30e3642d60611c587",
+  "uploaded_media_sha256": {
+    "lead": "04acb07aad56afb1980727bc4cbd2b6c90f9a923f15e3f534ebc157689875da1"
+  }
+}
