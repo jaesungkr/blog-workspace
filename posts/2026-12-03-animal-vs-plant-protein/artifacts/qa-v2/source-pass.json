@@ -1,10 +1,10 @@
 {
   "version": 2,
   "result": "pass",
-  "checked_at": "2026-12-07T09:57:47.946548Z",
+  "checked_at": "2026-12-07T10:52:03.025073Z",
   "checked_by": "/root/whey_review",
-  "article_content_sha256": "bca8780dbc3c75b17622a9b29dd4af298257b7512a67d80e0ef311e89f245180",
+  "article_content_sha256": "527e0183d1899da62628fb9b782bceb6e3165ad2fb9f10bf4b1712080fd48ec9",
   "brief_sha256": "69180f0e2a22facdb2f5dde49df0dfb55a4bba02f1914fa3325a55932f628b1b",
   "evidence_sha256": "a3f043010aaf225a67871bfd1b573f891bc9d30acc9a8775f4aec9d0a0c02b0a",
-  "note": "Full comparison revised in a separate review checkout. Independent source review only."
+  "note": "Approved powder comparison table and one sentence; editor handoff pending public confirmation."
 }

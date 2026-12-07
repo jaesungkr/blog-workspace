@@ -1,13 +1,13 @@
 {
   "post_id": 190,
-  "scope": "기존 190번 글의 승인된 전문을 제자리에서 업데이트",
+  "scope": "기존 190번 글의 원재료 설명 문단 한 곳을 승인된 원료 비교표와 혼합 원료 설명 한 문장으로 교체",
   "source": "인증된 작성자 채팅 메시지",
-  "instruction": "응 업데이트해줘",
-  "approved_at": "2026-12-07T19:17:57+09:00",
+  "instruction": "응 반영해줘",
+  "approved_at": "2026-12-07T19:49:52+09:00",
   "target_blog": "dop3n.tistory.com",
-  "approved_article_file_sha256": "c617128572b4e09273f4e059b5a80d11db7b8f562890d2ff6f15fb1e38c7e478",
-  "reviewed_markdown_sha256": "5d292c663d3d5e74a6c8484babdd21a2ea3acef98f27b77be8ebfbd9721dd3bd",
-  "release_source_pass_sha256": "18fe79a9d2c68fc9dcfe37334e1cf9c3589340e6113a02fc928844cda9cb1eb6",
+  "approved_article_file_sha256": "9782fe52a2ec8a9c12b49cbfbd7545cd84d33150212d1752a943f9e98e35dafd",
+  "reviewed_markdown_sha256": "cf74e6a745ba31da82d2910dcaac44d8e585fdbf9e8a1d83087627c140585cf4",
+  "release_source_pass_sha256": "1b76ebd41e0161a12d2d725bd13e7f87eb908b74043e3277e339c278060ed475",
   "uploaded_media_sha256": {
     "lead": "76f0c1d283e5cd266ecc02076ec03b8c01dd1ee4a752f12d8732234735002a0a"
   }

@@ -62,7 +62,15 @@ Hevia-Larraín 연구팀은 평소 식물성 식품만 먹던 젊은 남성 19�
 
 식사로 모자란 양을 분말로 보충하려면 먼저 영양정보에서 ‘1회 제공량’과 ‘단백질’을 구분하세요. 가령 ‘분말 30g, 단백질 20g’이면 한 번에 먹는 단백질은 20g입니다. 이 분말이 20회분에 2만 원이라면 단백질 20g당 1,000원입니다. 유청 분말과 완두 분말의 계량스푼이 달라도 같은 단백질량에 드는 값으로 비교할 수 있습니다.
 
-다음은 원재료명입니다. **농축유청(WPC)과 분리유청(WPI)**은 유청에서 단백질을 얼마나 농축했는지로 구분합니다. 분리유청은 보통 유당과 지방을 더 걸러냅니다. **가수분해유청(WPH)**은 단백질을 짧은 조각으로 나눈 원료로, 농축유청과 분리유청 모두 가수분해할 수 있습니다. 원재료명에 ‘가수분해 분리유청’과 ‘분리유청’이 나란히 적혀 있으면 둘을 섞은 분말입니다. 건조 원료의 단백질 비율과 향료 등을 섞은 완제품의 1회 단백질량은 따로 읽어야 합니다. [농축유청 규격](https://adpi.org/ingredient-resources/whey-protein-concentrate/) · [분리유청 규격](https://adpi.org/ingredient-resources/whey-protein-isolate/) · [가수분해유청 정의](https://adpi.org/ingredient-resources/whey-protein-hydrolysates-definition/)
+| 출처 | 원재료명 | 무엇이 다른가요? |
+|---|---|---|
+| 동물성 · 우유 | [농축유청단백질(WPC)](https://adpi.org/ingredient-resources/whey-protein-concentrate/) | 유청에서 단백질을 농축한 원료입니다. 유당과 지방이 일부 남습니다. |
+| 동물성 · 우유 | [분리유청단백질(WPI)](https://adpi.org/ingredient-resources/whey-protein-isolate/) | WPC보다 단백질 비율이 높고 유당은 대체로 적습니다. 무유당 여부는 제품 표시를 확인하세요. |
+| 동물성 · 우유 | [가수분해유청단백질(WPH)](https://adpi.org/ingredient-resources/whey-protein-hydrolysates-definition/) | 단백질을 짧은 조각으로 나누는 가공을 뜻합니다. WPC와 WPI 모두 가수분해할 수 있습니다. |
+| 식물성 · 대두 | [대두단백질](https://doi.org/10.1017/S0007114517000125) | 두부를 만드는 콩에서 얻습니다. ‘분리대두단백질’은 콩에서 단백질을 따로 분리한 원료입니다. |
+| 식물성 · 완두 | [완두단백질](https://pubmed.ncbi.nlm.nih.gov/30167963/) | 완두콩에서 얻습니다. 원재료명에 ‘농축완두단백질’이나 ‘분리완두단백질’로 적히기도 합니다. |
+
+원재료명에 ‘가수분해 분리유청’과 ‘분리유청’이 함께 적혀 있다면 두 원료를 섞은 분말입니다.
 
 마지막으로 자신에게 불편했던 성분을 확인하세요. 가수분해유청에도 우유 속 당분인 유당이 남을 수 있습니다. 유당을 잘 소화하지 못한다면 유당 함량이나 ‘무유당’ 표시를 보고, 우유 단백질 알레르기가 있다면 무유당이어도 유청이 든 제품은 피해야 합니다. 유청이든 완두든 맛을 낸 분말을 먹고 가스가 찼다면 소르비톨 같은 감미료도 살펴볼 만합니다. 이런 당알코올에 민감한 사람도 있습니다. [유당 소화와 증상](https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes) · [우유 단백질 알레르기](https://allergy.org.au/patients/food-allergy/cows-milk-dairy-allergy) · [당알코올과 가스](https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/eating-diet-nutrition)
 

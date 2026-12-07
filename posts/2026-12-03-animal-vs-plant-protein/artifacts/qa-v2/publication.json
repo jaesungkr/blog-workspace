@@ -5,16 +5,16 @@
   "published_url": "https://dop3n.tistory.com/entry/%EB%8F%99%EB%AC%BC%EC%84%B1-%EB%8B%A8%EB%B0%B1%EC%A7%88-vs-%EC%8B%9D%EB%AC%BC%EC%84%B1-%EB%8B%A8%EB%B0%B1%EC%A7%88-%ED%95%9C-%EB%81%BC-%EC%8B%9D%EC%82%AC%EC%99%80-%EB%B3%B4%EC%B6%A9%EC%A0%9C-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95",
   "published_at": "2026-12-07T17:40:49+09:00",
   "public_category": "생활·기록/음식·장보기",
-  "modified_at": "2026-12-07T19:30:26+09:00",
+  "modified_at": "2026-12-07T19:55:23+09:00",
   "first_publication": {
     "commit": "3cb5e04d949ebe4523c4f58265c6a01545f89c06",
     "publication_record": "artifacts/qa-v2/publication.json"
   },
-  "archived_article_file_sha256": "1501519b359e91f01377242fbc0ac17e9e653799be5168a5fed105ee5df2f23a",
+  "archived_article_file_sha256": "f4e36d0068881205088eb1bec7dc4858e9855dd16724eafb14cdbc30707f1216",
   "archive_fragment": {
     "path": "artifacts/archive-fragment.html",
-    "sha256": "75bdc3936ad549fde9ac9db07d14d170f847dac19b60689ce628ffb46793ad9d",
-    "scope": "Previous archive prefix with repository-local credited JPEG, exact editor patch, and original closing article tag."
+    "sha256": "e2b4391d53b6da121f9a3eddc89809dee915c27106ac06187228688417e14135",
+    "scope": "Previous archive HTML with one ingredient paragraph replaced by the exact submitted table fragment. The credited photograph retains its repository-local path."
   },
   "media": {
     "lead": {
@@ -37,23 +37,27 @@
     "open_graph_cover_retained": true,
     "body_photo_loaded": true,
     "photo_credit_present": true,
-    "section_headings": 5,
-    "working_table_of_contents_links": 5,
-    "tables": 1,
-    "brand_recommendations": false
+    "tables": 2,
+    "powder_table_rows": 5,
+    "powder_table_columns": 3,
+    "linked_ingredient_cells": 5,
+    "body_photo_natural_width_px": 1000,
+    "original_publication_time_retained": true
   },
-  "previous_revision": "58b7d42543dc8f1dbee255033ea3d08dfefc01a3",
+  "previous_revision": "e11357e4cb539e7a07bfd0aaa2ceccae9d0a37ef",
   "approved_markdown": {
     "path": "artifacts/approved-publication.md",
-    "sha256": "5d292c663d3d5e74a6c8484babdd21a2ea3acef98f27b77be8ebfbd9721dd3bd"
+    "sha256": "cf74e6a745ba31da82d2910dcaac44d8e585fdbf9e8a1d83087627c140585cf4"
   },
-  "approved_source_file_sha256": "c617128572b4e09273f4e059b5a80d11db7b8f562890d2ff6f15fb1e38c7e478",
+  "approved_source_file_sha256": "9782fe52a2ec8a9c12b49cbfbd7545cd84d33150212d1752a943f9e98e35dafd",
   "submitted_patch": {
-    "path": "artifacts/submitted-toc-and-body.html",
-    "sha256": "06f03c78a334f4dbceb336e32734d5e6079ee27f2985e0c31d59ced2927804c1",
-    "bytes": 15836,
-    "editor_copyback_verified_by": "Dot"
+    "path": "artifacts/submitted-powder-table.html",
+    "sha256": "4b71a8cf2086b08205e704bae75cfb47784eec30cd0dd7e73e382ed5dd7dc47c",
+    "bytes": 2288,
+    "editor_copyback_verified_by": "Dot",
+    "replaced_paragraph_sha256": "5136af621e6b8e748dc8353f79958de658cf8c723c28eeb96a4f42c44562a1a2",
+    "replaced_paragraph_count": 1
   },
-  "source_pass_record_sha256": "18fe79a9d2c68fc9dcfe37334e1cf9c3589340e6113a02fc928844cda9cb1eb6",
-  "approval_record_sha256": "f054b0657fe42dd39dc43b99e63673dc41c70ed633beb0e0526c90aa65df15ef"
+  "source_pass_record_sha256": "1b76ebd41e0161a12d2d725bd13e7f87eb908b74043e3277e339c278060ed475",
+  "approval_record_sha256": "17bb9201e00949a3973f65386879b8b6e3f55736ffd7df2ca3804be2dc846069"
 }
