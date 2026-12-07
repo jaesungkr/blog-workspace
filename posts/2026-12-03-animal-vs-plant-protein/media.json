@@ -5,26 +5,28 @@
     {
       "id": "lead",
       "kind": "image",
-      "origin": "generated",
+      "origin": "official",
       "role": "lead",
-      "source_url": "",
+      "source_url": "https://www.flickr.com/photos/koreanet/4556150815/",
       "claim_ids": [
         "C01"
       ],
-      "actor": "OpenAI ImageGen",
-      "raw_path": "assets/egg-coated-tofu.png",
-      "publish_path": "assets/egg-coated-tofu.png",
-      "width": 1672,
-      "height": 941,
+      "actor": "Korea.net / Korean Culture and Information Service",
+      "raw_path": "assets/kocis-fried-dubu-with-egg.jpg",
+      "publish_path": "assets/kocis-fried-dubu-with-egg.jpg",
+      "width": 1000,
+      "height": 790,
       "display_width": 916,
       "placement": "after:opening",
-      "alt": "달걀물을 입혀 부친 두부의 흰 단면과 반으로 자른 삶은 달걀이 한 접시에 담겨 있습니다.",
-      "caption": "한 접시에 담은 달걀과 두부. AI로 만든 예시 이미지입니다.",
-      "rights": "Original AI-generated editorial illustration for dev.log.",
+      "alt": "흰 접시에 노릇하게 부친 네모난 두부가 담겨 있습니다.",
+      "caption": "달걀을 입혀 부친 두부. 사진: 코리아넷·해외문화홍보원, 〈Fried dubu with egg〉, CC BY-SA 2.0. 원본 그대로 사용.",
+      "rights": "CC BY-SA 2.0 Generic. 코리아넷·해외문화홍보원 촬영. 원본 그대로 사용.",
       "processing": [],
       "redactions": [],
-      "sha256": "04acb07aad56afb1980727bc4cbd2b6c90f9a923f15e3f534ebc157689875da1",
-      "status": "validated"
+      "sha256": "76f0c1d283e5cd266ecc02076ec03b8c01dd1ee4a752f12d8732234735002a0a",
+      "status": "validated",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "commons_url": "https://commons.wikimedia.org/wiki/File:KOCIS_Fried_dubu_with_egg_(4556150815).jpg"
     }
   ]
 }

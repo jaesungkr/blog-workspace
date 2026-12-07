@@ -8,7 +8,7 @@ status: published
 format: rich-post-v2
 tags: [동물성 단백질, 식물성 단백질, 유청 단백질, 대두 단백질, 근력운동]
 summary: "달걀과 두부를 실제 먹는 분량으로 비교하고, 보충제 표시와 근력운동 연구에서 단백질 원료에 따라 달라지는 점을 살펴봅니다."
-hero_image: "assets/egg-coated-tofu.png"
+hero_image: "assets/kocis-fried-dubu-with-egg.jpg"
 published_url: "https://dop3n.tistory.com/entry/%EB%8F%99%EB%AC%BC%EC%84%B1-%EB%8B%A8%EB%B0%B1%EC%A7%88-vs-%EC%8B%9D%EB%AC%BC%EC%84%B1-%EB%8B%A8%EB%B0%B1%EC%A7%88-%ED%95%9C-%EB%81%BC-%EC%8B%9D%EC%82%AC%EC%99%80-%EB%B3%B4%EC%B6%A9%EC%A0%9C-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95"
 sources:
   - https://www.healthlinkbc.ca/healthlinkbc-files/protein-and-your-health
@@ -74,6 +74,6 @@ sources:
 
 얼굴이나 몸통에 경증~중등도 여드름이 있는 젊은 남성 49명을 대상으로 유청 보충제를 비교한 시험이 있습니다. 한쪽은 매일 유청 30g과 유청 없는 보충제를, 다른 쪽은 유청 없는 보충제만 먹었습니다. 참가자를 무작위로 나누고 참가자와 평가자 모두 누가 어느 쪽인지 모르게 한 이중맹검 시험입니다. 6개월 동안 여드름 개수와 심한 정도가 얼마나 달라졌는지 비교한 결과, 유청을 먹은 쪽이 대조군보다 나쁘지 않았습니다. 이미 여드름이 있는 소수의 남성을 대상으로 했으므로, 여드름이 없던 사람에게 새로 생길 위험은 이 시험으로 알 수 없습니다. [Sompochpruetikul 등, 2024](https://pubmed.ncbi.nlm.nih.gov/38291989/)
 
-우유를 자주 마시는 사람에게서 여드름이 더 흔했다는 관찰 연구도 있습니다. 이는 평소 우유를 얼마나 마셨는지 조사한 결과여서 치즈·요거트나 유청 분말에도 같은 영향이 있는지까지 설명해 주지는 않습니다. 인슐린이나 인슐린유사성장인자(IGF-1) 같은 호르몬이 관여할 수 있다는 설명도 섭취 후 몸속 반응에 관한 가설입니다. 이 가설로 분말 자체의 IGF-1 함량이나 개인에게 여드름이 생길지를 알 수는 없습니다. [식이와 여드름 연구 검토](https://pubmed.ncbi.nlm.nih.gov/35373155/) · [미국피부과학회의 우유·유제품 설명](https://www.aad.org/public/diseases/acne/causes/diet)
+9~15세 여학생을 대상으로 한 식습관 조사에서는 우유를 자주 마신 쪽에서 여드름이 더 흔했습니다. 이 결과를 치즈나 요거트, 유청 분말에 그대로 적용하기는 어렵습니다. 인슐린이나 인슐린유사성장인자(IGF-1) 같은 호르몬이 관여할 수 있다는 설명도 섭취 후 몸속 반응에 관한 가설입니다. 이 가설로 분말 자체의 IGF-1 함량이나 개인에게 여드름이 생길지를 알 수는 없습니다. [여학생 우유 섭취 조사](https://escholarship.org/uc/item/77b9s0z8) · [식이와 여드름 연구 검토](https://pubmed.ncbi.nlm.nih.gov/35373155/) · [미국피부과학회의 우유·유제품 설명](https://www.aad.org/public/diseases/acne/causes/diet)
 
 미국피부과학회는 2024년 지침에서 여드름 치료를 위해 식단 변경을 권할 근거가 부족하다고 판단했습니다. 특정 보충제를 먹을 때마다 여드름이 심해진다면 제품명과 먹기 시작한 시기, 피부가 달라진 시기를 기록해 진료 때 알려 주세요. [2024년 공식 지침 안내](https://www.aad.org/news/updated-guidelines-acne-management)

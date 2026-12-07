@@ -5,13 +5,13 @@
   "primary_reader": "두 종류의 단백질 이름이 낯설고 식사 또는 분말을 비교해 보고 싶은 성인",
   "direct_capture": false,
   "gif": false,
-  "generated_lead": true,
+  "generated_lead": false,
   "infographic": false,
   "complex_layout": false,
   "high_risk_remote_media": false,
   "include_390": false,
   "include_768": false,
   "second_remote_fetch": false,
-  "decision_note": "검토본의 달걀과 두부를 함께 먹는 서론을 대표 이미지로 옮긴 로컬 발행 후보. 본문 문장·표·출처는 승인 원본과 동일.",
+  "decision_note": "달걀을 입혀 부친 두부를 담은 코리아넷·해외문화홍보원 사진을 서론 뒤와 대표 이미지에 사용했다.",
   "publication_mode": "codex-browser"
 }

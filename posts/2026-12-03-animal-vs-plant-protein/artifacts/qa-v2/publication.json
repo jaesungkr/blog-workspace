@@ -5,39 +5,38 @@
   "published_url": "https://dop3n.tistory.com/entry/%EB%8F%99%EB%AC%BC%EC%84%B1-%EB%8B%A8%EB%B0%B1%EC%A7%88-vs-%EC%8B%9D%EB%AC%BC%EC%84%B1-%EB%8B%A8%EB%B0%B1%EC%A7%88-%ED%95%9C-%EB%81%BC-%EC%8B%9D%EC%82%AC%EC%99%80-%EB%B3%B4%EC%B6%A9%EC%A0%9C-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95",
   "published_at": "2026-12-07T17:40:49+09:00",
   "public_category": "생활·기록/음식·장보기",
-  "confirmed_by": "Dot, Tistory editor and newly opened public article",
-  "approved_article_file_sha256": "7933a9e0045843c2a327f75a9286deae0db0729ba8fbe633d325c85f23c82a00",
-  "frozen_article_file_sha256": "c344d82cd0d7bfb223f937c75c316011a1d8f504d175a84cd7e4d0475e43d174",
-  "archived_article_file_sha256": "9f45c76c3210b3120b46ea627f322bbb0846ee9a7fc54e516717b646c489248a",
-  "approval_record_sha256": "9a2ed6674e10300a2eebffcc55d6ed65db528f6140160c10f24c244f8dbc9c71",
-  "source_pass_record_sha256": "0dfb9bb8c37b724ee32698f90203d98c69016490e89276b30e3642d60611c587",
-  "submitted_fragment_sha256": "fd6f550237ee32c6cba45d4bb5b6efc58d4b78da765cd7f539c14dc1e3de1256",
-  "submitted_fragment_bytes": 24175,
+  "modified_at": "2026-12-07T18:05:50+09:00",
+  "first_publication": {
+    "commit": "3cb5e04d949ebe4523c4f58265c6a01545f89c06",
+    "publication_record": "artifacts/qa-v2/publication.json",
+    "approval_and_source_pass": "The author approval and source pass in this folder are historical records of the first publication."
+  },
+  "archived_article_file_sha256": "f3b13981d1ed285a842d0344a1f30688ea666c26ff16ffb488fb2fa5630158cf",
   "archive_fragment": {
     "path": "artifacts/archive-fragment.html",
-    "sha256": "82eef304d4b0e55d32b95ebff3c34e23af6ebc0536320584948f01ddd703a5fc",
-    "difference": "Only the signed native image block was replaced with a relative reference to the archived PNG. The exact submitted fragment is retained privately."
+    "sha256": "1c76e0625978d09c9f8e37133b585933abe0875c0f543e026a76d0f9c136321f",
+    "scope": "Public archive of the revised content. The native attachment is represented by a relative reference to the original JPEG. An exact revised editor submission was not supplied."
   },
   "media": {
     "lead": {
-      "path": "assets/egg-coated-tofu.png",
-      "sha256": "04acb07aad56afb1980727bc4cbd2b6c90f9a923f15e3f534ebc157689875da1",
-      "bytes": 2968916,
+      "path": "assets/kocis-fried-dubu-with-egg.jpg",
+      "bytes": 276811,
       "dimensions": [
-        1672,
-        941
+        1000,
+        790
       ],
+      "sha256": "76f0c1d283e5cd266ecc02076ec03b8c01dd1ee4a752f12d8732234735002a0a",
+      "sha1": "dc3efd35f8bd2909e769c0c51d53371763cc6c69",
       "body_placement": "after the introduction, before the TOC",
-      "representative_image": true,
-      "original_cdn_bytes_verified_before_publication_by": "Dot"
+      "representative_image": "The same photograph was separately attached as the representative image."
     }
   },
   "live_browser_observations": {
     "observer": "Dot",
+    "body_image_loaded_width": 1000,
     "open_graph_image_reference": true,
-    "body_image_loaded_width": 1280,
+    "section_headings": 4,
     "tables": 2,
-    "external_links": 20
-  },
-  "qa_scope": "Independent source, hero and native-fragment checks passed. Light/dark previews were checked locally at 360 and 1280 CSS px. The article session could not resolve the CDN host for the formal remote final-page gate. Dot independently downloaded the full original and verified its SHA-256 before publishing."
+    "source_and_license_links_present": true
+  }
 }
