@@ -1,10 +1,14 @@
 {
   "post_id": 190,
-  "scope": "12월 3일 최종 검토본의 공개 발행",
-  "source": "작성자의 글별 게시 승인을 전달한 Dot 세션",
-  "approved_article_file_sha256": "7933a9e0045843c2a327f75a9286deae0db0729ba8fbe633d325c85f23c82a00",
-  "release_source_pass_sha256": "0dfb9bb8c37b724ee32698f90203d98c69016490e89276b30e3642d60611c587",
+  "scope": "기존 190번 글의 승인된 전문을 제자리에서 업데이트",
+  "source": "인증된 작성자 채팅 메시지",
+  "instruction": "응 업데이트해줘",
+  "approved_at": "2026-12-07T19:17:57+09:00",
+  "target_blog": "dop3n.tistory.com",
+  "approved_article_file_sha256": "c617128572b4e09273f4e059b5a80d11db7b8f562890d2ff6f15fb1e38c7e478",
+  "reviewed_markdown_sha256": "5d292c663d3d5e74a6c8484babdd21a2ea3acef98f27b77be8ebfbd9721dd3bd",
+  "release_source_pass_sha256": "18fe79a9d2c68fc9dcfe37334e1cf9c3589340e6113a02fc928844cda9cb1eb6",
   "uploaded_media_sha256": {
-    "lead": "04acb07aad56afb1980727bc4cbd2b6c90f9a923f15e3f534ebc157689875da1"
+    "lead": "76f0c1d283e5cd266ecc02076ec03b8c01dd1ee4a752f12d8732234735002a0a"
   }
 }

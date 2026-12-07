@@ -1,0 +1,5 @@
+@media (max-width: 735px) {
+  .devlog-rich [aria-labelledby="달걀-두-개-대신-두부를-부친다면"] .rich-table-wrap table {
+    min-width: 0;
+  }
+}

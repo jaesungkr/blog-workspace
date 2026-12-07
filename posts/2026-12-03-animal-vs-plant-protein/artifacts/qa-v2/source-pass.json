@@ -1,10 +1,10 @@
 {
   "version": 2,
   "result": "pass",
-  "checked_at": "2026-12-07T08:24:12.961206Z",
-  "checked_by": "Codex independent reviewer /root/revised_source",
-  "article_content_sha256": "4ea1ccc2a3160dae6a8ca46c35695c5bfd8844f781ad9d1ace39bac6511a9498",
-  "brief_sha256": "9d149cb9d50609b64b2f83d633f02c074ddf1cce2edad96bbb9d61edbbd49c63",
-  "evidence_sha256": "299f2bba773f5910ad1ba6222614db69e8064fc9a39cff8268ad870212e1a904",
-  "note": "2026-12-07 이미지 지시문과 경로를 제외하면 12월 3일 승인본 11101바이트가 그대로 보존됨. AI 예시 캡션과 이미지 확인."
+  "checked_at": "2026-12-07T09:57:47.946548Z",
+  "checked_by": "/root/whey_review",
+  "article_content_sha256": "bca8780dbc3c75b17622a9b29dd4af298257b7512a67d80e0ef311e89f245180",
+  "brief_sha256": "69180f0e2a22facdb2f5dde49df0dfb55a4bba02f1914fa3325a55932f628b1b",
+  "evidence_sha256": "a3f043010aaf225a67871bfd1b573f891bc9d30acc9a8775f4aec9d0a0c02b0a",
+  "note": "Full comparison revised in a separate review checkout. Independent source review only."
 }
