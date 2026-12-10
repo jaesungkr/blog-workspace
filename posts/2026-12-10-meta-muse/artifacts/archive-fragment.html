@@ -1,0 +1,470 @@
+<style>
+.devlog-rich,
+.devlog-rich * {
+  box-sizing: border-box;
+}
+
+/* v2: source-frozen article surface validated by one final light/dark gate. */
+.devlog-rich {
+  --rich-canvas: 980px;
+  --rich-reading: 760px;
+  --rich-surface: #ffffff;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #1d1d1f;
+  --rich-body: #333333;
+  --rich-muted: #636366;
+  --rich-link: #0066cc;
+  --rich-border: #e0e0e0;
+  --rich-alt: #f5f5f7;
+  --rich-code-bg: #f0f0f0;
+  --rich-code-text: #333333;
+  --rich-pre-bg: #f6f6f6;
+  width: min(100%, var(--rich-canvas));
+  margin: 0 auto;
+  background: var(--rich-surface);
+  color: var(--rich-text);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  line-height: 1.47;
+}
+
+/* hELLO 스킨의 다크모드(html.dark) 대응 */
+.dark .devlog-rich {
+  --rich-surface: #1e1f21;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #f5f5f7;
+  --rich-body: #d1d1d6;
+  --rich-muted: #a1a1aa;
+  --rich-link: #66b3ff;
+  --rich-border: #3a3a3c;
+  --rich-alt: #2a2b2e;
+  --rich-code-bg: #333438;
+  --rich-code-text: #f5f5f7;
+  --rich-pre-bg: #252629;
+}
+
+.devlog-rich a {
+  color: var(--rich-link);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.devlog-rich a:hover {
+  text-decoration: underline;
+}
+
+/* Native benchmark figures retain readable labels in both publication themes. */
+.devlog-rich__benchmark {
+  width: min(100%, var(--rich-reading));
+  margin: 32px auto;
+  padding: 24px 20px;
+  border: 1px solid var(--rich-border);
+  border-radius: 14px;
+  background: var(--rich-surface);
+  color: var(--rich-body);
+}
+.devlog-rich__benchmark-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--rich-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.devlog-rich__benchmark-axis,
+.devlog-rich__benchmark-cost {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--rich-muted);
+}
+.devlog-rich__benchmark-group { margin: 24px 0; }
+.devlog-rich__benchmark-group-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.devlog-rich__benchmark-row { margin: 0 0 16px; }
+.devlog-rich__benchmark-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.devlog-rich__benchmark-label strong { flex-shrink: 0; }
+.devlog-rich__benchmark-track {
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--rich-border);
+}
+.devlog-rich__benchmark-track > span { display: block; height: 100%; }
+.devlog-rich__benchmark-track .is-sol { background: #c18a20; }
+.devlog-rich__benchmark-track .is-opus { background: #426be0; }
+.devlog-rich__benchmark-track .is-astra { background: #9365cf; }
+.devlog-rich__benchmark-track .is-neutral { background: #85858e; }
+.devlog-rich__benchmark > .devlog-rich__caption { margin-bottom: 0; }
+
+.devlog-rich__section {
+  padding: 56px 32px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__section.is-alt {
+  background: var(--rich-alt);
+}
+
+.devlog-rich__section.is-intro {
+  padding-top: 72px;
+  padding-bottom: 48px;
+}
+
+.devlog-rich__section.is-toc {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.devlog-rich__section > p,
+.devlog-rich__section > h2,
+.devlog-rich__section > h3,
+.devlog-rich__section > h4,
+.devlog-rich__section > ul,
+.devlog-rich__section > ol,
+.devlog-rich__section > blockquote,
+.devlog-rich__section > .rich-table-wrap,
+.devlog-rich__toc {
+  width: min(100%, var(--rich-reading));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Markdown conversion puts a margin directly on <pre>. Override only code
+   blocks so their left and right edges follow the reading column in Tistory. */
+.devlog-rich__section > pre {
+  width: min(100%, var(--rich-reading)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.devlog-rich__section > h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--rich-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  word-break: keep-all;
+  scroll-margin-top: 24px;
+}
+
+.devlog-rich__section > h3,
+.devlog-rich__section > h4 {
+  color: var(--rich-text);
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.devlog-rich__section > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+  color: var(--rich-body);
+  font-size: 17px;
+  letter-spacing: -0.018em;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.devlog-rich__section > ul,
+.devlog-rich__section > ol {
+  color: var(--rich-body);
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+/* Tistory skins often reset list markers globally. Restore them inside the
+   rich fragment so Markdown bullets remain visible after HTML paste. */
+.devlog-rich__section > ul {
+  list-style: disc outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ol,
+.devlog-rich__toc ol {
+  list-style: decimal outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ul > li,
+.devlog-rich__section > ol > li,
+.devlog-rich__toc li {
+  display: list-item !important;
+}
+
+.devlog-rich__section > ul > li + li,
+.devlog-rich__section > ol > li + li {
+  margin-top: 0.4em !important;
+}
+
+.devlog-rich__section > ul + p,
+.devlog-rich__section > ol + p {
+  margin-top: 1.15em !important;
+}
+
+.devlog-rich :not(pre) > code {
+  background: var(--rich-code-bg);
+  color: var(--rich-code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Markdown blockquotes are neutral quote/input boxes. No prompt labels are added. */
+.devlog-rich .devlog-rich__section > blockquote {
+  box-sizing: border-box !important;
+  width: min(100%, var(--rich-reading)) !important;
+  max-width: 100% !important;
+  margin: 24px auto !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--rich-border) !important;
+  border-left: 3px solid var(--rich-link) !important;
+  border-radius: 12px !important;
+  background: var(--rich-pre-bg) !important;
+  color: var(--rich-body) !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 735px) {
+  .devlog-rich .devlog-rich__section > blockquote {
+    padding: 16px !important;
+  }
+}
+
+.devlog-rich__toc {
+  padding: 24px 26px;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__toc-title {
+  margin: 0 0 12px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.devlog-rich__toc ol {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.devlog-rich__figure {
+  width: min(100%, var(--rich-media-width, 916px));
+  margin: 36px auto;
+}
+
+.devlog-rich__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: clip;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__media-scroll {
+  width: 100%;
+}
+.devlog-rich__native-image.devlog-rich__image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.devlog-rich__native-image figure.imageblock {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  transform: none !important;
+}
+.devlog-rich__native-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__poster {
+  display: none;
+}
+
+.devlog-rich__caption {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.devlog-rich__credit {
+  white-space: normal;
+}
+
+.devlog-rich .rich-table-wrap {
+  margin-top: 28px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.devlog-rich .rich-table-wrap table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: var(--rich-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.devlog-rich .rich-table-wrap th,
+.devlog-rich .rich-table-wrap td {
+  padding: 11px 13px;
+  border: 1px solid var(--rich-border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+}
+
+.devlog-rich .rich-table-wrap th {
+  background: var(--rich-alt);
+  color: var(--rich-text);
+  font-weight: 700;
+}
+
+.devlog-rich pre {
+  max-width: var(--rich-reading);
+  overflow-x: auto;
+  background: var(--rich-pre-bg);
+  color: var(--rich-body);
+}
+
+/* Tistory/Markdown inline styles must not pin the article to light colors. */
+.dark .devlog-rich a[style] {
+  color: var(--rich-link) !important;
+}
+
+.dark .devlog-rich :not(pre) > code[style] {
+  background: var(--rich-code-bg) !important;
+  color: var(--rich-code-text) !important;
+}
+
+.dark .devlog-rich pre[style] {
+  background: var(--rich-pre-bg) !important;
+  border-color: var(--rich-border) !important;
+  color: var(--rich-body) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devlog-rich__motion {
+    display: none;
+  }
+
+  .devlog-rich__poster {
+    display: block;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .devlog-rich__section,
+  .devlog-rich__section.is-intro {
+    padding: 48px 20px;
+  }
+
+  .devlog-rich__section.is-toc {
+    padding: 28px 20px 40px;
+  }
+
+  .devlog-rich__section > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .devlog-rich__toc {
+    padding: 20px;
+  }
+
+  .devlog-rich__figure {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__media-scroll {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__image {
+    width: var(--rich-mobile-scroll-width, 720px);
+    max-width: none;
+  }
+}
+
+</style>
+<article class="devlog-rich">
+<section class="devlog-rich__section is-intro">
+<p>안녕하세요. dev.log입니다.</p>
+<p>요즘 AI 개인 비서 <a href="https://dop3n.tistory.com/174" style="color:#1a73e8;text-decoration:none;" target="_blank">피클</a>이 한창 인기입니다. 한 사용자는 피클에 정비소로 전화해 자동차 점검 날짜를 잡아 달라고 부탁했고, 예약 확인 문자를 받았습니다. <a href="https://maily.so/insightlog/posts/3jrkl2jnz51" style="color:#1a73e8;text-decoration:none;" target="_blank">정비 예약을 맡긴 사용자의 기록</a></p>
+<p>인스타그램과 페이스북을 운영하는 메타도 <strong>메타 뮤즈(Meta Muse)</strong>라는 개인 비서 앱을 내놨습니다. Gmail을 연결한 뮤즈에는 메일 답장 초안을 부탁할 수 있습니다. 구글 캘린더를 연결하면 약속 시간을 옮기는 일도 맡길 수 있습니다. <a href="https://about.fb.com/ko/news/2026/09/introducing-muse-the-worlds-first-personal-ai-agent-built-for-everyone/" style="color:#1a73e8;text-decoration:none;" target="_blank">메타의 뮤즈 소개</a></p>
+</section>
+<section class="devlog-rich__section is-toc">
+<nav class="devlog-rich__toc" aria-label="글 목차"><p class="devlog-rich__toc-title">목차</p><ol>
+<li><a href="#답장-초안과-발송-권한">답장 초안과 발송 권한</a></li>
+<li><a href="#아이디어-탭의-요청-예시">아이디어 탭의 요청 예시</a></li>
+<li><a href="#꾸준히-챙길-목표와-피드에-남기는-지침">꾸준히 챙길 목표와 피드에 남기는 지침</a></li>
+<li><a href="#한국-앱스토어에서-찾을-이름은-meta-muse">한국 앱스토어에서 찾을 이름은 Meta Muse</a></li>
+</ol></nav></section>
+<section class="devlog-rich__section" aria-labelledby="답장-초안과-발송-권한">
+<h2 id="답장-초안과-발송-권한">답장 초안과 발송 권한</h2>
+<p>한국어 대화 화면에는 Gmail과 Google Calendar 연결을 제안하는 카드가 나란히 있었습니다. Gmail 카드에는 받은편지함 확인과 답장 초안 작성이, Google Calendar 카드에는 일정 추가와 수정, 시간 옮기기가 적혀 있었습니다. 약속 변경 메일 한 통을 처리하더라도 답장에는 메일함을, 날짜를 바꾸는 데에는 캘린더를 쓰는 셈입니다.</p>
+<div class="devlog-rich__figure" style="--rich-media-width:420px"><div class="devlog-rich__native-image devlog-rich__image"><figure class="imageblock"><img src="../assets/meta-muse-chat.png" alt="Gmail과 Google Calendar 카드에 각 앱을 연결하면 맡길 수 있는 일이 표시돼 있습니다." width="706" height="1442" loading="lazy"></figure></div><p class="devlog-rich__caption">대화 탭에서 받은 앱 연결 제안</p></div>
+<p>메타의 공식 안내에 따르면 메일 읽기만 허용하고 발송 권한은 주지 않을 수 있습니다. 뮤즈가 언제 다시 승인을 요청하는지는 작업과 권한 설정에 따라 달라집니다. 한 번만 허용하거나 작업이 끝날 때까지 같은 동작을 허용할 수 있고, 일부 동작은 특정 사이트나 연결한 앱에서 계속 허용할 수도 있습니다. 구매는 매번 승인이 필요합니다. <a href="https://www.meta.com/en-gb/help/superintelligence/1385290430137537/" style="color:#1a73e8;text-decoration:none;" target="_blank">메타의 권한·승인 안내</a> · <a href="https://www.meta.com/ko-kr/help/superintelligence/1303670544995562/" style="color:#1a73e8;text-decoration:none;" target="_blank">뮤즈 고객 센터</a></p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="아이디어-탭의-요청-예시">
+<h2 id="아이디어-탭의-요청-예시">아이디어 탭의 요청 예시</h2>
+<p>구체적으로 무엇을 부탁할지 떠오르지 않을 때는 <strong>아이디어</strong> 탭에 있는 카드가 예시가 됩니다. 제 화면에는 주말 이벤트 티켓 준비하기, 구매 옵션 비교하기, 구독 찾아 취소하기가 보였습니다. 이 화면에서 확인한 것은 요청 예시까지입니다.</p>
+<div class="devlog-rich__figure" style="--rich-media-width:420px"><div class="devlog-rich__native-image devlog-rich__image"><figure class="imageblock"><img src="../assets/meta-muse-ideas.png" alt="구독 취소, 주말 이벤트 티켓 준비, 구매 옵션 비교를 제안하는 카드가 보입니다." width="942" height="1917" loading="lazy"></figure></div><p class="devlog-rich__caption">아이디어 탭의 요청 예시</p></div>
+<p>맡길 일은 내가 이미 저장해 둔 것에서도 찾을 수 있습니다. 메타가 소개한 예로는 인스타그램의 요리 릴스가 있습니다. 같은 계정 센터에 인스타그램 계정이 연결돼 있으면, 저장한 레시피 릴스를 보고 장보기 목록을 만들어 달라고 할 수 있다는 설명입니다. 장을 보러 가기 전에 영상을 되감아 가며 재료를 받아 적는 일을 맡기는 셈입니다. <a href="https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/" style="color:#1a73e8;text-decoration:none;" target="_blank">메타가 소개한 요리 릴스 활용법</a></p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="꾸준히-챙길-목표와-피드에-남기는-지침">
+<h2 id="꾸준히-챙길-목표와-피드에-남기는-지침">꾸준히 챙길 목표와 피드에 남기는 지침</h2>
+<p>이번 주말 티켓처럼 한 번 맡길 일을 고를 때는 아이디어가 어울립니다. 운동처럼 오래 두고 챙기고 싶은 일이 있다면 <strong>목표</strong> 탭에 등록할 수 있습니다. 제가 본 등록 화면에는 건강, 관계, 재무, 진로, 관심사, 생산성, 기타가 있었습니다. 아직 등록한 목표가 없어 추적 중인 항목은 0건이었습니다.</p>
+<div class="devlog-rich__figure" style="--rich-media-width:420px"><div class="devlog-rich__native-image devlog-rich__image"><figure class="imageblock"><img src="../assets/meta-muse-goals.png" alt="추적 중인 목표가 0건으로 표시되고 건강과 관계 등을 포함한 일곱 가지 분야가 나열돼 있습니다." width="942" height="1917" loading="lazy"></figure></div><p class="devlog-rich__caption">목표를 등록하기 전의 화면</p></div>
+<p><strong>피드</strong>에는 앞으로 올라올 게시물에 적용할 지침을 적는 곳이 있었습니다. 예를 들어 운동을 꾸준히 하겠다는 계획은 목표에 등록하고, 피드에서 보고 싶은 운동 관련 내용은 지침에 적는 식입니다. 제가 피드를 열었을 때는 아직 준비 중이라는 안내가 떠 있어서 실제로 어떤 게시물이 올라오는지까지는 볼 수 없었습니다.</p>
+<div class="devlog-rich__figure" style="--rich-media-width:420px"><div class="devlog-rich__native-image devlog-rich__image"><figure class="imageblock"><img src="../assets/meta-muse-feed.png" alt="피드가 준비 중이라는 안내와 향후 게시물에 적용할 지침 입력란이 보입니다." width="706" height="1442" loading="lazy"></figure></div><p class="devlog-rich__caption">첫 게시물을 기다리는 피드</p></div>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="한국-앱스토어에서-찾을-이름은-meta-muse">
+<h2 id="한국-앱스토어에서-찾을-이름은-meta-muse">한국 앱스토어에서 찾을 이름은 Meta Muse</h2>
+<p>2026년 12월 10일 기준, 애플 한국 앱스토어의 Meta Platforms 개발자 페이지에는 <strong>Meta Muse</strong>가 ‘최신 출시 앱’으로 올라와 있습니다. 상세 페이지에는 ‘개인 AI 에이전트’라고 적혀 있습니다. 개발자는 Meta Platforms, Inc.이며 한국어를 지원합니다. 아이폰은 iOS 18.0 이상이 필요하고, 연령 등급은 19+입니다. 다운로드 가격은 무료이고 앱 내 구입이 있습니다. <a href="https://apps.apple.com/kr/developer/meta-platforms-inc/id284882218" style="color:#1a73e8;text-decoration:none;" target="_blank">애플 한국 개발자 페이지</a> · <a href="https://apps.apple.com/kr/app/meta-muse/id6760173601" style="color:#1a73e8;text-decoration:none;" target="_blank">Meta Muse 상세 페이지</a></p>
+<p>같은 개발자 목록에 있는 <strong>Meta AI</strong>는 별도의 AI 어시스턴트 앱입니다. 이름이 비슷한 <strong>Muse Spark</strong>는 메타가 4월에 발표한 AI 모델입니다. 구글 플레이에서 이 개인 비서를 찾을 때의 이름은 <strong>Muse from Meta</strong>입니다. <a href="https://about.fb.com/ko/news/2026/04/introducing-muse-spark-msls-first-model-purpose-built-to-prioritize-people/" style="color:#1a73e8;text-decoration:none;" target="_blank">메타의 Muse Spark 발표</a> · <a href="https://play.google.com/store/apps/details?hl=ko&amp;id=com.facebook.aura" style="color:#1a73e8;text-decoration:none;" target="_blank">구글 플레이의 Muse from Meta</a></p>
+<p>스토어에서 확인한 것은 앱의 등록 정보이고, 제가 직접 열어 본 것은 한국어로 표시된 대화·아이디어·목표·피드 탭입니다. 이 두 가지로 한국의 모든 계정에서 앱을 설치하고 같은 기능을 쓸 수 있는지까지 알 수는 없습니다.</p>
+</section>
+</article>
