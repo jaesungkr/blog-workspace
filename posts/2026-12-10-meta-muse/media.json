@@ -1,13 +1,55 @@
 {
   "version": 2,
-  "lead_id": "chat",
+  "lead_id": "desktop",
   "items": [
+    {
+      "caption": "뮤즈 웹사이트를 PC 브라우저로 열었을 때 보이는 로그인 전 화면입니다.",
+      "alt": "뮤즈 공식 웹사이트의 서비스 소개와 로그인 안내.",
+      "width": 1312,
+      "height": 729,
+      "id": "desktop",
+      "role": "lead",
+      "placement": "body:desktop",
+      "publish_path": "assets/muse-web-body.jpg",
+      "sha256": "be0998305623ee50ddcc2b48135158fbc07df98f0095a2ee0168b4db3c97c03b",
+      "size_bytes": 67463,
+      "display_width": 916,
+      "kind": "screenshot",
+      "origin": "official",
+      "source_url": "https://muse.ai/",
+      "status": "validated",
+      "rights": "메타 공식 웹페이지 화면을 이 글의 사용 안내 및 제품 예시 설명에 인용.",
+      "processing": [
+        "공개 데스크톱 화면 캡처",
+        "가로 영역 자르기"
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 431,
+      "caption": "메타가 Mac용 뮤즈 소개 페이지에 공개한 파일 정리 승인 예시입니다.",
+      "alt": "Mac용 뮤즈 다운로드 안내와 파일 정리 작업의 승인을 묻는 공식 예시.",
+      "id": "mac",
+      "role": "result",
+      "placement": "body:mac",
+      "publish_path": "assets/muse-mac-body.jpg",
+      "sha256": "5cfbd60f88b7b66f18cb67af6f4f8ba1343d09da1ee21f624830fc842b89dbb9",
+      "size_bytes": 98556,
+      "display_width": 916,
+      "kind": "screenshot",
+      "origin": "official",
+      "source_url": "https://ai.meta.com/muse/download/",
+      "status": "validated",
+      "rights": "메타 공식 웹페이지 화면을 이 글의 사용 안내 및 제품 예시 설명에 인용.",
+      "processing": [
+        "공개 데스크톱 화면 캡처",
+        "가로 영역 자르기"
+      ]
+    },
     {
       "id": "chat",
       "kind": "screenshot",
       "origin": "user_supplied",
-      "role": "lead",
-      "placement": "body:chat",
       "publish_path": "assets/meta-muse-chat.png",
       "caption": "대화 탭에서 받은 앱 연결 제안",
       "alt": "Gmail과 Google Calendar 카드에 각 앱을 연결하면 맡길 수 있는 일이 표시돼 있습니다.",
@@ -27,14 +69,14 @@
       "claim_ids": [
         "C01"
       ],
-      "display_width": 420
+      "display_width": 420,
+      "role": "result",
+      "placement": "body:chat"
     },
     {
       "id": "ideas",
       "kind": "screenshot",
       "origin": "user_supplied",
-      "role": "result",
-      "placement": "body:ideas",
       "publish_path": "assets/meta-muse-ideas.png",
       "caption": "아이디어 탭의 요청 예시",
       "alt": "구독 취소, 주말 이벤트 티켓 준비, 구매 옵션 비교를 제안하는 카드가 보입니다.",
@@ -54,61 +96,30 @@
       "claim_ids": [
         "C02"
       ],
-      "display_width": 420
+      "display_width": 420,
+      "role": "result",
+      "placement": "body:ideas"
     },
     {
-      "id": "goals",
+      "width": 1360,
+      "height": 765,
+      "alt": "메타 표시와 Muse 로고가 보이는 공식 홈페이지 첫 화면.",
+      "id": "cover",
+      "role": "cover",
+      "placement": "representative-only",
+      "publish_path": "assets/muse-official-cover.jpg",
+      "sha256": "21c2f6d2d3679732b43965a3b83e830d1cc4e1a6304cadccd6e1978a0802dc0b",
+      "size_bytes": 65853,
       "kind": "screenshot",
-      "origin": "user_supplied",
-      "role": "result",
-      "placement": "body:goals",
-      "publish_path": "assets/meta-muse-goals.png",
-      "caption": "목표를 등록하기 전의 화면",
-      "alt": "추적 중인 목표가 0건으로 표시되고 건강과 관계 등을 포함한 일곱 가지 분야가 나열돼 있습니다.",
-      "width": 942,
-      "height": 1917,
-      "sha256": "dee235909c14b37ad4462ed711ce28fa073725d0e4c5432ef7399a4f08c2deb8",
-      "size_bytes": 170548,
+      "origin": "official",
+      "source_url": "https://muse.ai/",
       "status": "validated",
-      "rights": "작성자 제공 뮤즈 앱 화면, 이 글의 설명·보관용으로 사용.",
+      "rights": "메타 공식 웹페이지 화면을 이 글의 사용 안내 및 제품 예시 설명에 인용.",
       "processing": [
-        "상태 표시줄 제외",
-        "메타데이터 제거"
+        "공개 데스크톱 화면 캡처",
+        "가로 영역 자르기"
       ],
-      "redactions": [
-        "상단 기기 상태 표시줄 제거"
-      ],
-      "claim_ids": [
-        "C03"
-      ],
-      "display_width": 420
-    },
-    {
-      "id": "feed",
-      "kind": "screenshot",
-      "origin": "user_supplied",
-      "role": "result",
-      "placement": "body:feed",
-      "publish_path": "assets/meta-muse-feed.png",
-      "caption": "첫 게시물을 기다리는 피드",
-      "alt": "피드가 준비 중이라는 안내와 향후 게시물에 적용할 지침 입력란이 보입니다.",
-      "width": 706,
-      "height": 1442,
-      "sha256": "0e394c663f4e212e3083a4f1a561211dd9f3119931fadeb19aec80aca2128924",
-      "size_bytes": 409148,
-      "status": "validated",
-      "rights": "작성자 제공 뮤즈 앱 화면, 이 글의 설명·보관용으로 사용.",
-      "processing": [
-        "상태 표시줄 제외",
-        "메타데이터 제거"
-      ],
-      "redactions": [
-        "상단 기기 상태 표시줄 제거"
-      ],
-      "claim_ids": [
-        "C03"
-      ],
-      "display_width": 420
+      "caption": "메타와 Muse 로고가 보이는 공식 홈페이지"
     }
   ]
 }

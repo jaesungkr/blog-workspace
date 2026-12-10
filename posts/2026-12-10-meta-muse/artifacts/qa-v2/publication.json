@@ -4,33 +4,36 @@
   "visibility": "public",
   "html": "artifacts/archive-fragment.html",
   "assets_sha256": {
+    "assets/muse-web-body.jpg": "be0998305623ee50ddcc2b48135158fbc07df98f0095a2ee0168b4db3c97c03b",
+    "assets/muse-mac-body.jpg": "5cfbd60f88b7b66f18cb67af6f4f8ba1343d09da1ee21f624830fc842b89dbb9",
     "assets/meta-muse-chat.png": "8b29d4c70b517219af72ac9729ed7c0586f9d393008aa148d823f42dc49b0c29",
     "assets/meta-muse-ideas.png": "ff3220666dc6269fe4ebc84cf536b6358aa4d97da1d655383e1ccc4ff8ada1d7",
-    "assets/meta-muse-goals.png": "dee235909c14b37ad4462ed711ce28fa073725d0e4c5432ef7399a4f08c2deb8",
-    "assets/meta-muse-feed.png": "0e394c663f4e212e3083a4f1a561211dd9f3119931fadeb19aec80aca2128924",
-    "assets/meta-muse-cover.png": "65cfe15951b9067c14b5be09ec4904312353bd27611917ef70df948326f276d3"
+    "assets/muse-official-cover.jpg": "21c2f6d2d3679732b43965a3b83e830d1cc4e1a6304cadccd6e1978a0802dc0b"
   },
   "verification": {
     "headings": 4,
     "toc_entries": 4,
     "body_images_with_alt": 4,
-    "representative_image": "crop of chat connection cards",
-    "mobile_width_css_px": 390,
-    "mobile_images_loaded": 4,
-    "mobile_horizontal_overflow": false
+    "desktop_images_loaded": 4,
+    "desktop_horizontal_overflow": false,
+    "representative_image": "공식 Muse 웹사이트의 Meta 표시와 Muse 로고",
+    "original_url_and_published_at_preserved": true
   },
   "status": "published",
   "public_category": "AI·개발/AI 이해·활용",
-  "archived_article_sha256": "97963105342409af038cccccc8fce87f7a6a9a157a314a3213eed070c2ae1094",
-  "approved_article_sha256": "e3c0f3d4c9f42799514d356a6706634c908375041a28ababff017f2760b2ac82",
-  "archive_fragment_sha256": "67d4553711042391a8ea275cf1ed8edb598609f00e35087150d71c57df091946",
-  "archive_scope": "휴대폰 캡처 4장과 대표 이미지 1장, 승인 원고, 서명 주소를 제외한 HTML 재현본",
+  "archived_article_sha256": "e916630e07724753f50583f89ae23d2c588be02c296e0e63c498877e4782b2cd",
+  "approved_article_sha256": "0a85f31b3b5215ca81c4f70b1d9311cb4527638628768524d0af7fef945785d1",
+  "archive_fragment_sha256": "b4efea05e7bf9185d71a2e459a0b9c8a4f64372ede556978b45bc7711f0d3215",
+  "archive_scope": "공식 웹·Mac 화면 2장, 작성자 제공 모바일 화면 2장, 공식 홈페이지 대표 이미지, 승인 원고와 재현용 HTML",
   "representative_image": {
-    "publish_path": "assets/meta-muse-cover.png",
-    "width": 640,
-    "height": 360,
-    "sha256": "65cfe15951b9067c14b5be09ec4904312353bd27611917ef70df948326f276d3",
-    "size_bytes": 72131,
-    "placement": "representative-only"
-  }
+    "publish_path": "assets/muse-official-cover.jpg",
+    "width": 1360,
+    "height": 765,
+    "sha256": "21c2f6d2d3679732b43965a3b83e830d1cc4e1a6304cadccd6e1978a0802dc0b",
+    "size_bytes": 65853,
+    "placement": "representative-only",
+    "source_url": "https://muse.ai/"
+  },
+  "revised_verified_at": "2026-12-10T12:09:36+09:00",
+  "post_id": 191
 }

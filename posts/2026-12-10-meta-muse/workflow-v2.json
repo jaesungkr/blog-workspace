@@ -9,9 +9,9 @@
   "infographic": false,
   "complex_layout": false,
   "high_risk_remote_media": false,
-  "include_390": true,
+  "include_390": false,
   "include_768": false,
   "second_remote_fetch": false,
-  "decision_note": "실제 앱 캡처 4장과 별도 대표 이미지. 게시 후 보관본은 로컬 이미지로 재현.",
+  "decision_note": "공식 사이트의 데스크톱 화면 2장, 작성자 모바일 캡처 2장, 별도 대표 1장. 개정 공개본은 데스크톱에서 확인.",
   "publication_mode": "codex-browser"
 }
