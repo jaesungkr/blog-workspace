@@ -11,19 +11,20 @@
     "assets/muse-official-cover.jpg": "21c2f6d2d3679732b43965a3b83e830d1cc4e1a6304cadccd6e1978a0802dc0b"
   },
   "verification": {
-    "headings": 4,
-    "toc_entries": 4,
+    "headings": 5,
+    "toc_entries": 5,
     "body_images_with_alt": 4,
     "desktop_images_loaded": 4,
     "desktop_horizontal_overflow": false,
     "representative_image": "공식 Muse 웹사이트의 Meta 표시와 Muse 로고",
-    "original_url_and_published_at_preserved": true
+    "original_url_and_published_at_preserved": true,
+    "case_section_source_links": 3
   },
   "status": "published",
   "public_category": "AI·개발/AI 이해·활용",
-  "archived_article_sha256": "e916630e07724753f50583f89ae23d2c588be02c296e0e63c498877e4782b2cd",
-  "approved_article_sha256": "0a85f31b3b5215ca81c4f70b1d9311cb4527638628768524d0af7fef945785d1",
-  "archive_fragment_sha256": "b4efea05e7bf9185d71a2e459a0b9c8a4f64372ede556978b45bc7711f0d3215",
+  "archived_article_sha256": "0b0a7452952fea01e98bb933f0b16017017a721706810cd14278ec305dad75e7",
+  "approved_article_sha256": "0b0a7452952fea01e98bb933f0b16017017a721706810cd14278ec305dad75e7",
+  "archive_fragment_sha256": "9efe51b662f13f0e5b2224fc711582ac6afd970e8c49ae9f7722fe608d468e17",
   "archive_scope": "공식 웹·Mac 화면 2장, 작성자 제공 모바일 화면 2장, 공식 홈페이지 대표 이미지, 승인 원고와 재현용 HTML",
   "representative_image": {
     "publish_path": "assets/muse-official-cover.jpg",
@@ -34,6 +35,7 @@
     "placement": "representative-only",
     "source_url": "https://muse.ai/"
   },
-  "revised_verified_at": "2026-12-10T12:09:36+09:00",
-  "post_id": 191
+  "revised_verified_at": "2026-12-10T12:19:01+09:00",
+  "post_id": 191,
+  "last_revision": "독립적인 뮤즈 사용기 3건과 시작 예시를 추가했습니다."
 }
