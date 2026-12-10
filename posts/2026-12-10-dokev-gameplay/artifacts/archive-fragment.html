@@ -1,0 +1,476 @@
+<style>
+.devlog-rich,
+.devlog-rich * {
+  box-sizing: border-box;
+}
+
+/* v2: source-frozen article surface validated by one final light/dark gate. */
+.devlog-rich {
+  --rich-canvas: 980px;
+  --rich-reading: 760px;
+  --rich-surface: #ffffff;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #1d1d1f;
+  --rich-body: #333333;
+  --rich-muted: #636366;
+  --rich-link: #0066cc;
+  --rich-border: #e0e0e0;
+  --rich-alt: #f5f5f7;
+  --rich-code-bg: #f0f0f0;
+  --rich-code-text: #333333;
+  --rich-pre-bg: #f6f6f6;
+  width: min(100%, var(--rich-canvas));
+  margin: 0 auto;
+  background: var(--rich-surface);
+  color: var(--rich-text);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  line-height: 1.47;
+}
+
+/* hELLO 스킨의 다크모드(html.dark) 대응 */
+.dark .devlog-rich {
+  --rich-surface: #1e1f21;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #f5f5f7;
+  --rich-body: #d1d1d6;
+  --rich-muted: #a1a1aa;
+  --rich-link: #66b3ff;
+  --rich-border: #3a3a3c;
+  --rich-alt: #2a2b2e;
+  --rich-code-bg: #333438;
+  --rich-code-text: #f5f5f7;
+  --rich-pre-bg: #252629;
+}
+
+.devlog-rich a {
+  color: var(--rich-link);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.devlog-rich a:hover {
+  text-decoration: underline;
+}
+
+/* Native benchmark figures retain readable labels in both publication themes. */
+.devlog-rich__benchmark {
+  width: min(100%, var(--rich-reading));
+  margin: 32px auto;
+  padding: 24px 20px;
+  border: 1px solid var(--rich-border);
+  border-radius: 14px;
+  background: var(--rich-surface);
+  color: var(--rich-body);
+}
+.devlog-rich__benchmark-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--rich-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.devlog-rich__benchmark-axis,
+.devlog-rich__benchmark-cost {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--rich-muted);
+}
+.devlog-rich__benchmark-group { margin: 24px 0; }
+.devlog-rich__benchmark-group-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.devlog-rich__benchmark-row { margin: 0 0 16px; }
+.devlog-rich__benchmark-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.devlog-rich__benchmark-label strong { flex-shrink: 0; }
+.devlog-rich__benchmark-track {
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--rich-border);
+}
+.devlog-rich__benchmark-track > span { display: block; height: 100%; }
+.devlog-rich__benchmark-track .is-sol { background: #c18a20; }
+.devlog-rich__benchmark-track .is-opus { background: #426be0; }
+.devlog-rich__benchmark-track .is-astra { background: #9365cf; }
+.devlog-rich__benchmark-track .is-neutral { background: #85858e; }
+.devlog-rich__benchmark > .devlog-rich__caption { margin-bottom: 0; }
+
+.devlog-rich__section {
+  padding: 56px 32px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__section.is-alt {
+  background: var(--rich-alt);
+}
+
+.devlog-rich__section.is-intro {
+  padding-top: 72px;
+  padding-bottom: 48px;
+}
+
+.devlog-rich__section.is-toc {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.devlog-rich__section > p,
+.devlog-rich__section > h2,
+.devlog-rich__section > h3,
+.devlog-rich__section > h4,
+.devlog-rich__section > ul,
+.devlog-rich__section > ol,
+.devlog-rich__section > blockquote,
+.devlog-rich__section > .rich-table-wrap,
+.devlog-rich__toc {
+  width: min(100%, var(--rich-reading));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Markdown conversion puts a margin directly on <pre>. Override only code
+   blocks so their left and right edges follow the reading column in Tistory. */
+.devlog-rich__section > pre {
+  width: min(100%, var(--rich-reading)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.devlog-rich__section > h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--rich-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  word-break: keep-all;
+  scroll-margin-top: 24px;
+}
+
+.devlog-rich__section > h3,
+.devlog-rich__section > h4 {
+  color: var(--rich-text);
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.devlog-rich__section > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+  color: var(--rich-body);
+  font-size: 17px;
+  letter-spacing: -0.018em;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.devlog-rich__section > ul,
+.devlog-rich__section > ol {
+  color: var(--rich-body);
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+/* Tistory skins often reset list markers globally. Restore them inside the
+   rich fragment so Markdown bullets remain visible after HTML paste. */
+.devlog-rich__section > ul {
+  list-style: disc outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ol,
+.devlog-rich__toc ol {
+  list-style: decimal outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ul > li,
+.devlog-rich__section > ol > li,
+.devlog-rich__toc li {
+  display: list-item !important;
+}
+
+.devlog-rich__section > ul > li + li,
+.devlog-rich__section > ol > li + li {
+  margin-top: 0.4em !important;
+}
+
+.devlog-rich__section > ul + p,
+.devlog-rich__section > ol + p {
+  margin-top: 1.15em !important;
+}
+
+.devlog-rich :not(pre) > code {
+  background: var(--rich-code-bg);
+  color: var(--rich-code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Markdown blockquotes are neutral quote/input boxes. No prompt labels are added. */
+.devlog-rich .devlog-rich__section > blockquote {
+  box-sizing: border-box !important;
+  width: min(100%, var(--rich-reading)) !important;
+  max-width: 100% !important;
+  margin: 24px auto !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--rich-border) !important;
+  border-left: 3px solid var(--rich-link) !important;
+  border-radius: 12px !important;
+  background: var(--rich-pre-bg) !important;
+  color: var(--rich-body) !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 735px) {
+  .devlog-rich .devlog-rich__section > blockquote {
+    padding: 16px !important;
+  }
+}
+
+.devlog-rich__toc {
+  padding: 24px 26px;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__toc-title {
+  margin: 0 0 12px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.devlog-rich__toc ol {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.devlog-rich__figure {
+  width: min(100%, var(--rich-media-width, 916px));
+  margin: 36px auto;
+}
+
+.devlog-rich__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: clip;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__media-scroll {
+  width: 100%;
+}
+.devlog-rich__native-image.devlog-rich__image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.devlog-rich__native-image figure.imageblock {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  transform: none !important;
+}
+.devlog-rich__native-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__poster {
+  display: none;
+}
+
+.devlog-rich__caption {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.devlog-rich__credit {
+  white-space: normal;
+}
+
+.devlog-rich .rich-table-wrap {
+  margin-top: 28px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.devlog-rich .rich-table-wrap table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: var(--rich-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.devlog-rich .rich-table-wrap th,
+.devlog-rich .rich-table-wrap td {
+  padding: 11px 13px;
+  border: 1px solid var(--rich-border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+}
+
+.devlog-rich .rich-table-wrap th {
+  background: var(--rich-alt);
+  color: var(--rich-text);
+  font-weight: 700;
+}
+
+.devlog-rich pre {
+  max-width: var(--rich-reading);
+  overflow-x: auto;
+  background: var(--rich-pre-bg);
+  color: var(--rich-body);
+}
+
+/* Tistory/Markdown inline styles must not pin the article to light colors. */
+.dark .devlog-rich a[style] {
+  color: var(--rich-link) !important;
+}
+
+.dark .devlog-rich :not(pre) > code[style] {
+  background: var(--rich-code-bg) !important;
+  color: var(--rich-code-text) !important;
+}
+
+.dark .devlog-rich pre[style] {
+  background: var(--rich-pre-bg) !important;
+  border-color: var(--rich-border) !important;
+  color: var(--rich-body) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devlog-rich__motion {
+    display: none;
+  }
+
+  .devlog-rich__poster {
+    display: block;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .devlog-rich__section,
+  .devlog-rich__section.is-intro {
+    padding: 48px 20px;
+  }
+
+  .devlog-rich__section.is-toc {
+    padding: 28px 20px 40px;
+  }
+
+  .devlog-rich__section > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .devlog-rich__toc {
+    padding: 20px;
+  }
+
+  .devlog-rich__figure {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__media-scroll {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__image {
+    width: var(--rich-mobile-scroll-width, 720px);
+    max-width: none;
+  }
+}
+
+</style>
+<article class="devlog-rich">
+<section class="devlog-rich__section is-intro">
+<p>안녕하세요. dev.log입니다.</p>
+<p>펄어비스가 <strong>12월 16일 밤 11시(한국시간)</strong>에 신작 <strong>도깨비(DokeV)</strong>의 새 게임플레이 영상을 공개합니다. 도깨비는 사람들의 꿈에서 힘을 얻는 도깨비들과 친구가 되어 함께 세계를 탐험하고 싸우는 게임입니다. 2021년 게임스컴에서 첫 플레이 영상이 나왔고, 이번에는 약 40초짜리 티저로 게임 속 마을을 먼저 소개했습니다. <a href="https://www.youtube.com/watch?v=v3n_U61i72c" style="color:#1a73e8;text-decoration:none;" target="_blank">2026년 공식 티저 보기</a> · <a href="https://dokev.pearlabyss.com/ko/Main/" style="color:#1a73e8;text-decoration:none;" target="_blank">도깨비 공식 사이트</a></p>
+</section>
+<section class="devlog-rich__section is-toc">
+<nav class="devlog-rich__toc" aria-label="글 목차"><p class="devlog-rich__toc-title">목차</p><ol>
+<li><a href="#영상-공개와-출시-일정">영상 공개와 출시 일정</a></li>
+<li><a href="#새-티저에-나온-마을">새 티저에 나온 마을</a></li>
+<li><a href="#도깨비에서-할-수-있는-일">도깨비에서 할 수 있는 일</a></li>
+<li><a href="#rockstar-뮤직비디오-속-한국-명소">ROCKSTAR 뮤직비디오 속 한국 명소</a></li>
+<li><a href="#지원-기종과-멀티플레이">지원 기종과 멀티플레이</a></li>
+</ol></nav></section>
+<section class="devlog-rich__section" aria-labelledby="영상-공개와-출시-일정">
+<h2 id="영상-공개와-출시-일정">영상 공개와 출시 일정</h2>
+<p>펄어비스는 11월 실적 발표에서 올해 안에 도깨비의 개발 현황을 알리겠다고 밝혔습니다. 12월 10일 기준으로 회사가 예고한 일정은 다음과 같습니다. <a href="https://www.pearlabyss.com/ko-KR/Board/Detail?_boardNo=15332" style="color:#1a73e8;text-decoration:none;" target="_blank">펄어비스 3분기 실적 보도자료</a></p>
+<div class="devlog-rich__figure" style="--rich-media-width: 916px;"><div class="devlog-rich__native-image devlog-rich__image"><img src="../assets/dokev-announcement.jpg" alt="12월 16일 밤 11시 게임플레이 영상 공개를 알리는 도깨비 공식 홈페이지." width="1099" height="768"></div><p class="devlog-rich__caption">2026년 12월 16일 새 게임플레이 영상 공개 안내. 출처: 도깨비 공식 홈페이지.</p></div>
+<div class="rich-table-wrap" style="max-width:100%;min-width:0;overflow-x:auto"><table style="width:100%;min-width:0;table-layout:fixed;overflow-wrap:anywhere"><thead><tr><th scope="col" style="width:42%;overflow-wrap:anywhere">시점</th><th scope="col" style="width:58%;overflow-wrap:anywhere">회사가 밝힌 내용</th></tr></thead><tbody><tr><td>2026년 12월 16일 밤 11시(한국시간, GMT 14:00)</td><td>도깨비 공식 유튜브에서 새 게임플레이 영상 공개 예정</td></tr><tr><td>2027년 하반기 무렵</td><td>시연용 데모를 포함한 본격적인 마케팅을 시작할 수 있도록 준비 중</td></tr><tr><td>2028년 하반기</td><td>출시 목표. 정확한 출시일은 미정</td></tr></tbody></table></div>
+<p>2028년 하반기는 7월 주주간담회에서 제시한 뒤 11월 실적 발표에서 다시 언급한 목표입니다. 시연용 데모를 어디서 누구에게 공개할지, 집에서도 내려받을 수 있을지는 아직 발표하지 않았습니다. <a href="https://kind.krx.co.kr/external/dst/irReference/18904/%EC%A3%BC%EC%A3%BC%EA%B0%84%EB%8B%B4%ED%9A%8C.Kor..pdf#page=13" style="color:#1a73e8;text-decoration:none;" target="_blank">7월 주주간담회 자료 13쪽</a> · <a href="https://www.pearlabyss.com/ko-KR/Board/Detail?_boardNo=15330" style="color:#1a73e8;text-decoration:none;" target="_blank">펄어비스 3분기 IR</a> · <a href="https://www.yna.co.kr/view/AKR20261112146551527" style="color:#1a73e8;text-decoration:none;" target="_blank">11월 실적 발표 질의응답 보도</a></p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="새-티저에-나온-마을">
+<h2 id="새-티저에-나온-마을">새 티저에 나온 마을</h2>
+<p>흰 등대가 서 있는 바닷가를 지나면 산 아래 기와지붕과 돌담이 보입니다. 학교 운동장에서는 사람들이 축구를 하고, 영상 끝에서는 버스 정류장 옆 초록색 전화 부스 안의 공중전화기를 가까이 비춥니다. 이번 티저는 마을 풍경을 소개하는 데 집중했습니다. <a href="https://www.youtube.com/watch?v=v3n_U61i72c" style="color:#1a73e8;text-decoration:none;" target="_blank">공식 티저</a> · <a href="https://www.gamechosun.co.kr/webzine/article/view.php?no=228799" style="color:#1a73e8;text-decoration:none;" target="_blank">장면별 화면을 실은 게임조선 보도</a></p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="도깨비에서-할-수-있는-일">
+<h2 id="도깨비에서-할-수-있는-일">도깨비에서 할 수 있는 일</h2>
+<p>2019년 지스타에서 처음 공개한 영상에는 주제가 ‘ROCKSTAR’에 맞춰 아이들과 각양각색의 도깨비가 등장합니다. 당시 펄어비스는 많은 사람이 같은 세계에 접속하는 온라인 게임(MMO)으로 소개했지만 이후 개발 방향을 바꿨습니다. 지금 공식 사이트에 쓰인 장르는 ‘도깨비 수집 오픈월드 액션 어드벤처’입니다. <a href="https://www.youtube.com/watch?v=WtcQl41oFQI" style="color:#1a73e8;text-decoration:none;" target="_blank">2019년 공식 발표 트레일러</a> · <a href="https://www.mobiinside.co.kr/2021/09/02/pearlabyss-dokev/" style="color:#1a73e8;text-decoration:none;" target="_blank">개발진의 장르 변경 설명</a></p>
+<p>2021년 8월 게임스컴 영상에서는 주인공이 스케이트보드로 거리를 달리고, 우산을 펼쳐 하늘을 가로지릅니다. 적을 만나면 커다란 망치를 휘두르거나 도깨비와 함께 공격합니다. 청소기처럼 생긴 도구도 등장하는데, 개발진 설명에 따르면 갇힌 도깨비를 구해 주는 장비입니다. <a href="https://www.youtube.com/watch?v=FaRbQHlegaM" style="color:#1a73e8;text-decoration:none;" target="_blank">게임스컴 게임플레이 트레일러</a> · <a href="https://www.mobiinside.co.kr/2021/09/02/pearlabyss-dokev/" style="color:#1a73e8;text-decoration:none;" target="_blank">개발진의 수집·전투 설명</a></p>
+<div class="devlog-rich__figure" style="--rich-media-width: 916px;"><div class="devlog-rich__native-image devlog-rich__image"><img src="../assets/dokev-gallery-a.jpg" alt="해변에서 공중으로 뛰어오른 캐릭터와 물가의 도깨비들." width="1200" height="701"></div><p class="devlog-rich__caption">해변의 캐릭터와 도깨비들. 출처: 도깨비 공식 갤러리.</p></div>
+<p>도깨비마다 친구가 되는 사연도 다릅니다. 당시 개발진은 마을을 돌아다니며 단서를 찾고, 특정 조건을 채우면 그 도깨비의 이야기가 시작된다고 설명했습니다. 16일 영상에서 눈여겨볼 대목도 이 과정입니다. 단서 하나가 어떻게 첫 만남으로 이어지고, 친구가 된 도깨비가 전투에서 어떻게 힘을 보태는지 살펴볼 만합니다. <a href="https://www.youtube.com/@DokeV" style="color:#1a73e8;text-decoration:none;" target="_blank">도깨비 공식 유튜브 채널</a></p>
+<div class="devlog-rich__figure" style="--rich-media-width: 916px;"><div class="devlog-rich__native-image devlog-rich__image"><img src="../assets/dokev-gallery-b.jpg" alt="폭포와 기와지붕 정자를 바라보는 캐릭터와 도깨비들." width="1200" height="701"></div><p class="devlog-rich__caption">폭포와 정자가 있는 게임 속 풍경. 출처: 도깨비 공식 갤러리.</p></div>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="rockstar-뮤직비디오-속-한국-명소">
+<h2 id="rockstar-뮤직비디오-속-한국-명소">ROCKSTAR 뮤직비디오 속 한국 명소</h2>
+<p>같은 해 12월 더 게임 어워드에서는 플레이 영상에 쓰인 곡 ‘ROCKSTAR’의 뮤직비디오를 공개했습니다. 첫 장면의 배경은 경복궁 근정전입니다. 주인공과 친구들이 안무를 연습하고 무대에 오르기까지, 경회루와 남대문도 춤의 배경이 됩니다. <a href="https://www.youtube.com/watch?v=xkELKW1waos" style="color:#1a73e8;text-decoration:none;" target="_blank">ROCKSTAR 공식 뮤직비디오</a> · <a href="https://www.pearlabyss.com/ko-KR/Board/Detail?_boardNo=12339" style="color:#1a73e8;text-decoration:none;" target="_blank">펄어비스의 장면 소개</a></p>
+<div class="devlog-rich__figure" style="--rich-media-width: 916px;"><div class="devlog-rich__native-image devlog-rich__image"><img src="../assets/dokev-gallery-c.jpg" alt="경복궁 근정전 앞에 모인 도깨비 캐릭터들." width="1200" height="701"></div><p class="devlog-rich__caption">경복궁 근정전 앞의 주인공과 친구들. 출처: 도깨비 공식 갤러리.</p></div>
+<div class="devlog-rich__figure" style="--rich-media-width: 916px;"><div class="devlog-rich__native-image devlog-rich__image"><img src="../assets/dokev-gallery-d.jpg" alt="도깨비 로고가 걸린 무대에서 춤추는 캐릭터 다섯 명." width="1200" height="701"></div><p class="devlog-rich__caption">‘ROCKSTAR’ 무대 장면. 출처: 도깨비 공식 갤러리.</p></div>
+</section>
+<section class="devlog-rich__section" aria-labelledby="지원-기종과-멀티플레이">
+<h2 id="지원-기종과-멀티플레이">지원 기종과 멀티플레이</h2>
+<p>펄어비스는 2021년 PC와 콘솔용으로 도깨비를 개발한다고 밝혔습니다. 12월 10일 현재 구체적인 콘솔 기종과 게임 가격, 공개 테스트 일정은 발표하지 않았습니다. <a href="https://www.pearlabyss.com/en-US/Board/Detail?_boardNo=12257" style="color:#1a73e8;text-decoration:none;" target="_blank">펄어비스의 PC·콘솔 개발 발표</a></p>
+<p>당시 개발진이 설명한 방식은 혼자 모험하다가 특정 콘텐츠에서 다른 이용자를 만나는 것이었습니다. 출시판에서는 몇 명이 함께할 수 있는지, 어떤 모험을 같이할 수 있는지에 대한 세부 안내는 아직 없습니다. <a href="https://www.gamechosun.co.kr/webzine/article/view.php?no=177561" style="color:#1a73e8;text-decoration:none;" target="_blank">2021년 개발진 질의응답</a></p>
+<p>이 글은 dev.log가 작성한 비공식 소개입니다. 도깨비 이미지와 게임 콘텐츠의 권리는 펄어비스에 있습니다.</p>
+</section>
+</article>

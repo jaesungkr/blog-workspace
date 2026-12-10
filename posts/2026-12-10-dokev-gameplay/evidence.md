@@ -1,0 +1,3 @@
+- [2026 공식 예고편](https://www.youtube.com/watch?v=v3n_U61i72c)과 [공식 홈페이지](https://dokev.pearlabyss.com/ko/Main/)에서 12월 16일 밤 11시 KST 영상 공개 확인.
+- [펄어비스 IR](https://www.pearlabyss.com/ko-KR/Board/Detail?_boardNo=15330), [주주간담회 자료](https://kind.krx.co.kr/external/dst/irReference/18904/%EC%A3%BC%EC%A3%BC%EA%B0%84%EB%8B%B4%ED%9A%8C.Kor..pdf#page=13)에서 발표 및 출시 목표 범위 분리.
+- [펄어비스 팬 콘텐츠 가이드라인](https://dokev.pearlabyss.com/ko/policy/index?type=contentguide&ver=ver1): 무료 공개 블로그의 스크린샷 사용 및 광고 수익 예외, 비공식 표기 조건.

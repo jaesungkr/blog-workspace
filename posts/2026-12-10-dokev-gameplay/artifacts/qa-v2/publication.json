@@ -1,0 +1,28 @@
+{
+  "url": "https://dop3n.tistory.com/entry/%ED%8E%84%EC%96%B4%EB%B9%84%EC%8A%A4-%EB%8F%84%EA%B9%A8%EB%B9%84DokeV-12%EC%9B%94-16%EC%9D%BC-%EC%83%88-%EC%98%81%EC%83%81-%EA%B3%B5%EA%B0%9C%E2%80%A6%EC%B6%9C%EC%8B%9C-%EB%AA%A9%ED%91%9C%EB%8A%94-2028%EB%85%84-%ED%95%98%EB%B0%98%EA%B8%B0",
+  "post_id": 192,
+  "published_at": "2026-12-10T13:13:27+09:00",
+  "visibility": "public",
+  "status": "published",
+  "public_category": "AI·개발/테크·산업",
+  "html": "artifacts/archive-fragment.html",
+  "verification": {
+    "headings": 5,
+    "toc_entries": 5,
+    "body_images_loaded": 5,
+    "body_images_with_alt": 5,
+    "table_rows": 3,
+    "representative_image": "공식 홈페이지 한글 도깨비 로고"
+  },
+  "archived_article_sha256": "7e125f6f5dc10bfeceac1f45ea76c2e6211e7c0a4ae78de145c800186f8dff35",
+  "approved_article_sha256": "3c848831f8b055c36ca28cfb08ceb9970bcf29ab5c98e50c186e16cc0b3275e5",
+  "archive_fragment_sha256": "05e6f2613b3794bed5b0bdbe7f4f2df17000b807f136ac75f575c950a48462d5",
+  "assets_sha256": {
+    "assets/dokev-announcement.jpg": "197c3854d5e4228a2283ea39a870342e3ddf9ff85c6a8ba3ee1a782158655ec1",
+    "assets/dokev-gallery-a.jpg": "21819efba061d894b0ada1bc9d5b1d3e5942e540f5323e4b9c804b54c30aee8c",
+    "assets/dokev-gallery-b.jpg": "9a71d79aafe21b40a6e27e80e65461df6b59aa7ac6bcdf096734a42c2f28b858",
+    "assets/dokev-gallery-c.jpg": "a5c0b82fad6948632b4d475fb6c4b6dda1f7c204df8d0875d002c18329f063c9",
+    "assets/dokev-gallery-d.jpg": "a68888e29ce4eb87a6a14471ffe81a19f2ae63fcb4bdf91b48b27468d10a48c5",
+    "assets/dokev-cover.jpg": "6614585847420ea00f2b443a8cc9dd237ab6b15e8e4c8f61307a3c82ed11a28f"
+  }
+}
