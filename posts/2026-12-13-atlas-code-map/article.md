@@ -1,5 +1,5 @@
 ---
-title: "Mac에서 Atlas 코드 지도로 바뀐 파일과 수정된 한 줄 찾기"
+title: "코드 리뷰할 때 어떤 파일부터 볼지, Atlas로 찾아봤습니다"
 slug: atlas-code-map
 date: 2026-12-13
 category: "Log"
