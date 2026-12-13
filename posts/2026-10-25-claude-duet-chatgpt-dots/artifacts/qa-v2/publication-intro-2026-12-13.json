@@ -1,0 +1,17 @@
+{
+  "post_id": 151,
+  "url": "https://dop3n.tistory.com/151",
+  "base_commit": "10092dd1aa151990b24c6e2b2966b4d9e1f3d4e9",
+  "patch_sha256": "f361c58d66b28d6aa8df025f794807b9210e6db2be200f7ff78932841fa0ae52",
+  "article_sha256": "ea25ea7e544594559964aec3b2d6b865eb247d484660fd90541720ad3fcdbb0b",
+  "public_verification_by": "Dot",
+  "verified_on": "2026-12-13",
+  "original_publication": "2026-10-25T09:20:32+09:00",
+  "live_approved_paragraph_matches": 2,
+  "unchanged_title": true,
+  "html_outside_replacement_byte_identical": true,
+  "h2_count": 7,
+  "toc_links": 7,
+  "table_body_rows": 8,
+  "original_images_and_alts_preserved": 2
+}

@@ -27,13 +27,9 @@ sources:
 
 안녕하세요. dev.log입니다.
 
-**한국에서도 Claude Duet을 대기 신청 없이 쓸 수 있습니다.** 한국에서 결제하는 Pro·Max·Ultra 가입자는 웹이나 iOS·Android·Mac 앱에서 기존 계정으로 시작하면 됩니다. Team은 조직 설정에 따라 이용할 수 있습니다. [정식 출시 발표](https://claude.com/ko/resources/articles/claude-duet-waitlist-lifted), [지원 국가와 시작 방법](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+아침마다 오늘 참석할 회의와 미리 읽어 둘 메일을 한 번에 정리해 주는 비서가 있다면, 출근길에도 회의 준비를 시작할 수 있습니다. Claude Duet(클로드 듀엣)에서는 앤트로픽의 AI 비서 Claude에게 이런 일을 맡길 수 있습니다. 메일과 캘린더를 연결하면 Duet이 아침에 그날의 일정과 우선순위를 먼저 알려줍니다. 매주 같은 시간에 회의 자료를 정리하는 일도 맡길 수 있습니다.
 
-내일 회의를 준비하려면 지난 회의록을 읽고, 메일에 들어온 수정 요청과 바뀐 일정을 대조해야 합니다. AI에게 자료를 정리해 달라고 한 뒤에도 새로운 메일이 오면 다시 확인을 요청하게 됩니다. 이때 “회의 전까지 변경 사항을 계속 확인하고, 결정할 일이 생기면 알려줘”라고 맡길 수 있다면 사용자가 직접 챙기는 일은 어떻게 달라질까요?
-
-Claude Duet은 연결된 업무 앱을 살피고 자료와 다음 행동을 준비하는 Anthropic의 별도 앱입니다. ChatGPT Dots는 ChatGPT 안에서 만드는 개인 에이전트로, 계속 맡겨둔 일을 관리하며 필요한 작업을 ChatGPT Work나 Codex에 나눠 맡길 수 있습니다. 여기서 **에이전트**란 요청을 읽고 필요한 자료와 도구를 골라 여러 단계를 수행하는 AI를 뜻합니다. 두 제품은 그 작업을 대화 사이에도 이어가도록 설계됐습니다. [Duet 제품 소개](https://claude.com/product/claude-duet), [Dots 소개](https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026)
-
-10월 25일 처음 이 글을 쓸 때 Duet은 미국 가입자에게 초대를 보내던 연구 프리뷰였습니다. Anthropic의 정식 출시 발표일은 12월 10일이고, 한국에는 12월 11일 소식이 전해졌습니다. [국내 보도](https://zerowiz.com/magazine/news/2026-12-11-anthropic-claude-duet-launch)
+한국에서도 이제 대기 신청 없이 Duet을 쓸 수 있습니다. 한국에서 결제하는 Pro·Max·Ultra 가입자는 기존 계정으로 웹이나 iOS·Android·Mac 앱에서 시작할 수 있습니다. Team은 조직 설정에 따라 이용할 수 있습니다.
 
 ### Claude Duet은 어디에서 무엇을 하나요?
 
