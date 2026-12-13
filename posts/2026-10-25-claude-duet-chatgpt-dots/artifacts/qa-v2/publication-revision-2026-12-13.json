@@ -1,0 +1,31 @@
+{
+  "post_id": 151,
+  "url": "https://dop3n.tistory.com/151",
+  "revision_date": "2026-12-13",
+  "first_published_at": "2026-10-25T09:20:00+09:00",
+  "approved_patch_sha256": "700892567a5ba7014885ad89478a683159745aa1cda5daa63daea6f95f660738",
+  "article_sha256": "862613256df03fe50e65add258b854d47fe1da54abbc88d6a950fc2670ca3db4",
+  "source_review": "Codex 독립 검토자 source 통과",
+  "archive_image_sha256": {
+    "duet-tasks-screen": "d39ef22562f6b05453eed55ea3fdf9391bc94b1b0c4832305cb0b3476fc8ce18",
+    "dots-ongoing-screen": "3badfaafcea0625b07ca068898505cb3fa984196a556aef9bc3ce9b028524de1"
+  },
+  "public_verification_by": "Dot",
+  "public_verification": {
+    "existing_editor": "/manage/newpost/151",
+    "matched_candidate_paragraphs": 14,
+    "matched_candidate_table_rows": 4,
+    "table_data_rows": 8,
+    "headings_and_toc_entries": 7,
+    "loaded_image_widths_px": [
+      970,
+      600
+    ],
+    "checked": [
+      "한국 출시 도입과 수정 이력",
+      "기존 제목과 최초 발행 시각",
+      "기존 CSS와 두 이미지 저장 경로",
+      "티스토리 편집기의 갱신된 첨부 서명 유지"
+    ]
+  }
+}

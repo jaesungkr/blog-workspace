@@ -27,17 +27,19 @@ sources:
 
 안녕하세요. dev.log입니다.
 
+**한국에서도 Claude Duet을 대기 신청 없이 쓸 수 있습니다.** 한국에서 결제하는 Pro·Max·Ultra 가입자는 웹이나 iOS·Android·Mac 앱에서 기존 계정으로 시작하면 됩니다. Team은 조직 설정에 따라 이용할 수 있습니다. [정식 출시 발표](https://claude.com/ko/resources/articles/claude-duet-waitlist-lifted), [지원 국가와 시작 방법](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+
 내일 회의를 준비하려면 지난 회의록을 읽고, 메일에 들어온 수정 요청과 바뀐 일정을 대조해야 합니다. AI에게 자료를 정리해 달라고 한 뒤에도 새로운 메일이 오면 다시 확인을 요청하게 됩니다. 이때 “회의 전까지 변경 사항을 계속 확인하고, 결정할 일이 생기면 알려줘”라고 맡길 수 있다면 사용자가 직접 챙기는 일은 어떻게 달라질까요?
 
 Claude Duet은 연결된 업무 앱을 살피고 자료와 다음 행동을 준비하는 Anthropic의 별도 앱입니다. ChatGPT Dots는 ChatGPT 안에서 만드는 개인 에이전트로, 계속 맡겨둔 일을 관리하며 필요한 작업을 ChatGPT Work나 Codex에 나눠 맡길 수 있습니다. 여기서 **에이전트**란 요청을 읽고 필요한 자료와 도구를 골라 여러 단계를 수행하는 AI를 뜻합니다. 두 제품은 그 작업을 대화 사이에도 이어가도록 설계됐습니다. [Duet 제품 소개](https://claude.com/product/claude-duet), [Dots 소개](https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026)
 
-정보 확인 기준일은 **2026년 10월 25일**입니다. Duet은 미국에서 대기 명단을 통해 제공하는 연구 프리뷰이고, Dots는 대상 계정에 점진적으로 배포되고 있습니다.
+10월 25일 처음 이 글을 쓸 때 Duet은 미국 가입자에게 초대를 보내던 연구 프리뷰였습니다. Anthropic의 정식 출시 발표일은 12월 10일이고, 한국에는 12월 11일 소식이 전해졌습니다. [국내 보도](https://zerowiz.com/magazine/news/2026-12-11-anthropic-claude-duet-launch)
 
 ### Claude Duet은 어디에서 무엇을 하나요?
 
-Anthropic은 10월 21일 Duet의 연구 프리뷰를 발표했습니다. iOS·Android에서는 기존 Claude 앱과 분리된 앱을 쓰고, 컴퓨터에서는 claude.ai에서 이용합니다. 기존 Claude 계정의 메모리, 스킬, 연결된 앱을 가져옵니다. 메모리는 이전에 공유한 정보를 기억해두는 기능이며, 스킬은 특정 업무를 수행하는 지침입니다. [공식 발표](https://claude.com/resources/articles/claude-duet)
+Duet은 기존 Claude 계정에 저장된 메모리와 스킬, 연결한 앱을 가져옵니다. 메모리는 이전에 공유한 정보이고, 스킬은 특정 업무를 수행할 때 따르는 지침입니다.
 
-시작하려면 [제품 페이지](https://claude.com/product/claude-duet)의 대기 명단에 Claude 계정 이메일로 신청하고 초대를 받아야 합니다. 이후 메일·캘린더처럼 필요한 앱을 연결하고, 텍스트를 입력하거나 음성으로 일을 요청합니다. 예를 들어 회의 상대 회사의 사전 자료를 부탁하면, Duet이 사용할 앱과 작업 단계를 정하고 클라우드 컴퓨터에서 자료를 준비합니다. 앱을 닫아도 작업은 이어집니다. 진행 상황은 **Tasks**, 완성된 파일은 **Make** 탭에서 확인하며, 완료되거나 판단이 필요하면 주 대화에 메시지를 보냅니다. [시작 안내](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+[Duet 웹](https://claude.ai/duet)이나 앱에 로그인한 뒤 메일·캘린더처럼 필요한 앱을 연결하고, 텍스트를 입력하거나 음성으로 일을 요청합니다. 예를 들어 회의 상대 회사의 사전 자료를 부탁하면, Duet이 사용할 앱과 작업 단계를 정하고 클라우드 컴퓨터에서 자료를 준비합니다. 앱을 닫아도 작업은 이어집니다. 진행 상황은 **Tasks**, 완성된 파일은 **Make** 탭에서 확인하며, 완료되거나 판단이 필요하면 주 대화에 메시지를 보냅니다. [시작 안내](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
 Anthropic이 공개한 Tasks 화면에서는 ‘Ready for review’와 ‘Needs input’으로 검토할 작업과 사용자 입력을 기다리는 작업을 구분합니다. [작업 목록 예시](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)
 
@@ -45,7 +47,7 @@ Anthropic이 공개한 Tasks 화면에서는 ‘Ready for review’와 ‘Needs 
 
 Duet은 아침에 주요 업무를 요약하고, 낮에도 연결된 계정을 확인합니다. 사용자가 화면을 열어 기다리지 않아도 서버에서 처리하는 일을 **백그라운드 작업**이라고 합니다. Duet은 계정을 몇 시간 간격으로 확인하므로, 확인 사이에 들어온 긴급한 소식은 다음 확인까지 놓칠 수 있습니다. [공식 발표](https://claude.com/resources/articles/claude-duet)
 
-[Claude Code](https://claude.com/product/claude-code)는 코드 수정·테스트 등 개발 작업을 맡기는 제품입니다. Duet은 메일과 일정 등 여러 업무를 살피는 용도이며, 공개 문서에는 기존 Claude Code 작업을 이어받는 기능이 명시돼 있지 않습니다.
+Duet에서 Claude Code 세션을 시작하고, 접근을 허용한 세션에 후속 작업을 요청할 수도 있습니다. [정식판의 개발 작업 연동](https://claude.com/ko/resources/articles/claude-duet-waitlist-lifted)
 
 ### ChatGPT Dots는 ChatGPT 안에서 만드는 개인 에이전트
 
@@ -79,34 +81,36 @@ Dots에는 “내일 회의까지 안건과 미응답 사항을 관리하고, �
 
 | 항목 | Claude Duet | ChatGPT Dots |
 |---|---|---|
-| 제품의 성격 | 별도 모바일 앱·웹 경험 | ChatGPT 안의 개인 에이전트 |
+| 제품의 성격 | 별도 앱(iOS·Android·Mac)과 웹 | ChatGPT 안의 개인 에이전트 |
 | 작업을 시작하는 계기 | 사용자 요청·아침 요약·주기적 계정 확인 | 사용자 요청·일정·지원되는 사건·후속 판단 |
 | 지속 작업 | 클라우드에서 처리하며 몇 시간 간격으로 계정 확인 | 클라우드에서 후속 작업을 관리하고 Work·Codex에 위임 |
 | 앱 연결 | Claude 계정의 커넥터·스킬 등을 사용 | 플러그인·연락 수단·개인 컴퓨터를 구분해 연결 |
 | 알림 | 완료되거나 판단이 필요할 때 알림 | 정한 조건과 연락 수단에 따라 결과·결정 요청 전달 |
-| 승인 | 전송·결제·서명·삭제 전에 승인하도록 설계 | 지시·권한·규칙을 자동 심사해 실행·승인·사용자 처리 결정 |
-| 이용 단계 | 미국 Pro·Max 대상 대기 명단 연구 프리뷰 | 적격 계정에 점진적 배포 |
-| 사용량 | 백그라운드 확인도 Claude 한도에 포함 | 대화와 위임한 Work·Codex 작업의 계산이 다름 |
+| 승인 | 결제·삭제 등 위험이 큰 행동은 승인 요청 | 지시·권한·규칙을 자동 심사해 실행·승인·사용자 처리 결정 |
+| 이용 단계 | 한국 지원, 개인 유료 요금제와 활성화된 Team | Pro 제공, Plus 순차 배포, 조직 계정은 자격·설정에 따름 |
+| 사용량 | 기존 Claude 한도 공유, 선제적 확인은 주간 한도에만 반영 | Pro·Business Premium에서는 대화와 위임 작업의 한도를 구분 |
 
-표의 근거: [Duet 발표](https://claude.com/resources/articles/claude-duet), [Dots 작업 문서](https://learn.chatgpt.com/docs/dots/tasks-and-memory), [Dots 승인 문서](https://learn.chatgpt.com/docs/dots/controls)
+표의 근거는 [Duet 도움말](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet), [Dots 이용 조건](https://learn.chatgpt.com/docs/dots#access), [Dots 승인 문서](https://learn.chatgpt.com/docs/dots/controls)에서 확인할 수 있습니다.
 
 ### 맡긴 일을 확인하고 멈추는 방법
 
-Duet은 전송·결제·서명·삭제 전에 내용을 보여주고 승인을 기다리도록 설계됐습니다. Tasks에서 진행 방향을 바꿀 수 있고, 연결된 앱을 해제하면 이후 접근이 중단됩니다. 이미 기억한 정보는 별도 메모리 초기화가 필요합니다. 전체 작업을 한 번에 멈추는 구체적인 조작법은 확인한 문서에 없습니다. [안전·개인정보 후속 설명](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)
+Duet은 결제·삭제 등 위험이 큰 행동을 하기 전에 승인을 요청하도록 설계됐습니다. Tasks에서 진행 방향을 바꿀 수 있고, 연결을 해제하면 해당 앱에 대한 접근이 중단됩니다. 이전에 읽은 내용은 대화나 메모리에 남을 수 있습니다. [Duet 도움말](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
 Dots는 외부 계정이나 정보 공유에 영향을 주는 행동을 자동 심사합니다. 기존 지시와 권한에 따라 바로 수행하거나, 승인을 요청하거나, 사용자에게 단계를 넘깁니다. 특정 범위의 향후 행동도 지시로 허용할 수 있습니다. 고객 메시지는 항상 확인받도록 하는 등의 **Custom rules**를 추가할 수 있지만, 이 규칙도 실수 가능성이 있으며 기본 안전 요건을 해제하지 못합니다. [통제 문서](https://learn.chatgpt.com/docs/dots/controls)
 
-Dots의 진행 상황은 데스크톱 프로필의 **Activity**, 예약 작업은 **Scheduled**에서 봅니다. **Pause**는 현재 주 작업을 멈춥니다. 따로 맡긴 작업은 Activity에서, 향후 예약 실행은 Scheduled에서 각각 중단해야 합니다. 중단해도 이미 보낸 메시지나 완료된 변경은 되돌아오지 않습니다. 클라우드 브라우저는 **Take over**로 직접 조작할 수 있지만, Duet 프리뷰는 브라우저 보기와 제어권 인수를 지원하지 않습니다. [Dots 통제](https://learn.chatgpt.com/docs/dots/controls), [Dots 브라우저](https://learn.chatgpt.com/docs/dots/computers-and-apps), [Duet 제한](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+Dots의 진행 상황은 데스크톱 프로필의 **Activity**, 예약 작업은 **Scheduled**에서 봅니다. **Pause**는 현재 주 작업을 멈춥니다. 따로 맡긴 작업은 Activity에서, 향후 예약 실행은 Scheduled에서 각각 중단해야 합니다. 중단해도 이미 보낸 메시지나 완료된 변경은 되돌아오지 않습니다. 클라우드 브라우저는 **Take over**로 직접 조작할 수 있습니다. Duet에서도 브라우저 화면을 보다가 로그인처럼 직접 처리할 단계에서 제어권을 넘겨받을 수 있습니다. [Dots 통제](https://learn.chatgpt.com/docs/dots/controls), [Dots 브라우저](https://learn.chatgpt.com/docs/dots/computers-and-apps), [Duet 브라우저](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
 Anthropic은 10월 23일 별도 안전 설명에서 행동 심사, 민감정보 검사, 인증정보 분리와 외부 침투 테스트를 설명했습니다. 같은 문서는 보호 장치의 누락과 오탐 가능성도 인정합니다. 이 설명은 회사가 공개한 설계와 평가입니다. 이번 조사에서는 두 제품의 안전성을 비교한 독립 검증 자료를 확보하지 못했습니다. [Duet 안전 설명](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security)
 
 ### 한국에서의 이용 조건과 사용량
 
-Duet은 현재 미국 Claude 계정의 Pro·Max 가입자가 초대를 받아야 이용할 수 있습니다. 한국 계정은 대상에 포함되지 않고 Team·Enterprise도 아직 지원하지 않습니다. 프리뷰에는 추가 요금이 없으며, 아침 요약과 계정 확인도 기존 5시간·주간 사용량에 반영됩니다. [최신 도움말](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+Team에서 Duet이 보이지 않으면 조직 소유자에게 활성화 여부를 확인하세요. 12월 17일부터 대부분의 지원 조직에서 기본으로 켜지며, 소유자가 계속 꺼 두거나 보안 설정에 따라 자동 활성화에서 제외될 수 있습니다. Enterprise는 담당자나 영업팀을 통해 비공개 베타를 신청합니다.
 
-Dots는 18세 초과 Pro 100·200·500 사용자 중 유럽경제지역·영국·스위스 밖의 사용자를 대상으로 합니다. 한국은 이 지역 제한상 대상에 들어가지만, 실제 계정 활성화는 점진적 배포에 달려 있습니다. Business Premium·Enterprise는 전 세계 배포 대상으로 안내되며 Enterprise는 관리자가 켜야 합니다. Plus는 대상 목록에 없습니다. 모바일 앱·데스크톱 앱·데스크톱 웹을 지원하고 모바일 웹은 지원하지 않습니다. [현재 이용 조건](https://learn.chatgpt.com/docs/dots#access)
+Duet에는 별도 구독료가 없습니다. 직접 맡긴 일에는 기존 요금제의 5시간·주간 한도가 적용되고, Duet이 먼저 준비하는 아침 브리핑과 주기적인 확인은 주간 한도에만 반영됩니다. 앱을 닫아도 작업은 이어지지만 연결된 앱은 몇 시간 간격으로 살피므로, 방금 도착한 메일을 곧바로 알려준다고 기대하기는 어렵습니다. [이용 조건과 사용량](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 
-dot과의 대화는 ChatGPT 사용량 한도에 포함되지 않지만, 위임한 Work·Codex 작업에는 해당 제품 한도가 적용됩니다. 더 깊은 작업의 허용량과 출시 첫 달 확대 한도를 안내하지만, 정확한 수치와 확인 1회당 소모량은 공개하지 않았습니다. 구체적인 비용 계산에는 계정에 적용된 최신 한도가 필요합니다. [사용량 안내](https://learn.chatgpt.com/docs/dots#access)
+Dots는 지원 지역에서 만 18세 이상 Pro 100·200·500 가입자에게 제공됩니다. Plus에는 순차 배포 중입니다. Business Standard·Premium, Enterprise·Edu·Healthcare는 워크스페이스 자격과 설정에 따라 이용할 수 있습니다. 모바일 앱·데스크톱 앱·데스크톱 웹에서 설정할 수 있습니다. [Dots 이용 조건](https://learn.chatgpt.com/docs/dots#access)
+
+Pro와 Business Premium에서는 dot과 나누는 대화가 ChatGPT 사용 한도에 포함되지 않습니다. dot이 Work나 Codex에 맡긴 일에는 각 제품의 한도가 적용됩니다. [Dots 사용량 안내](https://learn.chatgpt.com/docs/dots#access)
 
 ### 회의 준비부터 개발 후속 점검까지
 
@@ -114,6 +118,8 @@ Duet은 회사 조사 자료와 일정 확인을, Dots는 회의 자료 준비�
 
 **프로젝트 변경 추적**은 출시 채널·기획서·발표 자료를 연결해 변경에 맞춘 문구와 슬라이드를 준비하는 Dots의 공식 예시입니다. **개발 후속 점검**도 피드백 출처와 코드 프로젝트를 연결해 문제를 조사하고 코드 리뷰용 수정안을 준비하는 사례가 있습니다. 병합 여부는 사람이 판단합니다. [Dots 활용 예시](https://learn.chatgpt.com/docs/dots)
 
-메일·일정·청구서처럼 여러 업무 앱을 살피는 책임은 Duet의 공개 사례와 잘 맞습니다. Work·Codex에 업무를 나눠 맡기고 기존 로컬 Codex 작업도 이어가려는 개발자에게는 Dots의 위임 방식이 구체적으로 문서화돼 있습니다. 다만 Duet 제품 페이지의 Microsoft 365 로고와 달리 도움말은 아직 미지원이라고 명시하므로, 실제 연결 가능 여부는 도움말 조건으로 판단해야 합니다. [Duet 제품 페이지](https://claude.com/product/claude-duet), [현재 연결 제한](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+메일·일정·청구서처럼 여러 업무 앱을 살피는 책임은 Duet의 공개 사례와 잘 맞습니다. Work·Codex에 업무를 나눠 맡기고 기존 로컬 Codex 작업도 이어가려는 개발자에게는 Dots의 위임 방식이 구체적으로 문서화돼 있습니다.
 
 지속적인 업무 위임에서는 요청에 관리 대상과 기간, 알림 조건, 허용할 행동을 함께 담게 됩니다. 사용자는 결과물을 검토하는 일에 더해, AI가 언제 다시 확인하고 어디까지 행동할지 정합니다. 한국에서 사용하려면 두 제품의 차이와 함께, 내 계정으로 지금 이용할 수 있는지도 확인해야 합니다.
+
+*2026년 12월 13일 수정 — 한국 출시와 두 제품의 이용 조건을 반영했습니다.*
