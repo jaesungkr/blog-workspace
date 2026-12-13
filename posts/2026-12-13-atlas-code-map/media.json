@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "lead_id": "changed",
+  "items": [
+    {
+      "id": "changed",
+      "role": "lead",
+      "caption": "‘도서 대여’ 안의 ‘대여 규칙’을 보세요. 초록색 테두리가 붙은 limits가 이번에 바뀐 파일입니다.",
+      "alt": "Mac의 Atlas 지도에서 도서 대여와 대여 규칙 안에 초록색으로 표시된 limits와 +1 −1",
+      "placement": "body:changed",
+      "publish_path": "assets/atlas-mac-changed-file.png",
+      "width": 1290,
+      "height": 1650,
+      "sha256": "be966bdea0f6516c447b5852e00e5aa0e14012891e6ca5eaa9962e1eadbb935d",
+      "size_bytes": 142678,
+      "kind": "screenshot",
+      "origin": "first_party",
+      "rights": "Atlas MIT, 공개 합성 Shelf UI 자체 캡처. artifacts/Atlas-LICENSE",
+      "environment": "Mac Apple Silicon, Chrome, localhost",
+      "captured_at": "2026-12-13",
+      "status": "validated",
+      "processing": [
+        "원본 픽셀 유지, HTML 표시 영역만 조정"
+      ],
+      "redactions": [],
+      "claim_ids": [
+        "C07"
+      ],
+      "display_width": 460,
+      "mobile_scroll_width": 480
+    },
+    {
+      "id": "diff",
+      "role": "result",
+      "caption": "LOAN_DAYS 오른쪽에서 빨간 줄의 21과 초록 줄의 28을 비교합니다.",
+      "alt": "Mac의 Atlas 변경 화면에서 lib/loans/limits.ts의 이전 21일과 새 28일을 표시한 두 줄",
+      "placement": "body:diff",
+      "publish_path": "assets/atlas-mac-diff.png",
+      "width": 1290,
+      "height": 1650,
+      "sha256": "ad92404ab6b83302fccf5b875dd7d9c6a43166cab67fff47ee1beee802aab877",
+      "size_bytes": 143135,
+      "kind": "screenshot",
+      "origin": "first_party",
+      "rights": "Atlas MIT, 공개 합성 Shelf UI 자체 캡처. artifacts/Atlas-LICENSE",
+      "environment": "Mac Apple Silicon, Chrome, localhost",
+      "captured_at": "2026-12-13",
+      "status": "validated",
+      "processing": [
+        "원본 픽셀 유지, HTML 표시 영역만 조정"
+      ],
+      "redactions": [],
+      "claim_ids": [
+        "C07"
+      ],
+      "mobile_scroll_width": 590,
+      "display_width": 700
+    }
+  ]
+}

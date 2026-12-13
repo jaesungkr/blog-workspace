@@ -1,0 +1,11 @@
+{
+  "post_id": 193,
+  "published_url": "https://dop3n.tistory.com/193",
+  "published_at": "2026-12-14T00:09+09:00",
+  "submitted_fragment_sha256": "ea7e10aa7e240718aa4af3141a770469f2912bcad7ce64baa81ba3f6f54e6224",
+  "approval_record_sha256": "584544af71980b5fa4df287ce784e1159277b8fec232eb7d23b5c5b6084cbc0e",
+  "archived_fragment": "artifacts/tistory-fragment.redacted.txt",
+  "archived_fragment_note": "Signed attachment query parameters removed. The exact submitted fragment was retained separately.",
+  "post_publication_qa": "omitted at author preference",
+  "prepublication_media_verification": "The exact originals were downloaded from Tistory in the browser and their SHA-256 matched the two archived PNGs."
+}

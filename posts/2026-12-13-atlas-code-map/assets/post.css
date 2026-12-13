@@ -1,0 +1,13 @@
+/* Preserve raw Mac screenshots; display only their relevant viewport in compatible browsers. */
+@supports (object-view-box: inset(1%)) {
+  .devlog-rich [data-media-id="changed"] img {
+    object-view-box: inset(4% 6% 48% 35%);
+    aspect-ratio: 761 / 792;
+    height: auto;
+  }
+  .devlog-rich [data-media-id="diff"] img {
+    object-view-box: inset(0% 0% 73% 0%);
+    aspect-ratio: 1290 / 446;
+    height: auto;
+  }
+}
