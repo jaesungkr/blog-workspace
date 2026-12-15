@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "lead_id": "lists",
+  "items": [
+    {
+      "id": "lists",
+      "role": "lead",
+      "kind": "image",
+      "origin": "generated",
+      "alt": "정리 전에는 서울 식당, 경기 카페, 부산 식당이 내 장소 한 목록에 있습니다. 정리 후 서울 식당은 01 식당에, 경기 카페는 02 카페·디저트에, 부산 식당은 여행 · 부산에 속합니다.",
+      "caption": "실제 분류를 바탕으로 재구성한 예시입니다. 서울·경기의 장소는 유형에 따라, 부산 여행에서 들를 곳은 목적지에 따라 묶었습니다.",
+      "placement": "세 예시가 어느 목록에 들어가는지 설명한 문단 뒤",
+      "publish_path": "assets/naver-map-lists-v4.png",
+      "width": 1440,
+      "height": 1720,
+      "display_width": 720,
+      "sha256": "bd88f3e61a1f7bc58bef27f8a68058a976edc7bac9db3667a594ddd188c7e633",
+      "status": "validated",
+      "size_bytes": 115007
+    },
+    {
+      "id": "saved-screen",
+      "role": "result",
+      "kind": "screenshot",
+      "origin": "user_supplied",
+      "alt": "정리 후 네이버지도 저장 탭. 왼쪽에는 번호를 붙인 일상 목록 여섯 개와 저장 건수가, 오른쪽에는 비식별 처리한 지도가 보입니다.",
+      "caption": "실제 정리 후의 네이버지도 저장 화면입니다. 개인 저장 장소 이름과 위치를 알아볼 수 있는 표식은 가렸습니다. 작은 화면에서는 그림을 좌우로 밀어 보세요.",
+      "placement": "일상 목록 여섯 개의 건수 표 뒤",
+      "publish_path": "assets/naver-map-result-redacted.png",
+      "width": 2047,
+      "height": 1001,
+      "display_width": 916,
+      "mobile_scroll_width": 916,
+      "sha256": "22170ba11e536a3acadaf89e4cf99e1d423d6fc1945037161a3f4d658bc43d0e",
+      "status": "validated",
+      "size_bytes": 1535172
+    }
+  ]
+}

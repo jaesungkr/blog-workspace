@@ -1,0 +1,19 @@
+{
+  "status": "published",
+  "post_id": 194,
+  "published_url": "https://dop3n.tistory.com/entry/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%A7%80%EB%8F%84%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%9C-201%EA%B3%B3-AI%EB%A1%9C-%EC%A0%95%EB%A6%AC%ED%95%98%EA%B8%B0",
+  "published_at": "2026-12-15T11:43:36+09:00",
+  "published_category": [
+    "AI·개발",
+    "AI 이해·활용"
+  ],
+  "publication_metadata_source": "https://dop3n.tistory.com/rss",
+  "representative_image": "assets/naver-map-lists-v4.png",
+  "representative_image_also_in_body": true,
+  "submitted_fragment_sha256": "6dac144fa22e2d898b8008a300aeeb0e57b79b59e2312b77c9019f9d71061991",
+  "approval_record_sha256": "4c1f0b1db15aaa8b2ea1553c4f40e82be031182404fa95d628e015746d881f08",
+  "archived_fragment": "artifacts/tistory-fragment.redacted.txt",
+  "archived_fragment_sha256": "ea19a402775c52ea33cfe4cbad762f91379ef1a52a0794289b55f8547c98d02d",
+  "archived_fragment_note": "티스토리 이미지 첨부 두 개에서 서명 쿼리를 제거한 보관본입니다.",
+  "post_publication_qa": "작성자 요청에 따라 추가 시각 검사를 생략함."
+}
