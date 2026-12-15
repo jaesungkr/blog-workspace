@@ -1,0 +1,32 @@
+{
+  "status": "published",
+  "post_id": 196,
+  "published_url": "https://dop3n.tistory.com/196",
+  "published_at": "2026-12-15T19:28+09:00",
+  "published_category": [
+    "AI·개발",
+    "AI 이해·활용"
+  ],
+  "publication_metadata_source": "티스토리 글 관리 목록 확인 (한국 시간, 분 단위)",
+  "representative_image": "assets/openai-skydive-sidebar.webp",
+  "representative_image_also_in_body": true,
+  "representative_image_sha256": "e73c03a79450585d94f4aab0bdcb7a22562e6aef7b1c18bc52c5d0f1e0cfd802",
+  "body_image_sha256": {
+    "sidebar": "e73c03a79450585d94f4aab0bdcb7a22562e6aef7b1c18bc52c5d0f1e0cfd802",
+    "dock": "5bbbf3d3bc378ad7987ee6b000e8813838701b61971471bfed19171bcdf72af3"
+  },
+  "submitted_fragment_sha256": "3df8b822ea324b9b3819e5640c9b6a4a359f9ddacad97e04989cfbd7518721ca",
+  "approved_source_sha256": "b316d5fb725ea0ddde858528995b3d23a1b1d0bf6cfbca9d281d4a16dbd1c080",
+  "approval_record_sha256": "17d33163fca115ca455723d72d81c4b1eafadfafa34fe0f32f981f5a93221458",
+  "archived_fragment": "artifacts/tistory-fragment.redacted.txt",
+  "archived_fragment_sha256": "4c1d9b84cd8e62caacf2fd90fedcd513e16c94e5a15710c3683c84e9cda3a612",
+  "archived_fragment_note": "티스토리 첨부 참조와 서명 쿼리를 모두 제거한 보관용 사본입니다.",
+  "pre_publication_checks": {
+    "editor_preview": "본문 이미지 두 장의 로드와 대체 텍스트, 비교 문단, 표 한 개, 대표 이미지 선택을 확인했습니다.",
+    "remote_media_v2": "inconclusive",
+    "macos_final_page_qa": "not_completed",
+    "approval": "작성자 승인에 따라 Mac 최종 검사와 원격 이미지 검사 결과가 확정되기 전에 발행했습니다."
+  },
+  "post_publication_qa": "본문에 사용한 사이드바 화면을 대표 이미지로 별도 등록했습니다. 교체 후 공유 이미지와 글 주소, 발행 시각, 끝 문단을 확인했습니다. 별도의 레이아웃 검사는 진행하지 않았습니다.",
+  "representative_image_source": "https://openai.com/index/meet-skydive/"
+}

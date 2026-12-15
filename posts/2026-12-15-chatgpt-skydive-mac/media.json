@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "lead_id": "sidebar",
+  "items": [
+    {
+      "id": "sidebar",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "lead",
+      "source_url": "https://openai.com/index/meet-skydive/",
+      "publish_path": "assets/openai-skydive-sidebar.webp",
+      "rights": "© OpenAI, Meet Skydive (2026-12-14). 기능 설명을 위한 원문 인용. 별도 재배포 허락을 의미하지 않습니다.",
+      "alt": "ChatGPT 프로필 오른쪽의 회색 버튼 위에 Open Skydive가 표시된 화면",
+      "caption": "회색 버튼에 마우스를 올리면 ‘Open Skydive’가 표시됩니다.",
+      "placement": "도입의 프로필 버튼 설명 직후, 목차 앞",
+      "width": 3840,
+      "height": 2160,
+      "display_width": 760,
+      "sha256": "e73c03a79450585d94f4aab0bdcb7a22562e6aef7b1c18bc52c5d0f1e0cfd802",
+      "status": "validated",
+      "size_bytes": 87256
+    },
+    {
+      "id": "dock",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "action",
+      "source_url": "https://openai.com/index/meet-skydive/",
+      "publish_path": "assets/openai-skydive-dock.webp",
+      "rights": "© OpenAI, Meet Skydive (2026-12-14). 기능 설명을 위한 원문 인용. 별도 재배포 허락을 의미하지 않습니다.",
+      "alt": "Mac Dock에서 Skydive라는 이름이 표시된 파란색 포인터 아이콘",
+      "caption": "Dock에서는 파란색 포인터 모양의 아이콘으로 Skydive를 찾을 수 있습니다.",
+      "placement": "작업을 멈추는 Stop 버튼, Quit 설명 직후",
+      "width": 1920,
+      "height": 1080,
+      "display_width": 560,
+      "sha256": "5bbbf3d3bc378ad7987ee6b000e8813838701b61971471bfed19171bcdf72af3",
+      "status": "validated",
+      "size_bytes": 74518
+    }
+  ],
+  "representative_image": {
+    "id": "sidebar",
+    "publish_path": "assets/openai-skydive-sidebar.webp",
+    "width": 3840,
+    "height": 2160,
+    "size_bytes": 87256,
+    "sha256": "e73c03a79450585d94f4aab0bdcb7a22562e6aef7b1c18bc52c5d0f1e0cfd802",
+    "alt": "ChatGPT 프로필 오른쪽의 회색 버튼 위에 Open Skydive가 표시된 화면",
+    "origin": "official",
+    "source_url": "https://openai.com/index/meet-skydive/",
+    "also_in_body": true
+  }
+}

@@ -1,0 +1,21 @@
+/* Three short columns. The standard 620px table hides the hours on phones. */
+@media (max-width: 735px) {
+  .devlog-rich .rich-table-wrap table {
+    min-width: 0;
+    table-layout: fixed;
+    font-size: 14px;
+  }
+  .devlog-rich .rich-table-wrap th,
+  .devlog-rich .rich-table-wrap td {
+    padding: 10px 5px;
+    overflow-wrap: anywhere;
+    vertical-align: middle;
+  }
+  .devlog-rich .rich-table-wrap th:first-child { width: 36%; }
+  .devlog-rich .rich-table-wrap th:nth-child(2) { width: 27%; }
+  .devlog-rich .rich-table-wrap th:last-child { width: 37%; }
+}
+.devlog-rich .rich-table-wrap :is(th, td):last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

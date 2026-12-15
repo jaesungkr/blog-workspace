@@ -1,0 +1,510 @@
+<style>
+.devlog-rich,
+.devlog-rich * {
+  box-sizing: border-box;
+}
+
+/* v2: source-frozen article surface validated by one final light/dark gate. */
+.devlog-rich {
+  --rich-canvas: 980px;
+  --rich-reading: 760px;
+  --rich-surface: #ffffff;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #1d1d1f;
+  --rich-body: #333333;
+  --rich-muted: #636366;
+  --rich-link: #0066cc;
+  --rich-border: #e0e0e0;
+  --rich-alt: #f5f5f7;
+  --rich-code-bg: #f0f0f0;
+  --rich-code-text: #333333;
+  --rich-pre-bg: #f6f6f6;
+  width: min(100%, var(--rich-canvas));
+  margin: 0 auto;
+  background: var(--rich-surface);
+  color: var(--rich-text);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  line-height: 1.47;
+}
+
+/* hELLO 스킨의 다크모드(html.dark) 대응 */
+.dark .devlog-rich {
+  --rich-surface: #1e1f21;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #f5f5f7;
+  --rich-body: #d1d1d6;
+  --rich-muted: #a1a1aa;
+  --rich-link: #66b3ff;
+  --rich-border: #3a3a3c;
+  --rich-alt: #2a2b2e;
+  --rich-code-bg: #333438;
+  --rich-code-text: #f5f5f7;
+  --rich-pre-bg: #252629;
+}
+
+.devlog-rich a {
+  color: var(--rich-link);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.devlog-rich a:hover {
+  text-decoration: underline;
+}
+
+/* Native benchmark figures retain readable labels in both publication themes. */
+.devlog-rich__benchmark {
+  width: min(100%, var(--rich-reading));
+  margin: 32px auto;
+  padding: 24px 20px;
+  border: 1px solid var(--rich-border);
+  border-radius: 14px;
+  background: var(--rich-surface);
+  color: var(--rich-body);
+}
+.devlog-rich__benchmark-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--rich-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.devlog-rich__benchmark-axis,
+.devlog-rich__benchmark-cost {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--rich-muted);
+}
+.devlog-rich__benchmark-group { margin: 24px 0; }
+.devlog-rich__benchmark-group-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.devlog-rich__benchmark-row { margin: 0 0 16px; }
+.devlog-rich__benchmark-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.devlog-rich__benchmark-label strong { flex-shrink: 0; }
+.devlog-rich__benchmark-track {
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--rich-border);
+}
+.devlog-rich__benchmark-track > span { display: block; height: 100%; }
+.devlog-rich__benchmark-track .is-sol { background: #c18a20; }
+.devlog-rich__benchmark-track .is-opus { background: #426be0; }
+.devlog-rich__benchmark-track .is-astra { background: #9365cf; }
+.devlog-rich__benchmark-track .is-neutral { background: #85858e; }
+.devlog-rich__benchmark > .devlog-rich__caption { margin-bottom: 0; }
+
+.devlog-rich__section {
+  padding: 56px 32px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__section.is-alt {
+  background: var(--rich-alt);
+}
+
+.devlog-rich__section.is-intro {
+  padding-top: 72px;
+  padding-bottom: 48px;
+}
+
+.devlog-rich__section.is-toc {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.devlog-rich__section > p,
+.devlog-rich__section > h2,
+.devlog-rich__section > h3,
+.devlog-rich__section > h4,
+.devlog-rich__section > ul,
+.devlog-rich__section > ol,
+.devlog-rich__section > blockquote,
+.devlog-rich__section > .rich-table-wrap,
+.devlog-rich__toc {
+  width: min(100%, var(--rich-reading));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Markdown conversion puts a margin directly on <pre>. Override only code
+   blocks so their left and right edges follow the reading column in Tistory. */
+.devlog-rich__section > pre {
+  width: min(100%, var(--rich-reading)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.devlog-rich__section > h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--rich-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  word-break: keep-all;
+  scroll-margin-top: 24px;
+}
+
+.devlog-rich__section > h3,
+.devlog-rich__section > h4 {
+  color: var(--rich-text);
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.devlog-rich__section > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+  color: var(--rich-body);
+  font-size: 17px;
+  letter-spacing: -0.018em;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.devlog-rich__section > ul,
+.devlog-rich__section > ol {
+  color: var(--rich-body);
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+/* Tistory skins often reset list markers globally. Restore them inside the
+   rich fragment so Markdown bullets remain visible after HTML paste. */
+.devlog-rich__section > ul {
+  list-style: disc outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ol,
+.devlog-rich__toc ol {
+  list-style: decimal outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ul > li,
+.devlog-rich__section > ol > li,
+.devlog-rich__toc li {
+  display: list-item !important;
+}
+
+.devlog-rich__section > ul > li + li,
+.devlog-rich__section > ol > li + li {
+  margin-top: 0.4em !important;
+}
+
+.devlog-rich__section > ul + p,
+.devlog-rich__section > ol + p {
+  margin-top: 1.15em !important;
+}
+
+.devlog-rich :not(pre) > code {
+  background: var(--rich-code-bg);
+  color: var(--rich-code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Markdown blockquotes are neutral quote/input boxes. No prompt labels are added. */
+.devlog-rich .devlog-rich__section > blockquote {
+  box-sizing: border-box !important;
+  width: min(100%, var(--rich-reading)) !important;
+  max-width: 100% !important;
+  margin: 24px auto !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--rich-border) !important;
+  border-left: 3px solid var(--rich-link) !important;
+  border-radius: 12px !important;
+  background: var(--rich-pre-bg) !important;
+  color: var(--rich-body) !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 735px) {
+  .devlog-rich .devlog-rich__section > blockquote {
+    padding: 16px !important;
+  }
+}
+
+.devlog-rich__toc {
+  padding: 24px 26px;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__toc-title {
+  margin: 0 0 12px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.devlog-rich__toc ol {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.devlog-rich__figure {
+  width: min(100%, var(--rich-media-width, 916px));
+  margin: 36px auto;
+}
+
+.devlog-rich__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: clip;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__media-scroll {
+  width: 100%;
+}
+.devlog-rich__native-image.devlog-rich__image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.devlog-rich__native-image figure.imageblock {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  transform: none !important;
+}
+.devlog-rich__native-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__poster {
+  display: none;
+}
+
+.devlog-rich__caption {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.devlog-rich__credit {
+  white-space: normal;
+}
+
+.devlog-rich .rich-table-wrap {
+  margin-top: 28px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.devlog-rich .rich-table-wrap table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: var(--rich-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.devlog-rich .rich-table-wrap th,
+.devlog-rich .rich-table-wrap td {
+  padding: 11px 13px;
+  border: 1px solid var(--rich-border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+}
+
+.devlog-rich .rich-table-wrap th {
+  background: var(--rich-alt);
+  color: var(--rich-text);
+  font-weight: 700;
+}
+
+.devlog-rich pre {
+  max-width: var(--rich-reading);
+  overflow-x: auto;
+  background: var(--rich-pre-bg);
+  color: var(--rich-body);
+}
+
+/* Tistory/Markdown inline styles must not pin the article to light colors. */
+.dark .devlog-rich a[style] {
+  color: var(--rich-link) !important;
+}
+
+.dark .devlog-rich :not(pre) > code[style] {
+  background: var(--rich-code-bg) !important;
+  color: var(--rich-code-text) !important;
+}
+
+.dark .devlog-rich pre[style] {
+  background: var(--rich-pre-bg) !important;
+  border-color: var(--rich-border) !important;
+  color: var(--rich-body) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devlog-rich__motion {
+    display: none;
+  }
+
+  .devlog-rich__poster {
+    display: block;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .devlog-rich__section,
+  .devlog-rich__section.is-intro {
+    padding: 48px 20px;
+  }
+
+  .devlog-rich__section.is-toc {
+    padding: 28px 20px 40px;
+  }
+
+  .devlog-rich__section > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .devlog-rich__toc {
+    padding: 20px;
+  }
+
+  .devlog-rich__figure {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__media-scroll {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__image {
+    width: var(--rich-mobile-scroll-width, 720px);
+    max-width: none;
+  }
+}
+
+/* Three short columns. The standard 620px table hides the hours on phones. */
+@media (max-width: 735px) {
+  .devlog-rich .rich-table-wrap table {
+    min-width: 0;
+    table-layout: fixed;
+    font-size: 14px;
+  }
+  .devlog-rich .rich-table-wrap th,
+  .devlog-rich .rich-table-wrap td {
+    padding: 10px 5px;
+    overflow-wrap: anywhere;
+    vertical-align: middle;
+  }
+  .devlog-rich .rich-table-wrap th:first-child { width: 36%; }
+  .devlog-rich .rich-table-wrap th:nth-child(2) { width: 27%; }
+  .devlog-rich .rich-table-wrap th:last-child { width: 37%; }
+}
+.devlog-rich .rich-table-wrap :is(th, td):last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+</style>
+<article class="devlog-rich">
+<section class="devlog-rich__section is-intro">
+<p>안녕하세요. dev.log입니다.</p>
+<p>맥용 챗GPT 앱에 추가된 <strong>스카이다이브(Skydive)</strong>는 사용자와 같은 화면을 보며 클릭과 입력을 대신해 주는 기능입니다. 챗GPT가 작업하는 도중에도 말로 요청을 바꿀 수 있습니다.</p>
+<p>예를 들어 발표 자료에서 원형 차트를 선택하고 “이걸 막대그래프로 바꿔 줘”라고 부탁해 보세요. 챗GPT가 차트 메뉴를 열었을 때 “아, 가로 막대로 해 줘”라고 덧붙일 수 있습니다. 마음에 드는 모양이 보이면 마우스를 움직여 직접 골라도 됩니다.</p>
+<p>같은 슬라이드를 보면서 옆 사람에게 편집을 부탁하는 것과 비슷합니다. 메뉴를 보며 원하는 모양을 정하면 처음에 설명할 내용도, 나중에 고칠 부분도 줄일 수 있습니다.</p>
+<p><a href="https://openai.com/index/meet-skydive/" style="color:#1a73e8;text-decoration:none;" target="_blank">OpenAI의 설명</a>에 따르면 기존 챗GPT는 컴퓨터를 조작할 때 시스템에 화면 캡처를 요청했습니다. 그 이미지를 보고 버튼을 누른 뒤에는 새 캡처를 받아 어떤 메뉴가 열렸는지 확인했습니다. 스카이다이브는 메뉴가 열리는 동안에도 맥 화면 전체를 실시간 영상으로 계속 받습니다. 음성 대화를 켜 두면 메뉴를 보며 덧붙이는 말도 그때그때 챗GPT에 전달됩니다.</p>
+<p>처음에는 연습용 파일을 준비하고 Mac용 ChatGPT를 엽니다. 왼쪽 사이드바 맨 아래에서 <a href="https://openai.com/index/meet-skydive/" style="color:#1a73e8;text-decoration:none;" target="_blank">프로필 오른쪽의 회색 버튼</a>을 누르면 설정을 시작합니다.</p>
+<div class="devlog-rich__figure" data-media-id="sidebar" style="--rich-media-width:760px"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|REDACTED|CDM|1.3|{"originWidth":3840,"originHeight":2160,"style":"alignCenter","filename":"openai-skydive-sidebar.webp","alt":"ChatGPT 프로필 오른쪽의 회색 버튼 위에 Open Skydive가 표시된 화면"}_##]</div><p class="devlog-rich__caption">회색 버튼에 마우스를 올리면 ‘Open Skydive’가 표시됩니다.</p></div>
+</section>
+<section class="devlog-rich__section is-toc">
+<nav class="devlog-rich__toc" aria-label="글 목차"><p class="devlog-rich__toc-title">목차</p><ol>
+<li><a href="#skydive-버튼이-보이지-않을-때">Skydive 버튼이 보이지 않을 때</a></li>
+<li><a href="#mac에서-처음-설정할-권한과-단축키">Mac에서 처음 설정할 권한과 단축키</a></li>
+<li><a href="#연습용-슬라이드-한-장만-바꾸기">연습용 슬라이드 한 장만 바꾸기</a></li>
+<li><a href="#작업을-멈추고-음성-연결-끊기">작업을 멈추고 음성 연결 끊기</a></li>
+<li><a href="#요금제별-skydive-사용-시간">요금제별 Skydive 사용 시간</a></li>
+</ol></nav></section>
+<section class="devlog-rich__section" aria-labelledby="skydive-버튼이-보이지-않을-때">
+<h2 id="skydive-버튼이-보이지-않을-때">Skydive 버튼이 보이지 않을 때</h2>
+<p>2026년 12월 15일 현재 <a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" style="color:#1a73e8;text-decoration:none;" target="_blank">한국</a>에서 Skydive를 쓸 수 있는 개인 요금제는 <strong>Pro 100·200·500</strong>입니다. 회사에서 ChatGPT Business를 쓴다면 <strong>Premium</strong> 좌석을 배정받아야 합니다. <a href="https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac" style="color:#1a73e8;text-decoration:none;" target="_blank">OpenAI 도움말</a>에 따르면 Plus와 Business Standard에서는 쓸 수 없고, Windows도 아직 지원하지 않습니다.</p>
+<p>버튼이 보이지 않으면 먼저 Pro 계정으로 로그인했는지 확인하세요. 회사 계정이라면 Premium 좌석이 있는 워크스페이스를 선택했는지 살펴보세요. 앱 메뉴에서 <strong>Check for Updates</strong>를 눌러 새 버전이 있으면 설치합니다. 이미 최신 버전인 경우에도 앱을 완전히 종료했다가 다시 여세요. OpenAI가 <a href="https://learn.chatgpt.com/docs/features/skydive#access" style="color:#1a73e8;text-decoration:none;" target="_blank">순차적으로 배포하고 있어</a> 대상 계정에도 버튼이 늦게 나타날 수 있습니다.</p>
+<p><a href="https://learn.chatgpt.com/docs/features/skydive#get-started" style="color:#1a73e8;text-decoration:none;" target="_blank">ChatGPT Learn의 미리보기</a>에서는 계정에 기능이 열리기 전에도 프로필 옆 버튼과 마이크를 누르는 순서를 볼 수 있습니다. ‘Preview only’라고 적힌 모의 체험이라 내 화면이나 마이크에 접근하지 않습니다. 작성 당시 Mac이 오프라인이라 실제 앱 동작과 계정별 배포 여부는 확인하지 못했습니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="mac에서-처음-설정할-권한과-단축키">
+<h2 id="mac에서-처음-설정할-권한과-단축키">Mac에서 처음 설정할 권한과 단축키</h2>
+<p>화면 접근을 허용하면 Skydive가 작업 중인 Mac 화면 전체를 실시간으로 볼 수 있습니다. 다른 창에 띄워 둔 고객 명단이나 메신저 알림까지 보일 수 있으니 화면을 공유하기 전에 민감한 창을 닫고 알림을 잠시 꺼 두세요.</p>
+<p>화면을 보고 버튼을 찾을 때와 대신 누를 때는 <a href="https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac" style="color:#1a73e8;text-decoration:none;" target="_blank">Mac에서 허용할 권한</a>이 다릅니다.</p>
+<ul><li><strong>화면 기록(Screen Recording)</strong>을 허용하면 Skydive가 화면을 보면서 메뉴와 버튼을 찾습니다.</li><li><strong>손쉬운 사용(Accessibility)</strong>은 대신 클릭하거나 키보드로 입력할 때 필요합니다. macOS 버전에 따라 Device Control and Data Access로 표시될 수 있습니다. 목록에 Skydive가 없으면 설정 안내 창에서 아이콘을 목록으로 끌어다 놓고 스위치를 켭니다.</li><li><strong>마이크</strong>는 말로 요청할 때만 허용합니다.</li></ul>
+<p><a href="https://openai.com/index/meet-skydive/" style="color:#1a73e8;text-decoration:none;" target="_blank">OpenAI</a>는 Skydive에서 화면 이미지와 영상, 마이크 음성을 저장하지 않는다고 밝혔습니다. 다만 안전 점검에서 문제가 감지되면 사용자가 입력하거나 말한 내용의 기록, 화면을 글로 요약한 내용, Skydive가 수행한 동작 기록을 보관할 수 있습니다.</p>
+<p>설정을 마치고 Skydive를 열 때 쓰는 기본 단축키는 <strong>Control + Space</strong>입니다. <a href="https://support.apple.com/ko-kr/guide/korean-input-method/him001/104/mac/26" style="color:#1a73e8;text-decoration:none;" target="_blank">Apple의 한국어 입력기 안내</a>를 보면 이 키로 이전 입력 소스를 선택할 수도 있습니다. 한·영 전환에 이미 쓰고 있다면 프로필 옆 버튼으로 여세요. 단축키를 따로 지정하려면 ChatGPT의 <strong>Settings → Keyboard shortcuts → Skydive → Open Skydive</strong>에서 다른 조합을 고르면 됩니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="연습용-슬라이드-한-장만-바꾸기">
+<h2 id="연습용-슬라이드-한-장만-바꾸기">연습용 슬라이드 한 장만 바꾸기</h2>
+<p><a href="https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac" style="color:#1a73e8;text-decoration:none;" target="_blank">OpenAI 도움말의 차트 예시</a>를 두 장의 슬라이드로 연습해 볼 수 있습니다. 첫 장에 앱의 차트 기능으로 원형 차트를 하나 넣고 슬라이드를 복제하세요. 두 장을 똑같이 만들어 두면 어느 장이 바뀌었는지 바로 비교할 수 있습니다. 두 번째 장에서 차트를 선택한 다음 화면 위쪽의 Skydive 입력란에 이렇게 적어 보세요.</p>
+<blockquote>클릭하거나 입력하지 말고, 지금 선택한 차트의 종류를 바꾸는 버튼만 화면에 표시해 주세요.</blockquote>
+<p>버튼 위치를 알았다면 직접 눌러도 됩니다. 편집까지 맡기고 싶을 때만 이어서 요청하세요.</p>
+<blockquote>두 번째 슬라이드에서 선택한 원형 차트만 가로 막대그래프로 바꿔 주세요. 항목 이름과 값은 그대로 두고, 첫 번째 슬라이드는 손대지 마세요.</blockquote>
+<p>두 장을 번갈아 보며 첫 장은 원형 그대로이고 둘째 장만 가로 막대로 바뀌었는지 살펴보세요. 차트 모양만 보고는 숫자까지 같다고 판단하기 어려우니 두 차트의 데이터 표를 열어 항목별 값도 대조합니다.</p>
+<p>말로 부탁할 때는 문장을 끝내기도 전에 Skydive가 움직일 수 있어 ‘두 번째 슬라이드만’처럼 범위부터 말하는 게 좋습니다. <a href="https://openai.com/index/meet-skydive/" style="color:#1a73e8;text-decoration:none;" target="_blank">OpenAI의 설명</a>에 따르면 메시지 전송이나 파일 영구 삭제 같은 일부 동작 전에 잠시 멈춰 확인을 요청합니다. 클릭할 때마다 승인을 기다리지는 않습니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="작업을-멈추고-음성-연결-끊기">
+<h2 id="작업을-멈추고-음성-연결-끊기">작업을 멈추고 음성 연결 끊기</h2>
+<p><a href="https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac" style="color:#1a73e8;text-decoration:none;" target="_blank">Mac 도움말</a>에 따르면 마우스를 움직이거나 다른 앱에 글을 입력하면 Skydive가 잠시 멈출 수 있습니다. 일부 동작은 계속될 수 있고, 마우스에서 손을 떼면 다시 움직이기도 합니다. 지금 하는 작업을 끝내려면 <strong>Stop</strong>을 누르세요. 1초 안에 Esc를 두 번 눌러도 되지만, 입력란에 커서가 깜빡일 때는 작성 중인 글이 지워질 수 있어 Stop을 쓰는 편이 안전합니다.</p>
+<p>Stop을 눌러도 Skydive는 열려 있습니다. <a href="https://learn.chatgpt.com/docs/features/skydive#interrupt-and-steer" style="color:#1a73e8;text-decoration:none;" target="_blank">음성 연결을 끊으려면 파형 버튼</a>을 누르세요. 앱까지 닫으려면 Mac의 앱 막대인 Dock에서 <a href="https://openai.com/index/meet-skydive/" style="color:#1a73e8;text-decoration:none;" target="_blank">Skydive 아이콘</a>을 마우스 오른쪽 버튼으로 클릭하고 <strong>Quit</strong>을 선택합니다.</p>
+<div class="devlog-rich__figure" data-media-id="dock" style="--rich-media-width:560px"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|REDACTED|CDM|1.3|{"originWidth":1920,"originHeight":1080,"style":"alignCenter","filename":"openai-skydive-dock.webp","alt":"Mac Dock에서 Skydive라는 이름이 표시된 파란색 포인터 아이콘"}_##]</div><p class="devlog-rich__caption">Dock에서는 파란색 포인터 모양의 아이콘으로 Skydive를 찾을 수 있습니다.</p></div>
+<p>화면 접근 권한까지 거두려면 Mac의 <strong>시스템 설정 → 개인정보 보호 및 보안</strong>에서 화면 기록 항목을 열고 Skydive 스위치를 끕니다. 손쉬운 사용과 마이크 권한도 각 항목에서 따로 끌 수 있습니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="요금제별-skydive-사용-시간">
+<h2 id="요금제별-skydive-사용-시간">요금제별 Skydive 사용 시간</h2>
+<p><a href="https://openai.com/index/meet-skydive/" style="color:#1a73e8;text-decoration:none;" target="_blank">OpenAI가 발표한 주당 시간</a>은 ChatGPT와 Codex가 함께 쓰는 한도를 전부 Skydive에 쓴다고 가정한 값입니다. Skydive 전용 시간이 추가로 주어지지는 않습니다. ChatGPT Work나 Codex에서 한도를 일부 썼다면 남은 시간도 그만큼 줄어듭니다.</p>
+<p>모델 속도(<strong>Model speed</strong>)의 초기 설정은 모두 Default입니다. <a href="https://help.openai.com/en/articles/12642688-chatgpt-rate-card-plus-and-pro-plans#h_a" style="color:#1a73e8;text-decoration:none;" target="_blank">Pro 500에서만 쓸 수 있는 Fastest</a>를 선택하면 한도가 더 빨리 줄어듭니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>요금제</th><th>모델 속도</th><th>주당 예상 시간</th></tr></thead><tbody><tr><td>Pro 100</td><td>Default</td><td>5시간</td></tr><tr><td>Pro 200</td><td>Default</td><td>10시간</td></tr><tr><td>Pro 500</td><td>Default</td><td>25시간</td></tr><tr><td>Pro 500</td><td>Fastest</td><td>2.7시간</td></tr><tr><td>Business Premium</td><td>Default</td><td>5시간</td></tr></tbody></table></div>
+<p>화면에서 클릭을 따라가기 어렵다면 Skydive 설정의 <strong>Action speed</strong>를 기본값인 Balanced에서 Deliberate로 바꿔 보세요. 클릭과 타이핑이 느려집니다. 이렇게 조절해도 모델 속도는 그대로입니다.</p>
+<p>글을 입력하거나 Skydive가 듣기 시작하면 <a href="https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac" style="color:#1a73e8;text-decoration:none;" target="_blank">사용량이 집계됩니다</a>. 말을 하지 않고 슬라이드를 읽는 동안에도 듣기 모드가 켜져 있으면 한도가 줄어듭니다. 편집을 마치고 혼자 발표 연습을 할 때는 파형 버튼을 눌러 음성 연결을 끊어 두세요.</p>
+</section>
+</article>
