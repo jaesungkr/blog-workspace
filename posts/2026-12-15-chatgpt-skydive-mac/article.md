@@ -1,5 +1,5 @@
 ---
-title: "챗GPT 스카이다이브, 맥 화면을 실시간으로 보며 클릭과 입력을 대신하는 기능"
+title: "챗GPT 스카이다이브(Skydive), 맥 화면을 보고 클릭과 입력을 대신하는 기능"
 slug: chatgpt-skydive-mac
 date: 2026-12-15
 category: "Log"

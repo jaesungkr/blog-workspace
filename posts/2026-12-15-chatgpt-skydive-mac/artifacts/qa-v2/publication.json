@@ -28,5 +28,12 @@
     "approval": "작성자 승인에 따라 Mac 최종 검사와 원격 이미지 검사 결과가 확정되기 전에 발행했습니다."
   },
   "post_publication_qa": "본문에 사용한 사이드바 화면을 대표 이미지로 별도 등록했습니다. 교체 후 공유 이미지와 글 주소, 발행 시각, 끝 문단을 확인했습니다. 별도의 레이아웃 검사는 진행하지 않았습니다.",
-  "representative_image_source": "https://openai.com/index/meet-skydive/"
+  "representative_image_source": "https://openai.com/index/meet-skydive/",
+  "published_title": "챗GPT 스카이다이브(Skydive), 맥 화면을 보고 클릭과 입력을 대신하는 기능",
+  "title_revision": {
+    "previous_title": "챗GPT 스카이다이브, 맥 화면을 실시간으로 보며 클릭과 입력을 대신하는 기능",
+    "author_approved": true,
+    "verification": "공개 글 제목과 og:title이 일치합니다. 저장 전후 편집기 본문 24,337자가 동일하며 글 주소, 대표 이미지, 발행 시각, 카테고리와 공개 설정을 유지했습니다.",
+    "macos_final_page_qa": "not_rerun"
+  }
 }
