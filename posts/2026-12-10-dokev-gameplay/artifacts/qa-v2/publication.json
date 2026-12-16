@@ -14,9 +14,9 @@
     "table_rows": 3,
     "representative_image": "공식 홈페이지 한글 도깨비 로고"
   },
-  "archived_article_sha256": "7e125f6f5dc10bfeceac1f45ea76c2e6211e7c0a4ae78de145c800186f8dff35",
+  "archived_article_sha256": "a50183eef1d47e3e64ba93b79e06570ef58cb2d643b35e3c8a69d4b9ef6abfb1",
   "approved_article_sha256": "3c848831f8b055c36ca28cfb08ceb9970bcf29ab5c98e50c186e16cc0b3275e5",
-  "archive_fragment_sha256": "05e6f2613b3794bed5b0bdbe7f4f2df17000b807f136ac75f575c950a48462d5",
+  "archive_fragment_sha256": "53b31d24eccd6aa60f8cd51377bc39ae7cd84b26c5734cdfe7b359a9ea888520",
   "assets_sha256": {
     "assets/dokev-announcement.jpg": "197c3854d5e4228a2283ea39a870342e3ddf9ff85c6a8ba3ee1a782158655ec1",
     "assets/dokev-gallery-a.jpg": "21819efba061d894b0ada1bc9d5b1d3e5942e540f5323e4b9c804b54c30aee8c",
@@ -24,5 +24,17 @@
     "assets/dokev-gallery-c.jpg": "a5c0b82fad6948632b4d475fb6c4b6dda1f7c204df8d0875d002c18329f063c9",
     "assets/dokev-gallery-d.jpg": "a68888e29ce4eb87a6a14471ffe81a19f2ae63fcb4bdf91b48b27468d10a48c5",
     "assets/dokev-cover.jpg": "6614585847420ea00f2b443a8cc9dd237ab6b15e8e4c8f61307a3c82ed11a28f"
+  },
+  "updated_date_kst": "2026-12-17",
+  "updated_title": "펄어비스 도깨비(DokeV) 게임플레이 영상 공개…공식 홈페이지에 2028년 출시 안내",
+  "revision_verification": {
+    "verified_by": "Dot",
+    "post_id": 192,
+    "canonical_url_preserved": true,
+    "published_at_preserved": true,
+    "gameplay_url": "https://www.youtube.com/watch?v=wFZ0w9mhCec",
+    "teaser_link_preserved": true,
+    "body_images": 5,
+    "og_image_present": true
   }
 }
