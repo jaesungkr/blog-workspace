@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "standard-rich",
+  "scope": "complete",
+  "primary_reader": "조회수를 보고 내 주변 20·30대 10명 중 몇 명이나 봤을지 궁금한 독자",
+  "direct_capture": false,
+  "gif": false,
+  "generated_lead": false,
+  "infographic": false,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": false,
+  "include_768": false,
+  "second_remote_fetch": false,
+  "decision_note": "조회수를 주변 20·30대 10명당 시청자 수로 환산한다. 한국인만 한 번씩 보고 시청자의 절반이 20·30대라고 가정하며, 조사 기반 연령 구성으로 그 가정을 점검한다. 특정 영상의 시청자는 관측하지 않는다. 쇼츠·릴스의 나이대별 인원과 열 명 중 한 명 이상이 봤을 확률을 더한다. HTML 표 두 개와 검증한 대표 사진을 사용하고 별도 도식은 생략한다.",
+  "publication_mode": "claude-in-chrome"
+}

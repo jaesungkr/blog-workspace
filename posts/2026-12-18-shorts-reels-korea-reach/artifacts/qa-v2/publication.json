@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "published",
+  "post_id": 200,
+  "published_url": "https://dop3n.tistory.com/entry/%EC%A1%B0%ED%9A%8C%EC%88%98-200%EB%A7%8C-%ED%9A%8C%EC%9D%B8-%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EC%98%81%EC%83%81-%EB%82%B4-%EC%A3%BC%EB%B3%80%EC%97%90%EC%84%9C%EB%8A%94-%EB%AA%87-%EB%AA%85%EC%9D%B4%EB%82%98-%EB%B4%A4%EC%9D%84%EA%B9%8C",
+  "first_published_at": "2026-12-18T22:28:26+09:00",
+  "updated_at": "2026-12-19T00:13:34+09:00",
+  "live_category": "AI·개발/개발·데이터",
+  "operator": "author",
+  "confirmation": "Author pasted the prepared fragment and reported publication. An unauthenticated fetch returned HTTP 200; all 73 text and table units, their order, and 6 source links matched the prepared fragment.",
+  "pre_publication_article_sha256": "be50c7c698295fa52dacd4bcd8b3c50cbdb885f7c87faf1a7e825f1d787c101e",
+  "article_content_sha256": "f063c70f649bf32b55393b48a081b4c9632f423e76dd79955ca26dc1a920cdb9",
+  "prepared_fragment_sha256": "b806295f26f687d699738fa34577c29088fe72effef466a5178e0057015e98b1",
+  "submitted_editor_sha256": null,
+  "fragment_archive": "delivery/shorts-reels-korea-reach-tistory-fragment-sanitized.txt",
+  "fragment_archive_note": "Signed image parameters are removed from the Git archive. The submitted editor bytes were not exported.",
+  "body_media": [
+    {
+      "id": "instagram-feed",
+      "role": "lead",
+      "sha256": "68cd99c14e9fdd20adde94ea303b91271b906553e0e3daf5effee2874d5a420e"
+    }
+  ],
+  "qa": {
+    "independent_source": "pass",
+    "remote_media": "pass",
+    "independent_final_page": "pass (local remote-media preview, 1280/360 light/dark)",
+    "native_editor_preview": "not checked for the expanded revision",
+    "live_visual_qa": "omitted per author workflow"
+  },
+  "git_archive_note": "The bundle passed check_rich_post_v2.py and finalization before publication. The Git copy omits remote-media.json, browser captures and rendered files that hold signed URLs or local paths, and media.json has its signed parameters removed, so that checker cannot pass from Git alone."
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "lead_id": "instagram-feed",
+  "items": [
+    {
+      "id": "instagram-feed",
+      "kind": "image",
+      "origin": "official",
+      "role": "lead",
+      "claim_ids": [
+        "MODEL-01"
+      ],
+      "source_url": "https://unsplash.com/photos/smartphone-displaying-instagram-feed-on-desk-osx1sOWBuj0",
+      "raw_path": "assets/instagram-feed-v2.jpg",
+      "publish_path": "assets/instagram-feed-v2.jpg",
+      "rights": "Gema Saputera / Unsplash License. https://unsplash.com/license",
+      "alt": "책상 위 스마트폰 화면에 열린 인스타그램 피드",
+      "caption": "인스타그램 피드가 열린 스마트폰. 사진은 Gema Saputera가 촬영했습니다.",
+      "placement": "도입부 다음, 목차 앞",
+      "processing": [
+        "사진 CDN에서 1440×810 JPEG를 받아 같은 크기로 다시 인코딩"
+      ],
+      "redactions": [],
+      "width": 1440,
+      "height": 810,
+      "sha256": "68cd99c14e9fdd20adde94ea303b91271b906553e0e3daf5effee2874d5a420e",
+      "status": "validated",
+      "tistory_url": "https://blog.kakaocdn.net/dna/QDvvK/dJMcafibaPm/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1WTSFQ4JSzc_HdIbeATavmoujBUesNIRowzFvH3kAh4YXdyCnptZOP4qc9UPz1jy7UBXarcNT3iLwyYY2HitTg9/img.jpg",
+      "tistory_embed": "[##_Image|kage@QDvvK/dJMcafibaPm/AAAAAAAAAAAAAAAAAAAAAE0UEBTvmWF04QeoQ048w3vZsh4p44ma_xi05kGUpzwU/img.jpg|CDM|1.3|{\"originWidth\":1440,\"originHeight\":810,\"style\":\"alignCenter\",\"alt\":\"책상 위 스마트폰 화면에 열린 인스타그램 피드\",\"filename\":\"instagram-feed-v2.jpg\"}_##]"
+    }
+  ]
+}

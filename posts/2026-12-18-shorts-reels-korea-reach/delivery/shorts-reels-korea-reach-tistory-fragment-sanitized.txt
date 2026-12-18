@@ -1,0 +1,503 @@
+<style>
+.devlog-rich,
+.devlog-rich * {
+  box-sizing: border-box;
+}
+
+/* v2: source-frozen article surface validated by one final light/dark gate. */
+.devlog-rich {
+  --rich-canvas: 980px;
+  --rich-reading: 760px;
+  --rich-surface: #ffffff;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #1d1d1f;
+  --rich-body: #333333;
+  --rich-muted: #636366;
+  --rich-link: #0066cc;
+  --rich-border: #e0e0e0;
+  --rich-alt: #f5f5f7;
+  --rich-code-bg: #f0f0f0;
+  --rich-code-text: #333333;
+  --rich-pre-bg: #f6f6f6;
+  width: min(100%, var(--rich-canvas));
+  margin: 0 auto;
+  background: var(--rich-surface);
+  color: var(--rich-text);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  line-height: 1.47;
+}
+
+/* hELLO 스킨의 다크모드(html.dark) 대응 */
+.dark .devlog-rich {
+  --rich-surface: #1e1f21;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #f5f5f7;
+  --rich-body: #d1d1d6;
+  --rich-muted: #a1a1aa;
+  --rich-link: #66b3ff;
+  --rich-border: #3a3a3c;
+  --rich-alt: #2a2b2e;
+  --rich-code-bg: #333438;
+  --rich-code-text: #f5f5f7;
+  --rich-pre-bg: #252629;
+}
+
+.devlog-rich a {
+  color: var(--rich-link);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.devlog-rich a:hover {
+  text-decoration: underline;
+}
+
+/* Native benchmark figures retain readable labels in both publication themes. */
+.devlog-rich__benchmark {
+  width: min(100%, var(--rich-reading));
+  margin: 32px auto;
+  padding: 24px 20px;
+  border: 1px solid var(--rich-border);
+  border-radius: 14px;
+  background: var(--rich-surface);
+  color: var(--rich-body);
+}
+.devlog-rich__benchmark-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--rich-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.devlog-rich__benchmark-axis,
+.devlog-rich__benchmark-cost {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--rich-muted);
+}
+.devlog-rich__benchmark-group { margin: 24px 0; }
+.devlog-rich__benchmark-group-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.devlog-rich__benchmark-row { margin: 0 0 16px; }
+.devlog-rich__benchmark-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.devlog-rich__benchmark-label strong { flex-shrink: 0; }
+.devlog-rich__benchmark-track {
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--rich-border);
+}
+.devlog-rich__benchmark-track > span { display: block; height: 100%; }
+.devlog-rich__benchmark-track .is-sol { background: #c18a20; }
+.devlog-rich__benchmark-track .is-opus { background: #426be0; }
+.devlog-rich__benchmark-track .is-astra { background: #9365cf; }
+.devlog-rich__benchmark-track .is-neutral { background: #85858e; }
+.devlog-rich__benchmark > .devlog-rich__caption { margin-bottom: 0; }
+
+.devlog-rich__section {
+  padding: 56px 32px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__section.is-alt {
+  background: var(--rich-alt);
+}
+
+.devlog-rich__section.is-intro {
+  padding-top: 72px;
+  padding-bottom: 48px;
+}
+
+.devlog-rich__section.is-toc {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.devlog-rich__section > p,
+.devlog-rich__section > h2,
+.devlog-rich__section > h3,
+.devlog-rich__section > h4,
+.devlog-rich__section > ul,
+.devlog-rich__section > ol,
+.devlog-rich__section > blockquote,
+.devlog-rich__section > .rich-table-wrap,
+.devlog-rich__toc {
+  width: min(100%, var(--rich-reading));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Markdown conversion puts a margin directly on <pre>. Override only code
+   blocks so their left and right edges follow the reading column in Tistory. */
+.devlog-rich__section > pre {
+  width: min(100%, var(--rich-reading)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.devlog-rich__section > h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--rich-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  word-break: keep-all;
+  scroll-margin-top: 24px;
+}
+
+.devlog-rich__section > h3,
+.devlog-rich__section > h4 {
+  color: var(--rich-text);
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.devlog-rich__section > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+  color: var(--rich-body);
+  font-size: 17px;
+  letter-spacing: -0.018em;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.devlog-rich__section > ul,
+.devlog-rich__section > ol {
+  color: var(--rich-body);
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+/* Tistory skins often reset list markers globally. Restore them inside the
+   rich fragment so Markdown bullets remain visible after HTML paste. */
+.devlog-rich__section > ul {
+  list-style: disc outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ol,
+.devlog-rich__toc ol {
+  list-style: decimal outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ul > li,
+.devlog-rich__section > ol > li,
+.devlog-rich__toc li {
+  display: list-item !important;
+}
+
+.devlog-rich__section > ul > li + li,
+.devlog-rich__section > ol > li + li {
+  margin-top: 0.4em !important;
+}
+
+.devlog-rich__section > ul + p,
+.devlog-rich__section > ol + p {
+  margin-top: 1.15em !important;
+}
+
+.devlog-rich :not(pre) > code {
+  background: var(--rich-code-bg);
+  color: var(--rich-code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Markdown blockquotes are neutral quote/input boxes. No prompt labels are added. */
+.devlog-rich .devlog-rich__section > blockquote {
+  box-sizing: border-box !important;
+  width: min(100%, var(--rich-reading)) !important;
+  max-width: 100% !important;
+  margin: 24px auto !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--rich-border) !important;
+  border-left: 3px solid var(--rich-link) !important;
+  border-radius: 12px !important;
+  background: var(--rich-pre-bg) !important;
+  color: var(--rich-body) !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 735px) {
+  .devlog-rich .devlog-rich__section > blockquote {
+    padding: 16px !important;
+  }
+}
+
+.devlog-rich__toc {
+  padding: 24px 26px;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__toc-title {
+  margin: 0 0 12px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.devlog-rich__toc ol {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.devlog-rich__figure {
+  width: min(100%, var(--rich-media-width, 916px));
+  margin: 36px auto;
+}
+
+.devlog-rich__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: clip;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__media-scroll {
+  width: 100%;
+}
+.devlog-rich__native-image.devlog-rich__image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.devlog-rich__native-image figure.imageblock {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  transform: none !important;
+}
+.devlog-rich__native-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__poster {
+  display: none;
+}
+
+.devlog-rich__caption {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.devlog-rich__credit {
+  white-space: normal;
+}
+
+.devlog-rich .rich-table-wrap {
+  margin-top: 28px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.devlog-rich .rich-table-wrap table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: var(--rich-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.devlog-rich .rich-table-wrap th,
+.devlog-rich .rich-table-wrap td {
+  padding: 11px 13px;
+  border: 1px solid var(--rich-border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+}
+
+.devlog-rich .rich-table-wrap th {
+  background: var(--rich-alt);
+  color: var(--rich-text);
+  font-weight: 700;
+}
+
+.devlog-rich pre {
+  max-width: var(--rich-reading);
+  overflow-x: auto;
+  background: var(--rich-pre-bg);
+  color: var(--rich-body);
+}
+
+/* Tistory/Markdown inline styles must not pin the article to light colors. */
+.dark .devlog-rich a[style] {
+  color: var(--rich-link) !important;
+}
+
+.dark .devlog-rich :not(pre) > code[style] {
+  background: var(--rich-code-bg) !important;
+  color: var(--rich-code-text) !important;
+}
+
+.dark .devlog-rich pre[style] {
+  background: var(--rich-pre-bg) !important;
+  border-color: var(--rich-border) !important;
+  color: var(--rich-body) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devlog-rich__motion {
+    display: none;
+  }
+
+  .devlog-rich__poster {
+    display: block;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .devlog-rich__section,
+  .devlog-rich__section.is-intro {
+    padding: 48px 20px;
+  }
+
+  .devlog-rich__section.is-toc {
+    padding: 28px 20px 40px;
+  }
+
+  .devlog-rich__section > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .devlog-rich__toc {
+    padding: 20px;
+  }
+
+  .devlog-rich__figure {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__media-scroll {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__image {
+    width: var(--rich-mobile-scroll-width, 720px);
+    max-width: none;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich .rich-table-wrap table {
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .devlog-rich .rich-table-wrap th:nth-child(2) {
+    width: 32%;
+  }
+
+  .devlog-rich .rich-table-wrap th,
+  .devlog-rich .rich-table-wrap td {
+    padding: 9px 6px;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+}
+
+</style>
+<article class="devlog-rich">
+<section class="devlog-rich__section is-intro">
+<p>안녕하세요. dev.log입니다.</p>
+<p>조회수가 200만 회쯤 되는 유튜브 영상을 보다가, 제 주변에서는 몇 명이나 봤을지 문득 궁금했습니다.</p>
+<p>한국 사람만 한 번씩 본 영상이고 시청자의 절반이 20·30대라고 놓고 계산해 봤습니다. 조회수 200만 회면 주변 20·30대 <strong>10명 중 1명이 조금 안 되게</strong> 봤고, 50만 회면 <strong>50명 중 1명쯤</strong> 봤다는 계산이 나옵니다.</p>
+<div class="devlog-rich__figure" data-media-id="instagram-feed" style="--rich-media-width:916px"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@QDvvK/dJMcafibaPm/AAAAAAAAAAAAAAAAAAAAAE0UEBTvmWF04QeoQ048w3vZsh4p44ma_xi05kGUpzwU/img.jpg|CDM|1.3|{"originWidth":1440,"originHeight":810,"style":"alignCenter","alt":"책상 위 스마트폰 화면에 열린 인스타그램 피드","filename":"instagram-feed-v2.jpg"}_##]</div><p class="devlog-rich__caption">인스타그램 피드가 열린 스마트폰. 사진은 Gema Saputera가 촬영했습니다.</p></div>
+</section>
+<section class="devlog-rich__section is-toc">
+<nav class="devlog-rich__toc" aria-label="글 목차"><p class="devlog-rich__toc-title">목차</p><ol>
+<li><a href="#조회수별로-주변-10명-중-몇-명이-봤을까">조회수별로 주변 10명 중 몇 명이 봤을까?</a></li>
+<li><a href="#200만-회가-10명-중-08명이-되는-계산">200만 회가 10명 중 0.8명이 되는 계산</a></li>
+<li><a href="#조회수-200만-회면-정말-200만-명이-봤을까">조회수 200만 회면 정말 200만 명이 봤을까?</a></li>
+<li><a href="#시청자의-절반을-2030대로-잡은-이유">시청자의 절반을 20·30대로 잡은 이유</a></li>
+<li><a href="#쇼츠와-릴스-나이대별로-달라지는-숫자">쇼츠와 릴스, 나이대별로 달라지는 숫자</a></li>
+<li><a href="#열-명이-모이면-한-명은-봤을까">열 명이 모이면 한 명은 봤을까?</a></li>
+</ol></nav></section>
+<section class="devlog-rich__section" aria-labelledby="조회수별로-주변-10명-중-몇-명이-봤을까">
+<h2 id="조회수별로-주변-10명-중-몇-명이-봤을까">조회수별로 주변 10명 중 몇 명이 봤을까?</h2>
+<div class="rich-table-wrap"><table><thead><tr><th>조회수</th><th>주변 10명 중</th><th>주변 100명 중</th></tr></thead><tbody><tr><td>50만 회</td><td>0.2명</td><td>2명</td></tr><tr><td>100만 회</td><td>0.4명</td><td>4명</td></tr><tr><td>200만 회</td><td>0.8명</td><td>8명</td></tr><tr><td>500만 회</td><td>2.1명</td><td>21명</td></tr><tr><td>1,000만 회</td><td>4.1명</td><td>41명</td></tr></tbody></table></div>
+<p>여기서 ‘주변’은 20·30대 지인입니다. 조회수가 100만 회 늘 때마다 10명 중 0.4명씩 더해집니다.</p>
+<p>거꾸로 따져 보면 10명 중 1명이 본 영상이 되려면 조회수가 약 244만 회, 절반인 5명이 보려면 약 1,219만 회 필요합니다. 만나는 친구마다 봤다고 하는 영상이라면 조회수가 1,000만 회를 훌쩍 넘겼거나, 유독 우리 또래에게 많이 퍼진 영상일 겁니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="200만-회가-10명-중-08명이-되는-계산">
+<h2 id="200만-회가-10명-중-08명이-되는-계산">200만 회가 10명 중 0.8명이 되는 계산</h2>
+<p>한 사람이 한 번씩 봤다면 조회수 200만 회는 200만 명입니다. 그중 절반이 20·30대라면 100만 명입니다.</p>
+<p>2026년 11월 말 주민등록 인구는 20대가 약 547만 명, 30대가 약 672만 명으로, 합치면 약 1,219만 명입니다. 100만 명을 1,219만 명으로 나누면 8.2%, 10명으로 치면 0.8명입니다. <a href="https://jumin.mois.go.kr/ageStatMonth.do" style="color:#1a73e8;text-decoration:none;" target="_blank">행정안전부 연령별 인구현황</a></p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="조회수-200만-회면-정말-200만-명이-봤을까">
+<h2 id="조회수-200만-회면-정말-200만-명이-봤을까">조회수 200만 회면 정말 200만 명이 봤을까?</h2>
+<p>유튜브는 영상이 재생되기 시작하면 조회수를 셉니다. 쇼츠는 다시 재생할 때도 조회수가 올라가고, 최소 시청 시간도 없습니다. 2026년 11월부터는 TV로 함께 본 사람의 추정 인원도 동영상 보기 페이지의 공개 조회수에 들어갑니다. 이 글의 계산에는 TV로 함께 본 인원을 따로 반영하지 않았습니다. <a href="https://support.google.com/youtube/answer/2991785?hl=ko-KRLTE" style="color:#1a73e8;text-decoration:none;" target="_blank">유튜브 조회수 집계 안내</a>, <a href="https://support.google.com/youtube/answer/10059070?hl=ko" style="color:#1a73e8;text-decoration:none;" target="_blank">유튜브 쇼츠 조회수 안내</a></p>
+<p>같은 영상을 돌려 보는 사람이 많을수록 실제로 본 사람은 조회수보다 적습니다. 한 사람이 평균 두 번씩 봤다면 200만 회는 100만 명이 본 영상이고, 주변 10명 중 0.8명도 0.4명으로 줄어듭니다.</p>
+<p>내가 올린 릴스라면 더 정확한 숫자를 볼 수 있습니다. 인스타그램의 제작자용 지표에는 재생 횟수와 별도로 ‘도달’이 있는데, 영상을 한 번 이상 본 계정 수를 추정한 값입니다. 조회수 대신 도달을 넣으면 여러 번 본 사람을 따로 빼지 않아도 됩니다. <a href="https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights" style="color:#1a73e8;text-decoration:none;" target="_blank">Meta 릴스 인사이트</a></p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="시청자의-절반을-2030대로-잡은-이유">
+<h2 id="시청자의-절반을-2030대로-잡은-이유">시청자의 절반을 20·30대로 잡은 이유</h2>
+<p>공개 조회수에는 시청자의 나이가 나오지 않습니다. 대신 짧은 영상을 보는 사람들의 나이는 조사 자료로 짐작할 수 있습니다. 한국언론진흥재단의 2025년 조사에서 지난 일주일 동안 이용했다고 답한 비율에 연령별 인구를 곱해 보니, 성인 이용자 중 19~39세가 유튜브 쇼츠는 약 40%, 인스타그램 릴스는 약 72%였습니다. <a href="https://hannun.kpf.or.kr/2025-%EC%96%B8%EB%A1%A0%EC%88%98%EC%9A%A9%EC%9E%90-%EC%A1%B0%EC%82%AC-%EC%9B%90%EB%B3%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0/" style="color:#1a73e8;text-decoration:none;" target="_blank">한국언론진흥재단 통계표 61-2</a>, <a href="https://hannun.kpf.or.kr/wp-content/uploads/2026/10/2025-%EC%96%B8%EB%A1%A0%EC%88%98%EC%9A%A9%EC%9E%90-%EC%A1%B0%EC%82%AC%EC%98%A8%EB%9D%BC%EC%9D%B8.pdf#page=52" style="color:#1a73e8;text-decoration:none;" target="_blank">조사에 사용한 인구표</a></p>
+<p>절반은 이 두 값 사이에서 고른 숫자입니다. 짧은 영상을 보는 성인을 조사한 값이라, 긴 영상이나 10대가 많이 보는 영상은 20·30대 비율이 다를 수 있습니다.</p>
+<p>시청자가 전부 20·30대인 영상이라면 첫 번째 표의 숫자를 두 배로 읽으면 됩니다. 200만 회는 10명 중 1.6명이 됩니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="쇼츠와-릴스-나이대별로-달라지는-숫자">
+<h2 id="쇼츠와-릴스-나이대별로-달라지는-숫자">쇼츠와 릴스, 나이대별로 달라지는 숫자</h2>
+<p>조사에서 나온 나이 구성을 그대로 쓰면 20·30대가 아닌 지인도 계산할 수 있습니다. 조회수 200만 회를 성인 200만 명이 한 번씩 봤고, 시청자의 나이 구성은 각 앱의 주간 이용자와 같다고 놓았습니다. 나이대별 인구는 조사에 쓰인 2025년 6월 기준입니다.</p>
+<p>아래 표는 각 나이대 100명 가운데 그 영상을 본 사람이 몇 명인지 보여 줍니다. 첫 줄의 쇼츠 6명은 19~29세 100명 중 6명이 봤다는 뜻입니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>나이대별 100명 중</th><th>쇼츠를 본 사람</th><th>릴스를 본 사람</th></tr></thead><tbody><tr><td>19~29세</td><td>6명</td><td>13명</td></tr><tr><td>30대</td><td>6명</td><td>10명</td></tr><tr><td>40대</td><td>5명</td><td>5명</td></tr><tr><td>50대</td><td>4명</td><td>2명</td></tr><tr><td>60대</td><td>3명</td><td>1명 미만</td></tr><tr><td>70세 이상</td><td>2명</td><td>1명 미만</td></tr></tbody></table></div>
+<p>첫 번째 표에서 200만 회는 100명 중 8명이었습니다. 쇼츠의 6명과 릴스의 10~13명 사이에 들어갑니다.</p>
+<p>쇼츠는 19~29세와 50대의 차이가 6명과 4명으로 크지 않습니다. 앱 이용자 전체에 고르게 퍼진 쇼츠라면, 50대 부모님이 봤을 가능성은 20대 자녀의 70%쯤 됩니다. 부모님이 60대라면 절반을 조금 넘습니다. 릴스는 이용자가 젊은 층에 몰려 있어서, 같은 200만 회라도 19~29세는 13명이 보고 50대는 2명이 보는 정도로 벌어집니다. 친구들 사이에서 도는 릴스를 가족 단톡방에서는 아무도 모를 수 있습니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="열-명이-모이면-한-명은-봤을까">
+<h2 id="열-명이-모이면-한-명은-봤을까">열 명이 모이면 한 명은 봤을까?</h2>
+<p>10명 중 0.8명이라는 평균만으로는 우리 모임에 본 사람이 있을지 감이 잘 오지 않습니다. 그래서 20·30대 10명이 모였을 때 적어도 한 명이 봤을 확률도 구해 봤습니다. 첫 번째 표의 비율을 쓰고, 열 명이 서로 영향을 주지 않고 따로 영상을 본다고 가정했습니다.</p>
+<p>조회수 50만 회는 약 19%, 100만 회는 약 34%, 200만 회는 약 58%, 500만 회는 약 90%입니다. <strong>200만 회쯤 되면 열 명 모임에서 “나 그거 봤어”라는 말이 나올 확률이 절반을 조금 넘습니다.</strong> 50만 회라면 그런 모임 다섯 곳 중 한 곳에서 나오는 정도입니다.</p>
+<p>실제 친구들은 취향이 비슷하고 링크도 주고받습니다. 한 명이 단톡방에 올리면 여럿이 같은 영상을 봅니다. 그래서 여럿이 본 모임과 아무도 안 본 모임으로 갈리기 쉽습니다. 조회수 50만짜리 영상도 우리 단톡방에서는 벌써 다 봤을지 모릅니다.</p>
+</section>
+</article>

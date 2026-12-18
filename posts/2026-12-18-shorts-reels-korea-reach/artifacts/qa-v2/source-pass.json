@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "result": "pass",
+  "checked_at": "2026-12-18T15:08:28.880461Z",
+  "checked_by": "Claude 독립 원고 검토 에이전트",
+  "article_content_sha256": "f063c70f649bf32b55393b48a081b4c9632f423e76dd79955ca26dc1a920cdb9",
+  "brief_sha256": "3672f22e640ee9a328ba7f7118f977e93cfb65e3a20535ce20a65f5323aea194",
+  "evidence_sha256": "7750740e37441659969288dfe850d304eb47c6852a03f1612ccd91c8ea7a3172",
+  "note": "확장 원고 통과. 언론재단 CSV 값은 PDF 원문과 대조하지 않았고, 인스타그램 앱 화면의 도달 표기도 확인하지 않음."
+}

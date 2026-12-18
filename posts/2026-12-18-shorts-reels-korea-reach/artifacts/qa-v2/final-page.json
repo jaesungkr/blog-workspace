@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "checked_at": "2026-12-18",
+  "checked_by": "Claude 독립 원고 검토 에이전트",
+  "browser": "Chrome/159.0.8154.110",
+  "session": "b01b6490-9b61-4397-bd32-3473cb863367",
+  "capture_receipt_path": "artifacts/qa-v2/final/light/browser-capture.json",
+  "capture_receipt_sha256": "ecc62b2a85753e9973fab1677b5a170a8e4ab27284d504cd79aff10ec7da3586",
+  "capture_tool_sha256": "e4bf8ec6facb4d95dfb964706dccb34586998a8c978d0081655b084cd8012429",
+  "dark_capture_receipt_path": "artifacts/qa-v2/final/dark/browser-capture.json",
+  "dark_capture_receipt_sha256": "c24e9c6f9e461bbaafc9a00d925ae1b5547432c0319fac9a7deb79bb03e3c98f",
+  "source_pass_sha256": "bb11e611580aba89d2c45175c2b217fa67c735484ee5a91b1b150457a9299d5e",
+  "article_content_sha256": "f063c70f649bf32b55393b48a081b4c9632f423e76dd79955ca26dc1a920cdb9",
+  "media_sha256": "d8fc4f65809b5c8c6bd8a1428e0e4f0aa0f6ebf31445d66cb29eb0f37d8fddce",
+  "renderer_sha256": "2319458bda57d6911e8d8d8d1c9623f1290e8af6e27bc77856ffdf75a8ae8b78",
+  "css_sha256": "dd5bcf036ad48a3bef81bfcf19ff388db79c68f3b49ee5b7a082ec2185b61c47",
+  "markdown_renderer_sha256": "121bce90eb80bfaf2e29b14b795ac48e648e5c6adc15a4af9be6890e4b497cd4",
+  "remote_media_sha256": "bcf22db6f21c9a9536040fa8efd3f0109275be12184a9de4c4adeeb3d3d0a915",
+  "preview_media_source": "remote",
+  "preview_path": "artifacts/qa-v2/final-rendered/shorts-reels-korea-reach-rich-preview.html",
+  "preview_sha256": "8fe8e32d2bdcf0b308402ef5b31760143dc1e8c7d503c92c5b3e14578c7987e7",
+  "preview_structure_sha256": "c4e0f692c8e0ce1353844ff10afd09fd8df1c3450e07cdb1e0cda884d172e6c6",
+  "dark_preview_path": "artifacts/qa-v2/final-dark-rendered/shorts-reels-korea-reach-rich-preview.html",
+  "dark_preview_sha256": "63c068f5426c9f3eb45f0ed509a44700be6bfc6ecb7e1fe81d36358d1b8bad0b",
+  "fragment_path": "artifacts/qa-v2/final-rendered/shorts-reels-korea-reach-tistory-fragment.html",
+  "fragment_sha256": "b806295f26f687d699738fa34577c29088fe72effef466a5178e0057015e98b1",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 900,
+      "client_width": 1280,
+      "scroll_width": 1280,
+      "h1_count": 1,
+      "toc_targets_unique": true,
+      "images_loaded": true,
+      "screenshot": "artifacts/qa-v2/final/light/desktop-1280.png",
+      "readable_media": true,
+      "status": "pass",
+      "screenshot_pixel_width": 1280,
+      "screenshot_pixel_height": 900,
+      "screenshot_sha256": "3d5b929185527fceb46a4925f7c7bfb0a6c1e73f4249bad4a2a9127c9c0a90d8"
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "client_width": 360,
+      "scroll_width": 360,
+      "h1_count": 1,
+      "toc_targets_unique": true,
+      "images_loaded": true,
+      "screenshot": "artifacts/qa-v2/final/light/mobile-360.png",
+      "readable_media": true,
+      "status": "pass",
+      "screenshot_pixel_width": 360,
+      "screenshot_pixel_height": 800,
+      "screenshot_sha256": "76f1ee17ec43258be9f73eb39d868b9b95886652326ed743202dfcb6301c36e2"
+    }
+  ],
+  "dark_viewports": [
+    {
+      "width": 1280,
+      "height": 900,
+      "client_width": 1280,
+      "scroll_width": 1280,
+      "h1_count": 1,
+      "toc_targets_unique": true,
+      "images_loaded": true,
+      "screenshot": "artifacts/qa-v2/final/dark/desktop-1280.png",
+      "readable_media": true,
+      "status": "pass",
+      "screenshot_pixel_width": 1280,
+      "screenshot_pixel_height": 900,
+      "screenshot_sha256": "a5c5378adc7f4de960776c81e345404a81b9717f89bed1a56f1ad9072311114b"
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "client_width": 360,
+      "scroll_width": 360,
+      "h1_count": 1,
+      "toc_targets_unique": true,
+      "images_loaded": true,
+      "screenshot": "artifacts/qa-v2/final/dark/mobile-360.png",
+      "readable_media": true,
+      "status": "pass",
+      "screenshot_pixel_width": 360,
+      "screenshot_pixel_height": 800,
+      "screenshot_sha256": "176078bba7ae4fa9c2b72835e35e4ac3747bf7022ca693a4aedabb9fdd684de4"
+    }
+  ],
+  "fragment": {
+    "h1_count": 0,
+    "unresolved_placeholders": 0,
+    "local_paths": 0,
+    "status": "pass"
+  },
+  "dark_theme": {
+    "contrast": true,
+    "inline_styles": true,
+    "image_surrounds": true,
+    "status": "pass"
+  }
+}
