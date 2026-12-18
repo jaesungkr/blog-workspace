@@ -45,7 +45,7 @@ Read the article from greeting to closing and verify:
 - the full explanation or decision chain is present;
 - recommendations state their scope, evidence, exceptions, and limitations;
 - claims map to `evidence.md` and primary sources where needed;
-- Codex-run work is not presented as the user's personal experience;
+- agent-run (Codex or Claude) work is not presented as the user's personal experience;
 - the first-party contribution is verifiable;
 - headings pass the subject-substitution test unless a conventional label
   genuinely improves navigation;

@@ -72,12 +72,11 @@ photos, or decoration.
 
 After the source pass and local preflight, obtain the author's approval of
 this specific article and instruction to publish. Follow
-[tistory-publication-v2.md](tistory-publication-v2.md) in the Codex in-app
-browser. Codex uploads the validated local files, inserts the approved article,
+[tistory-publication-v2.md](tistory-publication-v2.md) in the runtime browser (the Codex in-app browser under Codex, Claude in Chrome under Claude Code). The agent uploads the validated local files, inserts the approved article,
 previews it, and publishes under that approval. Login or two-factor prompts
 may require the author's participation; resume in the same draft afterwards.
 
-Print the deterministic queue for Codex, matching each upload by media ID,
+Print the deterministic queue for the agent, matching each upload by media ID,
 local publication path, dimensions, and SHA-256:
 
 ```bash

@@ -1,13 +1,32 @@
 ---
 name: dev-log-rich-post-workspace-v2
-description: Create and publish complete dev.log Tistory rich posts after the author approves the specific article and asks to publish. Freeze an evidence-backed Korean source, validate media and responsive light/dark layouts before publication, then use the Codex in-app browser to attach native Tistory images, enter the article, publish, and record the resulting URL with Git delivery. Post-publication visual checks belong to the author unless requested. Use when explicitly invoked, requested as a source-freeze workflow, or selected by the repository AGENTS.md; use the original rich-post skill for existing v1 bundles.
+description: Create and publish complete dev.log Tistory rich posts after the author approves the specific article and asks to publish. Freeze an evidence-backed Korean source, validate media and responsive light/dark layouts before publication, then use the runtime browser (Codex in-app browser or Claude in Chrome) to attach native Tistory images, enter the article, publish, and record the resulting URL with Git delivery. Post-publication visual checks belong to the author unless requested. Use when explicitly invoked, requested as a source-freeze workflow, or selected by the repository AGENTS.md; use the original rich-post skill for existing v1 bundles.
 ---
 
 # dev.log rich-post workspace v2
 
-Produce a reader-first article and publish it through the Codex in-app browser
+Produce a reader-first article and publish it through the runtime browser (the Codex in-app browser under Codex, Claude in Chrome under Claude Code)
 after the author approves that article and asks to publish. Keep the original
 rich-post skill and its artifacts untouched.
+
+## Runtime adapters
+
+This skill runs unchanged under Codex and Claude Code. Only the execution
+adapters differ; every editorial rule, gate, approval and safety boundary
+is shared.
+
+| Adapter | Codex | Claude Code |
+|---|---|---|
+| Instructions | `AGENTS.md` | `CLAUDE.md`, which imports `AGENTS.md` |
+| Skill discovery | `.agents/skills/` (globally via `scripts/link_codex_skill.sh`) | `.claude/skills` → `.agents/skills` |
+| Session receipt id | `CODEX_THREAD_ID` | `CLAUDE_CODE_SESSION_ID`, else an exported `DEVLOG_SESSION_ID` |
+| Publication browser | Codex in-app browser | Claude in Chrome |
+| `publication_mode` | `codex-browser` | `claude-in-chrome` |
+| Raster image creator | built-in image generation tool | none built in: use the diagram-design route |
+| Independent reviewer | separate Codex sub-agent or session | separate Claude Code sub-agent (Agent tool) or session |
+
+When this document says "runtime browser", use the row for the current
+runtime. Never switch browsers in the middle of one release.
 
 After publication, confirm only the successful publish result and article URL.
 The author handles post-publication checks. Do not run additional desktop/mobile,
@@ -349,13 +368,14 @@ distinct from the independent source pass. Once it exists, continue through
 image upload, editor entry, preview, final publish, and publication confirmation
 without asking for the same permission again.
 
-Use the Codex in-app browser, including for login and file upload. Print the
-media queue with `tistory_media_map_v2.py plan` for Codex's upload checklist.
+Use the runtime browser, including for login and file upload. Print the
+media queue with `tistory_media_map_v2.py plan` for the agent's upload checklist.
 Upload each validated local asset in the target editor and capture the native
 `[##_Image|..._##]` code that Tistory generates. Bind that exact code with
 `set-embed --embed-file ... --url ...`; the URL is an observed preview/live
 address for byte verification, not the publication source. Set
-`publication_mode: codex-browser` in `workflow-v2.json` for this release.
+`publication_mode` in `workflow-v2.json` to the runtime's value
+(`codex-browser` or `claude-in-chrome`) for this release.
 Do not infer an attachment code by rewriting a CDN URL.
 
 Record one remote baseline with `remote_media_v2.py record` and the routed

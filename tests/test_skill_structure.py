@@ -45,6 +45,7 @@ class SkillStructureTests(unittest.TestCase):
             with self.subTest(contract="author-approved-browser-publication"):
                 self.assertIn("author", text.lower())
                 self.assertIn("Codex in-app browser", " ".join(text.split()))
+                self.assertIn("Claude in Chrome", " ".join(text.split()))
         self.assertNotIn("never accesses the Tistory editor", media_release)
         publication = (skill_dir / "references" / "tistory-publication-v2.md").read_text(
             encoding="utf-8"
@@ -315,6 +316,19 @@ class SkillStructureTests(unittest.TestCase):
         )
         self.assertIn("비교 표본(슬러그·상태)", audit_template)
         self.assertIn("대체 기준", audit_template)
+
+    def test_claude_code_reads_the_same_instructions_and_skills(self):
+        claude = (ROOT / "CLAUDE.md").read_text(encoding="utf-8")
+        self.assertIn("@AGENTS.md", claude)
+        link = ROOT / ".claude" / "skills"
+        self.assertTrue(link.is_symlink())
+        self.assertEqual("../.agents/skills", str(link.readlink()))
+        self.assertEqual((ROOT / ".agents" / "skills").resolve(), link.resolve())
+        orchestrator = (link / V2_RICH_ORCHESTRATOR / "SKILL.md").read_text(encoding="utf-8")
+        for adapter in ("CODEX_THREAD_ID", "CLAUDE_CODE_SESSION_ID", "DEVLOG_SESSION_ID",
+                        "codex-browser", "claude-in-chrome"):
+            with self.subTest(adapter=adapter):
+                self.assertIn(adapter, orchestrator)
 
     def test_link_script_discovers_all_dev_log_skills(self):
         script = (ROOT / "scripts" / "link_codex_skill.sh").read_text(

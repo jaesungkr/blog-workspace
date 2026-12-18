@@ -4,7 +4,7 @@
 
 The author first reviews the complete article and publication images. An
 instruction such as `이대로 올리자`, `확정했어. 게시해 줘`, or an equivalent
-explicit instruction authorizes Codex to upload those images, assemble the
+explicit instruction authorizes the agent to upload those images, assemble the
 approved article in Tistory, preview, click the final publish control, and
 confirm the successful publication and article URL.
 Do not ask for the same publication permission again. The author handles post-publication checks;
@@ -20,12 +20,15 @@ the author's instruction, the approved source-pass hash, an ID-to-local-media
 SHA-256 map, the target blog, and the approval time in Asia/Seoul. Never invent
 an approval message or reuse another article's approval. The time comes from
 the current client time context; the hashes come from the actual files.
-Set `publication_mode: codex-browser` in `workflow-v2.json` for this release.
+Set `publication_mode` in `workflow-v2.json` to `codex-browser` (Codex) or
+`claude-in-chrome` (Claude Code) for this release.
 
-## Use the Codex in-app browser
+## Use the runtime browser
 
-Keep the editor and verification in Codex's in-app browser. Do not switch to
-external Chrome for login, attachment upload, or publication. Use the available
+Keep login, attachment upload, the editor, and verification in one runtime
+browser: the Codex in-app browser under Codex, or Claude in Chrome (the
+author's signed-in Chrome) under Claude Code. Do not switch to another browser
+in the middle of a release. Use the available
 browser/computer tool through its documented API, including the documented
 file-chooser flow. Read UI state after actions. Do not replace editor actions
 with copied cookies, hidden application APIs, injected editor setters, or
@@ -73,8 +76,10 @@ differs, stop before saving and report the difference.
 If a file-chooser action fails, inspect the UI before retrying. The successful
 2026-10-24 in-app repair used the documented file-chooser event with the native
 AX click on the actual file input when a Playwright click failed. Use fresh
-element indices from the current state. This is a fallback, not a fixed selector
-or a reason to switch browsers.
+element indices from the current state. This is a Codex fallback, not a fixed selector
+or a reason to switch browsers. Under Claude in Chrome, use that extension's
+documented upload tool; if it cannot attach a local file, stop with the
+browser tab open and ask the author to attach that file by hand.
 
 ## Native attachment preflight
 

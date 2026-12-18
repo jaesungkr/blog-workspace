@@ -181,7 +181,7 @@ an exact constraint, or a bounded recommendation. Specificity and accountable
 judgment matter more than slang, humor, emojis, or forced intimacy.
 
 Do not copy a benchmark author's catchphrase or persona. Do not change
-`Codex가 실행했습니다` into a user experience. When the evidence lacks a
+`Codex가 실행했습니다` or `Claude가 실행했습니다` into a user experience. When the evidence lacks a
 needed detail, record an evidence gap rather than smoothing over it.
 
 ## Verify and hand off

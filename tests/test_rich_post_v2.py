@@ -210,11 +210,58 @@ summary: "v2 게이트를 검증합니다."
         result = self.session_cli("render_rich_post_v2.py", self.post, "--output-dir", out)
         self.assertEqual(0, result.returncode, result.stderr)
         self.assertTrue((out / "v2-test-tistory-fragment.html").is_file())
-        with patch.dict(os.environ, CODEX_THREAD_ID=""):
-            self.assertIn("missing CODEX_THREAD_ID", session.check_session(self.post, "draft")[0])
+        with patch.dict(os.environ, CODEX_THREAD_ID="", CLAUDE_CODE_SESSION_ID="", DEVLOG_SESSION_ID=""):
+            self.assertIn("missing agent session id", session.check_session(self.post, "draft")[0])
         with patch.dict(os.environ, CODEX_THREAD_ID="other-" + self.temp.name):
             self.assertIn("missing skill-session evidence", session.check_session(self.post, "draft")[0])
         self.assertIn("different article", session.check_session(self.post.parent, "draft")[0])
+
+    def read_draft_stage_as(self, **environment):
+        variable = next(key for key, value in environment.items() if value)
+        thread = environment[variable]
+        self.addCleanup(shutil.rmtree, ROOT / "work/skill-session-v2" / session.digest(thread.encode()), True)
+        with patch.dict(os.environ, environment):
+            with redirect_stdout(StringIO()):
+                for name in session.STAGES["draft"]:
+                    session.read_source(self.post, name)
+            self.assertEqual([], session.check_session(self.post, "draft"))
+            self.assertEqual((variable, thread), session.session_identity())
+
+    def test_claude_code_session_id_binds_an_article_without_codex(self):
+        self.read_draft_stage_as(CODEX_THREAD_ID="", DEVLOG_SESSION_ID="",
+                                 CLAUDE_CODE_SESSION_ID="claude-test:" + self.temp.name)
+        with patch.dict(os.environ, CODEX_THREAD_ID="", DEVLOG_SESSION_ID="",
+                        CLAUDE_CODE_SESSION_ID="claude-other:" + self.temp.name):
+            self.assertIn("missing skill-session evidence", session.check_session(self.post, "draft")[0])
+
+    def test_explicit_session_id_is_the_last_fallback(self):
+        self.read_draft_stage_as(CODEX_THREAD_ID="", CLAUDE_CODE_SESSION_ID="",
+                                 DEVLOG_SESSION_ID="manual-test:" + self.temp.name)
+
+    def test_codex_thread_id_keeps_priority_over_claude(self):
+        with patch.dict(os.environ, CODEX_THREAD_ID="codex-a", CLAUDE_CODE_SESSION_ID="claude-b",
+                        DEVLOG_SESSION_ID="manual-c"):
+            self.assertEqual(("CODEX_THREAD_ID", "codex-a"), session.session_identity())
+
+    def test_diagram_design_resolves_from_claude_skill_directory(self):
+        claude_home = Path(self.temp.name) / "claude-home"
+        target = claude_home / "skills" / "diagram-design" / "SKILL.md"
+        target.parent.mkdir(parents=True)
+        target.write_text("# diagram-design\n", encoding="utf-8")
+        with patch.dict(os.environ, CODEX_HOME=str(Path(self.temp.name) / "no-codex"),
+                        CLAUDE_CONFIG_DIR=str(claude_home), DEVLOG_DIAGRAM_DESIGN_ROOT=""):
+            self.assertEqual(target, session.source_path(session.DIAGRAM))
+
+    def test_both_runtime_browser_modes_require_native_attachments(self):
+        for mode in ("codex-browser", "claude-in-chrome"):
+            with self.subTest(mode=mode):
+                self.workflow["publication_mode"] = mode
+                self.write_workflow()
+                errors = validate_bundle(self.post)["errors"]
+                self.assertFalse(any("unsupported publication_mode" in e for e in errors), errors)
+        self.workflow["publication_mode"] = "external-api"
+        self.write_workflow()
+        self.assertTrue(any("unsupported publication_mode" in e for e in validate_bundle(self.post)["errors"]))
 
     def test_blog_render_routes_a_ready_v2_bundle_through_the_session_gate(self):
         self.article_session()

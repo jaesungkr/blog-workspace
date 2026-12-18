@@ -21,6 +21,9 @@ from urllib.parse import parse_qs, urlparse
 
 SKILL_DIR = Path(__file__).resolve().parents[1]
 REPO_ROOT = Path(__file__).resolve().parents[4]
+# Native-attachment browser publication. Both values follow the same rules;
+# the name records which runtime browser performed the release.
+BROWSER_PUBLICATION_MODES = frozenset({"codex-browser", "claude-in-chrome"})
 REPO_SCRIPTS = REPO_ROOT / "scripts"
 if str(REPO_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(REPO_SCRIPTS))
@@ -2225,7 +2228,7 @@ def validate_bundle(
             errors.append("workflow-v2.json has an unsupported `profile`")
         if workflow.get("scope") not in {"draft", "complete"}:
             errors.append("workflow-v2.json `scope` must be `draft` or `complete`")
-        if workflow.get("publication_mode") not in {None, "codex-browser"}:
+        if workflow.get("publication_mode") not in {None, *BROWSER_PUBLICATION_MODES}:
             errors.append("workflow-v2.json has an unsupported publication_mode")
         for field in (
             "direct_capture",
@@ -2524,7 +2527,7 @@ def validate_bundle(
             native_error = native_attachment_error(raw_item)
             if native_error:
                 errors.append(f"{item_id}: {native_error}")
-        elif require_publish_urls and workflow.get("publication_mode") == "codex-browser" and not cover_only:
+        elif require_publish_urls and workflow.get("publication_mode") in BROWSER_PUBLICATION_MODES and not cover_only:
             errors.append(f"{item_id}: browser publication requires tistory_embed")
 
         if kind == "gif":
