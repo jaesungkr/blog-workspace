@@ -1,0 +1,12 @@
+{
+  "instruction": "오케이 확정. 게시해줘 (2026-12-18 16:58 KST, 원고 확정) / 너가 그대로 진행해서 게시까지해줘 (2026-12-18 17:14 KST, 대표 이미지 v2를 받은 뒤 게시 지시)",
+  "source_pass_sha256": "8eb9534c66be70f1a6467bd5d0d3fb2ef8206d19e8eb67ce33b4276eaf06ca6f",
+  "media_sha256": {
+    "busyness-thumbnail": "dc6dc12b9cdfe893ec9e9fe3339df9f218609e2849be52da67fb5ea1619e9947"
+  },
+  "target_blog": "https://dop3n.tistory.com",
+  "recorded_at": "2026-12-18T17:14:15+09:00",
+  "authorized_scope": "attach_assemble_preview_publish",
+  "final_publish_authorized": true,
+  "runtime_browser": "Claude Duet cloud browser (remote-browser); the author's Chrome was not connected and the author asked this session to publish"
+}

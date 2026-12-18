@@ -1,0 +1,38 @@
+{
+  "status": "published",
+  "post_id": null,
+  "url": "https://dop3n.tistory.com/entry/%EB%88%84%EA%B0%80%EB%B3%B5%EC%9D%8C-1038-42-%EB%B6%84%EC%A3%BC%ED%95%A8%EA%B3%BC%EC%9D%98-%EC%8B%B8%EC%9B%80",
+  "title": "누가복음 10:38-42, 분주함과의 싸움",
+  "category": "신앙·묵상/말씀 묵상",
+  "visibility": "public",
+  "tags": [
+    "누가복음 10장",
+    "분주함과의 싸움",
+    "신도배 목사님",
+    "마르다",
+    "마리아",
+    "멈춤의 영성",
+    "설교 요약"
+  ],
+  "published_at": "2026-12-18T17:49:00+09:00",
+  "timezone": "Asia/Seoul",
+  "published_with": "Claude Duet cloud browser (remote-browser), Claude Code thread session",
+  "approval_record_sha256": "dc93662381e2527f4ce7f52b5277ede9fd5ce9514fb46830531615546a4c365c",
+  "source_pass_sha256": "8eb9534c66be70f1a6467bd5d0d3fb2ef8206d19e8eb67ce33b4276eaf06ca6f",
+  "submitted_fragment_path": "artifacts/luke-10-fight-against-busyness-tistory-fragment.txt",
+  "submitted_fragment_sha256": "30154892259a5047419cbbd2d9d9cd6c87d1e75741fbf65c53309b759d64f270",
+  "representative_image": {
+    "path": "assets/busyness-thumbnail-v2.png",
+    "sha256": "dc6dc12b9cdfe893ec9e9fe3339df9f218609e2849be52da67fb5ea1619e9947",
+    "placement": "representative-only (publish dialog)"
+  },
+  "post_publication_qa": "omitted by standing author preference; author handles live-page checks",
+  "notes": [
+    "Post ID was not shown in the post list (slug URL); left null.",
+    "Fragment entered in the editor's HTML mode in four line-aligned chunks; the editor showed 476 lines matching the file.",
+    "Editor preview checked at PC 1320 and mobile 375 (iPhone X) in the light theme; article text and order matched the source. Dark theme was not checked in the editor preview.",
+    "finalize_rich_post_v2.py and capture_rich_qa_v2.py were not run: no headless Chrome in this cloud session. No final-page gate pass is claimed.",
+    "Kakao sign-in: the author completed a map-click security check via browser takeover.",
+    "Tistory 홈주제 left at the default (일상). Publication confirmed from the post list entry dated 2026-12-18 17:49."
+  ]
+}

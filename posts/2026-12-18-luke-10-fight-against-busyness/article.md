@@ -4,13 +4,13 @@ slug: luke-10-fight-against-busyness
 date: 2026-12-18
 category: "Reflections"
 subcategory: "말씀 묵상"
-status: reviewing
+status: published
 format: rich-post-v2
 hero_placement: representative-only
 tags: [누가복음 10장, 분주함과의 싸움, 신도배 목사님, 마르다, 마리아, 멈춤의 영성, 설교 요약]
 summary: "신도배 목사님의 ‘분주함과의 싸움’을 따라 바쁨과 분주함의 차이, 멈춤의 영성과 영적 습관을 정리하고, 매번 같은 결론으로 돌아오는 듯한 설교를 다시 들여다본 묵상을 적었습니다."
 hero_image: assets/busyness-thumbnail-v2.png
-published_url: ""
+published_url: "https://dop3n.tistory.com/entry/%EB%88%84%EA%B0%80%EB%B3%B5%EC%9D%8C-1038-42-%EB%B6%84%EC%A3%BC%ED%95%A8%EA%B3%BC%EC%9D%98-%EC%8B%B8%EC%9B%80"
 sources:
     - artifacts/sermon-transcript.txt
     - artifacts/scripture-luke-10-38-42.md

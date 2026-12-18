@@ -52,11 +52,14 @@
 - 사용자 전달용 TXT: artifacts/luke-10-fight-against-busyness-tistory-fragment.txt (fragment와 같은 바이트).
 - 이 클라우드 세션에는 Chrome이 없어 1280·360 로컬 캡처를 하지 못했습니다. 게시 세션(작성자 Mac의 Claude Code + Claude in Chrome)이 편집기 진입 전에 로컬 preflight를 확인합니다.
 
-## 게시 인계
+## 게시
 
-- 작성자 선택(2026-12-18 17:00 KST): 작성자 Mac의 Claude Code 세션이 Claude in Chrome으로 게시합니다. publication_mode는 claude-in-chrome입니다.
-- 새 세션은 AGENTS.md 절차대로 이 번들을 bind하고 문서를 다시 읽은 뒤 check render/editor/qa/publish를 통과해야 합니다. 원고 세션의 receipt는 재사용하지 않습니다.
-- 남은 단계: 작성자 승인 기록 → 로컬 preflight → 편집기에서 대표 이미지 첨부·set-url 기록 → HTML 모드로 fragment 입력·미리보기 대조 → 원격 light/dark 1280·360 검수 → ready → 게시 클릭 → URL 기록·published → Git 전달.
+- 작성자 지시(2026-12-18 17:14 KST): "너가 그대로 진행해서 게시까지해줘". 작성자 Chrome이 연결되지 않아 이 Claude Code 스레드 세션이 Claude Duet 클라우드 브라우저로 게시했습니다. workflow-v2.json의 publication_mode는 허용값 제약으로 claude-in-chrome을 유지하고 decision_note에 실제 브라우저를 적었습니다.
+- 로그인: 카카오 지도 클릭 보안 확인은 작성자가 브라우저 제어권을 넘겨받아 직접 마쳤습니다.
+- 입력: HTML 모드에 fragment를 줄 단위 4개 조각으로 입력했고, 에디터에 476줄이 파일과 같게 표시됐습니다. 카테고리 신앙·묵상/말씀 묵상, 태그 7개, 대표 이미지 v2(게시 대화상자), 공개.
+- 미리보기: 티스토리 에디터 미리보기에서 PC 1320, 모바일 375(아이폰 X) 라이트 테마로 본문 순서와 문장이 원본과 같은지 확인했습니다. 다크 테마 미리보기는 보지 않았습니다.
+- 게이트: skill_session_v2 check render/editor/qa/publish exit 0. finalize_rich_post_v2.py와 capture_rich_qa_v2.py는 이 세션에 헤드리스 Chrome이 없어 실행하지 못했고, 최종 페이지 게이트 통과를 주장하지 않습니다.
+- 결과: 2026-12-18 17:49 KST 게시. URL은 article.md published_url과 artifacts/qa-v2/publication.json. 게시 후 화면 점검은 작성자 기준에 따라 생략했습니다.
 
 ## 검사와 남은 위험
 

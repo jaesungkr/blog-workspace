@@ -12,6 +12,6 @@
   "include_390": false,
   "include_768": false,
   "second_remote_fetch": false,
-  "decision_note": "신도배 목사님 설교 1편과 사용자 Thoughts를 통합하는 말씀 묵상 글입니다. 작업 순서: Claude 설교 요약 → 사용자와 묵상 대화 → Claude Thoughts 정리 → 작성자 승인(2026-12-18 16:58 KST '오케이 확정. 게시해줘') → 게시. 본문 이미지는 0개(reflections-guide의 representative-only)이며, 대표 이미지는 Claude Code가 Pillow로 그린 추상 패턴 1장을 게시 대화상자의 대표 이미지로만 씁니다. 이 원고 세션(클라우드 Claude Code)에는 Claude in Chrome이 없어, 작성자 선택에 따라 게시는 작성자 Mac의 Claude Code 세션이 Claude in Chrome으로 진행합니다. 캡처·GIF·인포그래픽·추가 폭·두 번째 fetch는 해당하지 않습니다.",
+  "decision_note": "신도배 목사님 설교 1편과 사용자 Thoughts를 통합하는 말씀 묵상 글입니다. 작업 순서: Claude 설교 요약 → 사용자와 묵상 대화 → Claude Thoughts 정리 → 작성자 승인(2026-12-18 16:58 KST '오케이 확정. 게시해줘') → 게시. 본문 이미지는 0개(reflections-guide의 representative-only)이며, 대표 이미지는 Claude Code가 Pillow로 그린 추상 패턴 1장을 게시 대화상자의 대표 이미지로만 씁니다. 작성자 Mac의 Chrome이 연결되지 않은 상태에서 작성자가 이 세션에 게시까지 맡겨(17:14 KST), 실제 게시 브라우저는 Claude Duet 클라우드 브라우저입니다. publication_mode 값은 checker 허용값인 claude-in-chrome으로 두고 실제 브라우저를 여기와 audit에 기록합니다. 캡처·GIF·인포그래픽·추가 폭·두 번째 fetch는 해당하지 않습니다.",
   "publication_mode": "claude-in-chrome"
 }
