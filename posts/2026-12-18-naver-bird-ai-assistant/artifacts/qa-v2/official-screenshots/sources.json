@@ -1,0 +1,42 @@
+{
+  "bird-suggestions": {
+    "googlePlaySlide": 3,
+    "assetURL": "https://play-lh.googleusercontent.com/pcsb/AEecphbspTIeZYLkOg73Jgr3l6Vd9ZaUkTeITJVT8EFu5u5RxIttr8-N6nZp2yeWmo2ubD5gE9SuIc0e5HV11NSiAOQq-XL3-F3c=w1600",
+    "crop": {
+      "left": 132,
+      "top": 492,
+      "width": 816,
+      "height": 674
+    }
+  },
+  "bird-plan": {
+    "googlePlaySlide": 5,
+    "assetURL": "https://play-lh.googleusercontent.com/pcsb/AEecphYpF5B0J50TTjl1rQsb7TiSHDGFeBawW0a9Da5dNqDcY4F9kNXJnhsT5kWnU4stBAGljSlGatUJu7CGEWoPG1vrhmWtff0=w1600",
+    "crop": {
+      "left": 132,
+      "top": 492,
+      "width": 816,
+      "height": 1016
+    }
+  },
+  "bird-shopping": {
+    "googlePlaySlide": 6,
+    "assetURL": "https://play-lh.googleusercontent.com/pcsb/AEecphYlN_Qpq1lzyxOF8Wve9QobitBrvSNUxHOj03WiKpq8OahWScLrWcFSjh_9_RMOwZJ7_j_Pc9OLNZE6elUpeq0CrJuvBkM=w1600",
+    "crop": {
+      "left": 132,
+      "top": 864,
+      "width": 816,
+      "height": 668
+    }
+  },
+  "bird-controls": {
+    "googlePlaySlide": 7,
+    "assetURL": "https://play-lh.googleusercontent.com/pcsb/AEecphZkEcZcYgJGFiwdjWYlyKtSSPEfAKPFgCOiyGQfszd0wt1xSMBi5LKf1MrGXgHQ6jsqiA97srnGFJBbEaSjxAtjOhT6Ew=w1600",
+    "crop": {
+      "left": 208,
+      "top": 910,
+      "width": 664,
+      "height": 660
+    }
+  }
+}

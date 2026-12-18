@@ -1,0 +1,78 @@
+{
+  "canvasWidth": 960,
+  "canvasHeight": 720,
+  "text": [
+    {
+      "label": "버드의 네이버 예약",
+      "x": 84,
+      "y": 61,
+      "width": 446.765625,
+      "height": 72,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "60px"
+    },
+    {
+      "label": "버드",
+      "x": 208,
+      "y": 198,
+      "width": 72.671875,
+      "height": 51,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "42px"
+    },
+    {
+      "label": "빈 시간 조회",
+      "x": 392,
+      "y": 194,
+      "width": 237.703125,
+      "height": 59,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "49px"
+    },
+    {
+      "label": "이용자",
+      "x": 208,
+      "y": 360,
+      "width": 109,
+      "height": 51,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "42px"
+    },
+    {
+      "label": "예약 승인",
+      "x": 392,
+      "y": 356,
+      "width": 182.4375,
+      "height": 59,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "49px"
+    },
+    {
+      "label": "버드",
+      "x": 208,
+      "y": 536,
+      "width": 72.671875,
+      "height": 51,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "42px"
+    },
+    {
+      "label": "일정 등록·길 안내",
+      "x": 392,
+      "y": 522,
+      "width": 337.328125,
+      "height": 59,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "49px"
+    },
+    {
+      "label": "예약 확정 뒤",
+      "x": 392,
+      "y": 578,
+      "width": 174.640625,
+      "height": 43,
+      "font": "\"Noto Sans KR\", \"Apple SD Gothic Neo\", system-ui, sans-serif",
+      "size": "36px"
+    }
+  ]
+}

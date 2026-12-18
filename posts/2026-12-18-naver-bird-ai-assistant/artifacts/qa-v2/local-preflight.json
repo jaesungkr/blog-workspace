@@ -1,0 +1,304 @@
+[
+  {
+    "theme": "light",
+    "width": 1280,
+    "height": 900,
+    "pageWidth": 1280,
+    "h1": [
+      "네이버 AI 비서 버드, 예약과 쇼핑에서 피클·닷츠와 뭐가 다를까"
+    ],
+    "sections": [
+      "네이버 예약에서 빈자리를 찾으면",
+      "전화는 피클, G마켓 장보기는 닷츠",
+      "버드 출시 직후 체험기와 앱스토어 평가",
+      "버드 앱에 들어가기 전에"
+    ],
+    "figures": [
+      {
+        "id": "bird-suggestions",
+        "width": 500,
+        "naturalWidth": 816,
+        "alt": "버드의 제안 탭에서 항공편 출발이 앞당겨져 일정을 바꿀지 묻는 카드"
+      },
+      {
+        "id": "booking-flow",
+        "width": 700,
+        "naturalWidth": 1440,
+        "alt": "버드가 빈 시간을 조회하고 이용자가 예약을 승인하면, 확정 뒤 버드가 일정 등록과 길 안내를 돕습니다."
+      },
+      {
+        "id": "bird-plan",
+        "width": 500,
+        "naturalWidth": 816,
+        "alt": "친구의 버드와 가능한 날짜를 확인하고 식당과 약속 시각을 제안하는 대화"
+      },
+      {
+        "id": "bird-shopping",
+        "width": 500,
+        "naturalWidth": 816,
+        "alt": "버드가 제안한 가습기 세 종류의 가격과 배송 정보가 적힌 상품 카드"
+      },
+      {
+        "id": "bird-controls",
+        "width": 500,
+        "naturalWidth": 664,
+        "alt": "버드가 로그인·예약·결제 전에 승인을 받고 연결 서비스와 권한을 관리할 수 있다고 안내하는 화면"
+      }
+    ],
+    "tables": [
+      {
+        "width": 760,
+        "wrapperWidth": 760,
+        "wrapperScroll": 760,
+        "rows": 4
+      }
+    ],
+    "anchors": [
+      {
+        "name": "네이버 예약에서 빈자리를 찾으면",
+        "target": true
+      },
+      {
+        "name": "전화는 피클, G마켓 장보기는 닷츠",
+        "target": true
+      },
+      {
+        "name": "버드 출시 직후 체험기와 앱스토어 평가",
+        "target": true
+      },
+      {
+        "name": "버드 앱에 들어가기 전에",
+        "target": true
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "width": 360,
+    "height": 780,
+    "pageWidth": 360,
+    "h1": [
+      "네이버 AI 비서 버드, 예약과 쇼핑에서 피클·닷츠와 뭐가 다를까"
+    ],
+    "sections": [
+      "네이버 예약에서 빈자리를 찾으면",
+      "전화는 피클, G마켓 장보기는 닷츠",
+      "버드 출시 직후 체험기와 앱스토어 평가",
+      "버드 앱에 들어가기 전에"
+    ],
+    "figures": [
+      {
+        "id": "bird-suggestions",
+        "width": 320,
+        "naturalWidth": 816,
+        "alt": "버드의 제안 탭에서 항공편 출발이 앞당겨져 일정을 바꿀지 묻는 카드"
+      },
+      {
+        "id": "booking-flow",
+        "width": 320,
+        "naturalWidth": 1440,
+        "alt": "버드가 빈 시간을 조회하고 이용자가 예약을 승인하면, 확정 뒤 버드가 일정 등록과 길 안내를 돕습니다."
+      },
+      {
+        "id": "bird-plan",
+        "width": 320,
+        "naturalWidth": 816,
+        "alt": "친구의 버드와 가능한 날짜를 확인하고 식당과 약속 시각을 제안하는 대화"
+      },
+      {
+        "id": "bird-shopping",
+        "width": 320,
+        "naturalWidth": 816,
+        "alt": "버드가 제안한 가습기 세 종류의 가격과 배송 정보가 적힌 상품 카드"
+      },
+      {
+        "id": "bird-controls",
+        "width": 320,
+        "naturalWidth": 664,
+        "alt": "버드가 로그인·예약·결제 전에 승인을 받고 연결 서비스와 권한을 관리할 수 있다고 안내하는 화면"
+      }
+    ],
+    "tables": [
+      {
+        "width": 320,
+        "wrapperWidth": 320,
+        "wrapperScroll": 320,
+        "rows": 4
+      }
+    ],
+    "anchors": [
+      {
+        "name": "네이버 예약에서 빈자리를 찾으면",
+        "target": true
+      },
+      {
+        "name": "전화는 피클, G마켓 장보기는 닷츠",
+        "target": true
+      },
+      {
+        "name": "버드 출시 직후 체험기와 앱스토어 평가",
+        "target": true
+      },
+      {
+        "name": "버드 앱에 들어가기 전에",
+        "target": true
+      }
+    ],
+    "mobileTableFit": {
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "allCellsVisible": true
+    }
+  },
+  {
+    "theme": "dark",
+    "width": 1280,
+    "height": 900,
+    "pageWidth": 1280,
+    "h1": [
+      "네이버 AI 비서 버드, 예약과 쇼핑에서 피클·닷츠와 뭐가 다를까"
+    ],
+    "sections": [
+      "네이버 예약에서 빈자리를 찾으면",
+      "전화는 피클, G마켓 장보기는 닷츠",
+      "버드 출시 직후 체험기와 앱스토어 평가",
+      "버드 앱에 들어가기 전에"
+    ],
+    "figures": [
+      {
+        "id": "bird-suggestions",
+        "width": 500,
+        "naturalWidth": 816,
+        "alt": "버드의 제안 탭에서 항공편 출발이 앞당겨져 일정을 바꿀지 묻는 카드"
+      },
+      {
+        "id": "booking-flow",
+        "width": 700,
+        "naturalWidth": 1440,
+        "alt": "버드가 빈 시간을 조회하고 이용자가 예약을 승인하면, 확정 뒤 버드가 일정 등록과 길 안내를 돕습니다."
+      },
+      {
+        "id": "bird-plan",
+        "width": 500,
+        "naturalWidth": 816,
+        "alt": "친구의 버드와 가능한 날짜를 확인하고 식당과 약속 시각을 제안하는 대화"
+      },
+      {
+        "id": "bird-shopping",
+        "width": 500,
+        "naturalWidth": 816,
+        "alt": "버드가 제안한 가습기 세 종류의 가격과 배송 정보가 적힌 상품 카드"
+      },
+      {
+        "id": "bird-controls",
+        "width": 500,
+        "naturalWidth": 664,
+        "alt": "버드가 로그인·예약·결제 전에 승인을 받고 연결 서비스와 권한을 관리할 수 있다고 안내하는 화면"
+      }
+    ],
+    "tables": [
+      {
+        "width": 760,
+        "wrapperWidth": 760,
+        "wrapperScroll": 760,
+        "rows": 4
+      }
+    ],
+    "anchors": [
+      {
+        "name": "네이버 예약에서 빈자리를 찾으면",
+        "target": true
+      },
+      {
+        "name": "전화는 피클, G마켓 장보기는 닷츠",
+        "target": true
+      },
+      {
+        "name": "버드 출시 직후 체험기와 앱스토어 평가",
+        "target": true
+      },
+      {
+        "name": "버드 앱에 들어가기 전에",
+        "target": true
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "width": 360,
+    "height": 780,
+    "pageWidth": 360,
+    "h1": [
+      "네이버 AI 비서 버드, 예약과 쇼핑에서 피클·닷츠와 뭐가 다를까"
+    ],
+    "sections": [
+      "네이버 예약에서 빈자리를 찾으면",
+      "전화는 피클, G마켓 장보기는 닷츠",
+      "버드 출시 직후 체험기와 앱스토어 평가",
+      "버드 앱에 들어가기 전에"
+    ],
+    "figures": [
+      {
+        "id": "bird-suggestions",
+        "width": 320,
+        "naturalWidth": 816,
+        "alt": "버드의 제안 탭에서 항공편 출발이 앞당겨져 일정을 바꿀지 묻는 카드"
+      },
+      {
+        "id": "booking-flow",
+        "width": 320,
+        "naturalWidth": 1440,
+        "alt": "버드가 빈 시간을 조회하고 이용자가 예약을 승인하면, 확정 뒤 버드가 일정 등록과 길 안내를 돕습니다."
+      },
+      {
+        "id": "bird-plan",
+        "width": 320,
+        "naturalWidth": 816,
+        "alt": "친구의 버드와 가능한 날짜를 확인하고 식당과 약속 시각을 제안하는 대화"
+      },
+      {
+        "id": "bird-shopping",
+        "width": 320,
+        "naturalWidth": 816,
+        "alt": "버드가 제안한 가습기 세 종류의 가격과 배송 정보가 적힌 상품 카드"
+      },
+      {
+        "id": "bird-controls",
+        "width": 320,
+        "naturalWidth": 664,
+        "alt": "버드가 로그인·예약·결제 전에 승인을 받고 연결 서비스와 권한을 관리할 수 있다고 안내하는 화면"
+      }
+    ],
+    "tables": [
+      {
+        "width": 320,
+        "wrapperWidth": 320,
+        "wrapperScroll": 320,
+        "rows": 4
+      }
+    ],
+    "anchors": [
+      {
+        "name": "네이버 예약에서 빈자리를 찾으면",
+        "target": true
+      },
+      {
+        "name": "전화는 피클, G마켓 장보기는 닷츠",
+        "target": true
+      },
+      {
+        "name": "버드 출시 직후 체험기와 앱스토어 평가",
+        "target": true
+      },
+      {
+        "name": "버드 앱에 들어가기 전에",
+        "target": true
+      }
+    ],
+    "mobileTableFit": {
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "allCellsVisible": true
+    }
+  }
+]

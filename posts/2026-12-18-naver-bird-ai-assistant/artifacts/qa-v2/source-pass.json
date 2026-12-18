@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "result": "pass",
+  "checked_at": "2026-12-18T12:09:36.704240Z",
+  "checked_by": "Codex source_review",
+  "article_content_sha256": "318cc478fdc4feb3f85c9c835c6c278194f99db42909da259f515cc2b1327053",
+  "brief_sha256": "0de5da9f05def2332914931d41af9af0034c8ab4ff66608f0d9716ecf0d21476",
+  "evidence_sha256": "ae4524efc912cf0c9b2c42bfe799a4d9edfb89296e7c7a10a084065219fc7cd5",
+  "note": ""
+}

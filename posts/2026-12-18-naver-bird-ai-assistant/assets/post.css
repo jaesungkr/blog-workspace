@@ -1,0 +1,20 @@
+@media (max-width: 680px) {
+  .devlog-rich .rich-table-wrap table {
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .devlog-rich .rich-table-wrap th:first-child {
+    width: 34%;
+  }
+
+  .devlog-rich .rich-table-wrap th:nth-child(2) {
+    width: 22%;
+  }
+
+  .devlog-rich .rich-table-wrap th,
+  .devlog-rich .rich-table-wrap td {
+    padding: 9px 7px;
+    overflow-wrap: anywhere;
+  }
+}

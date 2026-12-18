@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "standard-rich",
+  "scope": "complete",
+  "primary_reader": "네이버에서 가게를 찾고 예약하거나 쇼핑하는 일이 잦아 버드가 다른 AI 비서와 어떻게 다른지 궁금한 독자",
+  "direct_capture": false,
+  "gif": false,
+  "generated_lead": false,
+  "infographic": true,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": false,
+  "include_768": false,
+  "second_remote_fetch": false,
+  "decision_note": "공개 문서와 출시 직후 사용 사례를 바탕으로 연결 서비스, 가능한 작업, 완료 직전의 조건을 비교한다. 앱에 로그인하거나 예약·결제하는 실험은 포함하지 않는다. 배포 범위가 불명확한 홍보 이미지 대신 diagram-design으로 버드의 빈 시간 조회, 사용자 확인, 확정 후 일정·길 안내가 이어지는 예약 예시를 그려 대표 이미지로 쓴다. 서로 다른 서비스와 작업을 비교하는 표는 별도로 둔다. 저자의 게시 요청에 따라 Google Play 공개 화면에서 제안, 친구와 일정 조율, 상품 후보, 권한 안내를 발췌해 보강합니다. 앱 자체의 동일 환경 반복 시험은 없습니다.",
+  "publication_mode": "codex-browser"
+}

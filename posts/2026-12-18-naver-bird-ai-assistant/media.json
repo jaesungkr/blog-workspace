@@ -1,0 +1,164 @@
+{
+  "version": 2,
+  "lead_id": "booking-flow",
+  "items": [
+    {
+      "id": "booking-flow",
+      "kind": "image",
+      "origin": "generated",
+      "role": "lead",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "actor": "Codex deterministic SVG layout",
+      "captured_at": "2026-12-18",
+      "environment": "macOS Chrome, Node Playwright, 1.5× viewport scale",
+      "source_url": "https://navercorp.com/media/pressReleasesDetail?seq=10035002",
+      "raw_path": "artifacts/qa-v2/infographic/bird-booking-v1.html",
+      "publish_path": "assets/bird-booking-v1.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/cqSpzi/dJMcadxFh1i/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1UGNBqlVBrxagRX73ZS5t0x7DjiRJi_YzkaB7padZ_SGixD91S3Tkq5GNRSOgC8qFgqcLdv1LGg1QiV68Qvm4XT/img.png",
+      "width": 1440,
+      "height": 1080,
+      "display_width": 700,
+      "placement": "after:예약번호와 주문번호가 나오기까지",
+      "rights": "dev.log 원본 벡터 도식. 제3자 이미지와 앱 화면을 사용하지 않았습니다.",
+      "alt": "버드가 빈 시간을 조회하고 이용자가 예약을 승인하면, 확정 뒤 버드가 일정 등록과 길 안내를 돕습니다.",
+      "caption": "네이버 예약을 받는 매장에 예약을 맡길 때의 예시입니다.",
+      "processing": [
+        "diagram-design 원본 HTML/SVG",
+        "Chrome PNG 내보내기 1.5×"
+      ],
+      "redactions": [],
+      "sha256": "da714896a613c0fc8ac16f1ef24509adee3ce32dec8911f32efa80615638b492",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@cqSpzi/dJMcadxFh1i/AAAAAAAAAAAAAAAAAAAAAGa43XqM_UEUTSr8zCBG-TwdZY_65buL0vbd_vXxtop2/img.png|CDM|1.3|{\"originWidth\":1440,\"originHeight\":1080,\"style\":\"alignCenter\",\"filename\":\"bird-booking-v1.png\",\"alt\":\"버드가 빈 시간을 조회하고 이용자가 예약을 승인하면, 확정 뒤 버드가 일정 등록과 길 안내를 돕습니다.\"}_##]"
+    },
+    {
+      "id": "bird-suggestions",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "action",
+      "claim_ids": [
+        "C01",
+        "C13"
+      ],
+      "actor": "NAVER Corp.",
+      "captured_at": "2026-12-18",
+      "environment": "NAVER Corp. 한국 Google Play 등록 화면",
+      "source_url": "https://play.google.com/store/apps/details?hl=ko&id=com.naver.nep",
+      "raw_path": "artifacts/qa-v2/official-screenshots/bird-suggestions-original.png",
+      "publish_path": "assets/screenshots/bird-suggestions.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/xtGIB/dJMcac6KUou/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1U9vqJVXOyWv-BYAQmrsOBkN-cjAa6mQV8o3qd_YRnaYLBuazVfcmd85NQ__JJhVE0D0vvmFUrsSd7vZHYK8-A_/img.png",
+      "width": 816,
+      "height": 674,
+      "display_width": 500,
+      "placement": "after:opening",
+      "rights": "NAVER Corp.가 공개한 Google Play 제품 안내 화면에서 본문 설명에 필요한 앱 화면만 인용했습니다. 원출처와 저작권자를 보존하며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "버드의 제안 탭에서 항공편 출발이 앞당겨져 일정을 바꿀지 묻는 카드",
+      "caption": "항공편 출발이 당겨지자 일정을 바꿀지 묻는 앱 소개 화면입니다.",
+      "processing": [
+        "원본 UI 영역을 자름. {\"left\":132,\"top\":492,\"width\":816,\"height\":674}",
+        "원본 SHA-256 4b0ac2f378629ff10e3d413c14c0316a3eaa8aedaaad227f7366ca831202f63a"
+      ],
+      "redactions": [],
+      "sha256": "f9ea9b08ab4a21693553b63d52d43dabd62929f0df7d9f96448ec65262ef27ef",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@xtGIB/dJMcac6KUou/AAAAAAAAAAAAAAAAAAAAAPJ2cJPwcgGI21CztS02gV8yBARiGcLJVX_Abxwd6WdY/img.png|CDM|1.3|{\"originWidth\":816,\"originHeight\":674,\"style\":\"alignCenter\",\"filename\":\"bird-suggestions.png\",\"alt\":\"버드의 제안 탭에서 항공편 출발이 앞당겨져 일정을 바꿀지 묻는 카드\"}_##]"
+    },
+    {
+      "id": "bird-plan",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "concept",
+      "claim_ids": [
+        "C13"
+      ],
+      "actor": "NAVER Corp.",
+      "captured_at": "2026-12-18",
+      "environment": "NAVER Corp. 한국 Google Play 등록 화면",
+      "source_url": "https://play.google.com/store/apps/details?hl=ko&id=com.naver.nep",
+      "raw_path": "artifacts/qa-v2/official-screenshots/bird-plan-original.png",
+      "publish_path": "assets/screenshots/bird-plan.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/CHrNP/dJMcad5DEdP/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1WtZceKmH_rko-KMVTwBdNcQHEM0rD8qd1yqOQ42imDpCy1fjbuSqtvYxtG-T5GPkO14NkY77Jo4f6GSOP1D49U/img.png",
+      "width": 816,
+      "height": 1016,
+      "display_width": 500,
+      "placement": "after:예약번호와 주문번호가 나오기까지",
+      "rights": "NAVER Corp.가 공개한 Google Play 제품 안내 화면에서 본문 설명에 필요한 앱 화면만 인용했습니다. 원출처와 저작권자를 보존하며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "친구의 버드와 가능한 날짜를 확인하고 식당과 약속 시각을 제안하는 대화",
+      "caption": "친구의 버드와 빈 시간을 맞춰 장소와 시각을 제안하는 앱 소개 화면입니다.",
+      "processing": [
+        "원본 UI 영역을 자름. {\"left\":132,\"top\":492,\"width\":816,\"height\":1016}",
+        "원본 SHA-256 59833994704cc565d734d213ef5004a87d2e384358c0f82cf5e8d5cf7103e7fd"
+      ],
+      "redactions": [],
+      "sha256": "054e652555d60cd5e098dc86a5e03d63efcfc61283e4b4662e83aa3aae7f5936",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@CHrNP/dJMcad5DEdP/AAAAAAAAAAAAAAAAAAAAAPZIQaU6tSlpYq4A0E3398sL5hrlRvvLKyEyjA5SvFwQ/img.png|CDM|1.3|{\"originWidth\":816,\"originHeight\":1016,\"style\":\"alignCenter\",\"filename\":\"bird-plan.png\",\"alt\":\"친구의 버드와 가능한 날짜를 확인하고 식당과 약속 시각을 제안하는 대화\"}_##]"
+    },
+    {
+      "id": "bird-shopping",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "comparison",
+      "claim_ids": [
+        "C13"
+      ],
+      "actor": "NAVER Corp.",
+      "captured_at": "2026-12-18",
+      "environment": "NAVER Corp. 한국 Google Play 등록 화면",
+      "source_url": "https://play.google.com/store/apps/details?hl=ko&id=com.naver.nep",
+      "raw_path": "artifacts/qa-v2/official-screenshots/bird-shopping-original.png",
+      "publish_path": "assets/screenshots/bird-shopping.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/HpzUX/dJMcaa2bgHp/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1V7wjDVIHChIVPyNbfTTk4XyYVLSNL49B8Svb_YCtwgNcVoFgt_CHuqJgyu_2o62mpM424PbetZo_PqKGOH4wOl/img.png",
+      "width": 816,
+      "height": 668,
+      "display_width": 500,
+      "placement": "after:예약번호와 주문번호가 나오기까지",
+      "rights": "NAVER Corp.가 공개한 Google Play 제품 안내 화면에서 본문 설명에 필요한 앱 화면만 인용했습니다. 원출처와 저작권자를 보존하며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "버드가 제안한 가습기 세 종류의 가격과 배송 정보가 적힌 상품 카드",
+      "caption": "가습기 후보의 가격을 비교할 수 있고, 첫 상품에는 배송비와 도착일도 나옵니다.",
+      "processing": [
+        "원본 UI 영역을 자름. {\"left\":132,\"top\":864,\"width\":816,\"height\":668}",
+        "원본 SHA-256 bd32006461e4460e2c7d8de318a0ab3852ec0f6aff6777f3c836e817165ba62c"
+      ],
+      "redactions": [],
+      "sha256": "0c366703f6e926f80ee9f34721a319f64066622688f9b08d27d63b41aa788952",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@HpzUX/dJMcaa2bgHp/AAAAAAAAAAAAAAAAAAAAAJnqcWpMoqEu6AW6Dj1zuM6evlTRWqJafNJTW1_dmgEg/img.png|CDM|1.3|{\"originWidth\":816,\"originHeight\":668,\"style\":\"alignCenter\",\"filename\":\"bird-shopping.png\",\"alt\":\"버드가 제안한 가습기 세 종류의 가격과 배송 정보가 적힌 상품 카드\"}_##]"
+    },
+    {
+      "id": "bird-controls",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "concept",
+      "claim_ids": [
+        "C02",
+        "C13"
+      ],
+      "actor": "NAVER Corp.",
+      "captured_at": "2026-12-18",
+      "environment": "NAVER Corp. 한국 Google Play 등록 화면",
+      "source_url": "https://play.google.com/store/apps/details?hl=ko&id=com.naver.nep",
+      "raw_path": "artifacts/qa-v2/official-screenshots/bird-controls-original.png",
+      "publish_path": "assets/screenshots/bird-controls.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/6mlnS/dJMcac6KUot/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1Vh7owkA2HeIKDxfJcPNW2mqPlKm66_3WDBPwzeNpAqoFLEZ5QgR4lJniOjBuAC8jBT0mI1m448pc6ko0wBPmKy/img.png",
+      "width": 664,
+      "height": 660,
+      "display_width": 500,
+      "placement": "after:가입 대기와 개인정보 처리",
+      "rights": "NAVER Corp.가 공개한 Google Play 제품 안내 화면에서 본문 설명에 필요한 앱 화면만 인용했습니다. 원출처와 저작권자를 보존하며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "버드가 로그인·예약·결제 전에 승인을 받고 연결 서비스와 권한을 관리할 수 있다고 안내하는 화면",
+      "caption": "예약·결제 전에 확인을 받고 연결 권한을 직접 관리할 수 있다는 안내입니다.",
+      "processing": [
+        "원본 UI 영역을 자름. {\"left\":208,\"top\":910,\"width\":664,\"height\":660}",
+        "원본 SHA-256 0d507ba4ccffbc57de3f62eba4474eeeef9ff50b242067bbd859779acdcfb500"
+      ],
+      "redactions": [],
+      "sha256": "ce4f35dd38f783f833abb8c6ee920da001d6e236ecc2d4b54c5a312ea213e6a9",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@6mlnS/dJMcac6KUot/AAAAAAAAAAAAAAAAAAAAAJpk_hV0b2HknXBycpLigq5-vb_ifBlTZDnrcF0R_-aI/img.png|CDM|1.3|{\"originWidth\":664,\"originHeight\":660,\"style\":\"alignCenter\",\"filename\":\"bird-controls.png\",\"alt\":\"버드가 로그인·예약·결제 전에 승인을 받고 연결 서비스와 권한을 관리할 수 있다고 안내하는 화면\"}_##]"
+    }
+  ]
+}

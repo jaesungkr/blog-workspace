@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버드의 네이버 예약</title>
+<style>
+  body { margin: 0; }
+  svg { display: block; width: 960px; height: 720px; }
+  text { font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif; fill: #1d1d1f; }
+  .heading { font-size: 60px; font-weight: 750; }
+  .actor { font-size: 42px; font-weight: 650; }
+  .action { font-size: 49px; font-weight: 700; }
+  .condition { fill: #636366; font-size: 36px; font-weight: 500; }
+  .approval { fill: #0066cc; }
+  .icon { fill: none; stroke: #4e5359; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="chart-title chart-description">
+  <title id="chart-title">버드의 네이버 예약</title>
+  <desc id="chart-description">버드가 빈 시간을 조회합니다. 이용자가 예약을 승인하면 버드가 예약을 확정하고 일정 등록과 길 안내를 돕습니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 20 16" markerWidth="20" markerHeight="16" refX="18" refY="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 L16 8 L2 14" fill="none" stroke="#636366" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="960" height="720" fill="#fff"/>
+  <text x="84" y="115" class="heading">버드의 네이버 예약</text>
+
+  <g fill="none" stroke="#636366" stroke-width="3.5" marker-end="url(#arrow)">
+    <line x1="480" y1="284" x2="480" y2="316"/>
+    <line x1="480" y1="448" x2="480" y2="480"/>
+  </g>
+
+  <rect x="84" y="164" width="792" height="112" rx="8" fill="#f5f5f7" stroke="#dedee2" stroke-width="2"/>
+  <rect x="84" y="324" width="792" height="116" rx="8" fill="#edf5ff" stroke="#0066cc" stroke-width="3"/>
+  <rect x="84" y="488" width="792" height="156" rx="8" fill="#f5f5f7" stroke="#dedee2" stroke-width="2"/>
+
+  <g class="icon" aria-hidden="true">
+    <circle cx="152" cy="220" r="24"/>
+    <path d="M152 206 V221 H165"/>
+    <path d="M132 365 H172 V399 H132 Z M141 357 V369 M163 357 V369 M141 382 L149 390 L164 375" stroke="#0066cc"/>
+    <path d="M152 584 C144 573 132 562 132 548 A20 20 0 0 1 172 548 C172 562 160 573 152 584 Z"/>
+    <circle cx="152" cy="548" r="6"/>
+  </g>
+  <text x="208" y="236" class="actor">버드</text>
+  <text x="392" y="238" class="action">빈 시간 조회</text>
+  <text x="208" y="398" class="actor approval">이용자</text>
+  <text x="392" y="400" class="action">예약 승인</text>
+  <text x="208" y="574" class="actor">버드</text>
+  <text x="392" y="566" class="action">일정 등록·길 안내</text>
+  <text x="392" y="610" class="condition">예약 확정 뒤</text>
+</svg>
+</body>
+</html>

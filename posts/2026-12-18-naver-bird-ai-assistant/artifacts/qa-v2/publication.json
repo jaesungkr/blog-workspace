@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "status": "published",
+  "published_url": "https://dop3n.tistory.com/entry/%EB%84%A4%EC%9D%B4%EB%B2%84-AI-%EB%B9%84%EC%84%9C-%EB%B2%84%EB%93%9C-%ED%94%BC%ED%81%B4%C2%B7dots%EC%99%80-%EB%AD%90%EA%B0%80-%EB%8B%A4%EB%A5%BC%EA%B9%8C",
+  "published_at": "2026-12-18T21:12:00+09:00",
+  "time_precision": "minute",
+  "live_category": "AI·개발/테크·산업",
+  "operator": "author",
+  "confirmation": "Author reported publication. The matching title, URL, category and timestamp were observed in Tistory's post manager.",
+  "pre_publication_article_sha256": "baa434ab34ea1b5fbe2a95b5ec323b6c2bc8dedc72863c26f956e7fef285105c",
+  "article_content_sha256": "318cc478fdc4feb3f85c9c835c6c278194f99db42909da259f515cc2b1327053",
+  "prepared_fragment_sha256": "20de4d80b60b8ac2e6a36402acf536fc5af4b8b42cff48e0496b99caa982d89c",
+  "submitted_editor_sha256": null,
+  "fragment_archive": "delivery/naver-bird-ai-assistant-tistory-fragment-sanitized.txt",
+  "fragment_archive_note": "The local prepared editor fragment includes signed image attachments. The Git archive removes signing parameters. The author operated the final publish control, so the submitted editor bytes were not independently exported.",
+  "body_media": [
+    {
+      "id": "booking-flow",
+      "role": "lead",
+      "sha256": "da714896a613c0fc8ac16f1ef24509adee3ce32dec8911f32efa80615638b492"
+    },
+    {
+      "id": "bird-suggestions",
+      "role": "action",
+      "sha256": "f9ea9b08ab4a21693553b63d52d43dabd62929f0df7d9f96448ec65262ef27ef"
+    },
+    {
+      "id": "bird-plan",
+      "role": "concept",
+      "sha256": "054e652555d60cd5e098dc86a5e03d63efcfc61283e4b4662e83aa3aae7f5936"
+    },
+    {
+      "id": "bird-shopping",
+      "role": "comparison",
+      "sha256": "0c366703f6e926f80ee9f34721a319f64066622688f9b08d27d63b41aa788952"
+    },
+    {
+      "id": "bird-controls",
+      "role": "concept",
+      "sha256": "ce4f35dd38f783f833abb8c6ee920da001d6e236ecc2d4b54c5a312ea213e6a9"
+    }
+  ],
+  "representative_only": false,
+  "published_thumbnail": "not recorded",
+  "qa": {
+    "independent_source": "pass",
+    "remote_media": "pass",
+    "native_draft_preview": "The revised evaluation, final heading and closing, and all five images were observed before the author published.",
+    "independent_final_page_record": "not recorded for the published revision",
+    "live_visual_qa": "omitted per author workflow"
+  }
+}
