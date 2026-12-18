@@ -83,6 +83,8 @@ python3 -m unittest discover -s tests -v
 
 다른 작업 폴더에서 스킬을 사용할 때는 `sh scripts/link_codex_skill.sh`로 저장소의 스킬을 전역 Codex 스킬 경로에 연결할 수 있습니다. 복사본 대신 심볼릭 링크를 사용하므로 수정은 이 저장소에서 관리합니다.
 
+Claude Code에서는 저장소를 연 상태에서 `CLAUDE.md`가 `AGENTS.md`를 불러오고, `.claude/skills`가 `.agents/skills`를 가리키므로 별도 설정 없이 같은 스킬을 씁니다. 게시는 Claude in Chrome 확장으로 하고, 내장 이미지 생성 도구가 없으므로 도식은 diagram-design 경로로 만듭니다.
+
 AI 도구, 이미지 생성 기능, 로그인된 게시용 브라우저는 별도로 준비해야 합니다. 저장소를 복제하는 것만으로 이 환경이 자동 구성되지는 않습니다.
 
 ## 작성과 발행 기준

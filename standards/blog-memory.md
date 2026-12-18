@@ -99,9 +99,9 @@ them when decisions depend on current state.
 
 - For explicitly invoked `dev-log-rich-post-workspace-v2`, the author's
   approval of the specific article plus an instruction such as `올리자`
-  authorizes Codex to upload images, enter the article, preview, publish, and
-  verify the live page in the Codex in-app browser. Do not use external Chrome
-  for this workflow or ask again for the same publication permission.
+  authorizes the agent to upload images, enter the article, preview, publish, and
+  verify the live page in the runtime browser (Codex in-app browser or Claude in
+  Chrome). Do not switch browsers mid-release or ask again for the same publication permission.
 - The 2026-10-24 author instruction supersedes the former user-only upload,
   paste, and publication boundary for v2. Drafting alone does not authorize
   publication. Other workflows retain their existing handoff unless the user
@@ -174,7 +174,7 @@ scoring at least 8/10, with no zero for first-party evidence.
 
 - Do not invent a personal experience, a test the user ran, an AdSense rejection
   label, or a future result.
-- Distinguish user-reported facts, Codex-run analysis, official sources, vendor
+- Distinguish user-reported facts, agent-run (Codex or Claude) analysis, official sources, vendor
   claims, and estimates.
 - When AI materially helped create a post, disclose the useful role when readers
   would reasonably ask; do not use disclosure as a substitute for verification.

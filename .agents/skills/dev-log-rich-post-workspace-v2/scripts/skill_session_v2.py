@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Show canonical stage instructions and check local, per-Codex-session receipts."""
+"""Show canonical stage instructions and check local, per-agent-session receipts.
+
+The session identity comes from the running agent: Codex (`CODEX_THREAD_ID`),
+Claude Code (`CLAUDE_CODE_SESSION_ID`), or an explicit `DEVLOG_SESSION_ID`.
+"""
 
 import argparse
 import hashlib
@@ -37,9 +41,40 @@ CREATORS = (skill("max-txt2img"), DIAGRAM)
 ALLOWED = set(STAGES["publish"] + HERO + INFOGRAPHIC + CREATORS)
 
 
+# Environment variables that identify one agent session, in priority order.
+# Codex keeps its original variable first so existing receipts stay valid.
+SESSION_ENV = ("CODEX_THREAD_ID", "CLAUDE_CODE_SESSION_ID", "DEVLOG_SESSION_ID")
+
+
+def session_identity():
+    for variable in SESSION_ENV:
+        value = os.environ.get(variable, "").strip()
+        if value:
+            return variable, value
+    raise ValueError(
+        "missing agent session id; open the article's dedicated session "
+        "(Codex sets CODEX_THREAD_ID, Claude Code sets CLAUDE_CODE_SESSION_ID) "
+        "or export DEVLOG_SESSION_ID for this article session"
+    )
+
+
+def diagram_skill_roots():
+    """Directories that may hold the external diagram-design skill."""
+    explicit = os.environ.get("DEVLOG_DIAGRAM_DESIGN_ROOT", "").strip()
+    roots = [Path(explicit)] if explicit else []
+    roots.append(Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "skills")
+    roots.append(Path(os.environ.get("CLAUDE_CONFIG_DIR", Path.home() / ".claude")) / "skills")
+    roots.append(REPO_ROOT / ".claude" / "skills")
+    return roots
+
+
 def source_path(name):
     if name == DIAGRAM:
-        return Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")) / "skills" / name
+        roots = diagram_skill_roots()
+        for root in roots:
+            if (root / name).is_file():
+                return root / name
+        return roots[0] / name
     path = REPO_ROOT / name
     if path.resolve() != path:
         raise ValueError(f"expected the canonical checkout file: {name}")
@@ -51,9 +86,7 @@ def digest(data):
 
 
 def session_dir(post, *, begin=False):
-    thread = os.environ.get("CODEX_THREAD_ID", "").strip()
-    if not thread:
-        raise ValueError("missing CODEX_THREAD_ID; open the article's dedicated Codex session")
+    _, thread = session_identity()
     directory = REPO_ROOT / "work" / "skill-session-v2" / digest(thread.encode())
     binding = directory / "bundle"
     if begin:
@@ -68,7 +101,7 @@ def session_dir(post, *, begin=False):
     if not binding.is_symlink():
         raise ValueError("missing skill-session evidence; read the stage files with skill_session_v2.py")
     if binding.readlink() != post:
-        raise ValueError("this Codex session is bound to a different article bundle")
+        raise ValueError("this agent session is bound to a different article bundle")
     return directory
 
 

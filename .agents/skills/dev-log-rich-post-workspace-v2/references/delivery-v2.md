@@ -28,8 +28,8 @@ not automatically require every repository regression test.
 ## Author-approved publication
 
 Follow [tistory-publication-v2.md](tistory-publication-v2.md). The author reviews
-and approves the specific article and asks to publish; Codex then carries out
-the complete release in the Codex in-app browser without a second routine
+and approves the specific article and asks to publish; the agent then carries out
+the complete release in the runtime browser (the Codex in-app browser under Codex, Claude in Chrome under Claude Code) without a second routine
 permission request. A request to draft or proofread is not approval to publish.
 
 Use the finalized TXT as the exact native-attachment fragment for the target

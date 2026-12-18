@@ -197,7 +197,7 @@
 - Mark facts, estimates, and examples distinctly.
 - Give every strong claim at least one verifiable support line.
 - Never present folklore, unattributed quotations, or anecdotes as fact.
-- Never attribute Codex-run research or tests to the user. State the actual
+- Never attribute agent-run (Codex or Claude) research or tests to the user. State the actual
   actor and method, or use neutral phrasing when authorship is not material.
 - For original tests, retain the inputs, environment, judging rule, raw or
   representative output, and at least one failure or limitation.
@@ -294,7 +294,7 @@ checks pass:
 - Every number and strong claim has a source, basis, and appropriate limitation.
 - The post contains a verifiable first-party contribution and does not rely on
   source summary alone.
-- Test authorship is accurate; no Codex-run work is presented as the user's
+- Test authorship is accurate; no agent-run (Codex or Claude) work is presented as the user's
   personal experience.
 - The post passes the substitution check and has a clear reason to exist on
   dev.log.

@@ -83,7 +83,7 @@ not enabled.
 4. Finish publication media and local light/dark preflight.
 5. Present the complete local candidate and images to the author. Record the
    author's explicit approval of this article and instruction to publish.
-6. In the Codex in-app browser, attach the assets in the target editor, bind
+6. In the runtime browser (the Codex in-app browser under Codex, Claude in Chrome under Claude Code), attach the assets in the target editor, bind
    native image blocks and observed preview URLs, and record remote bytes.
 7. Prepare one remote-media light/dark candidate. Let one independent reviewer
    capture both themes and record `final-page.json`.
@@ -94,7 +94,8 @@ not enabled.
    Git delivery. The article URL is the primary result. Leave post-publication
    visual checks to the author unless explicitly requested.
 
-Set `publication_mode: codex-browser` for new releases. Historical bundles
+Set `publication_mode` to `codex-browser` (Codex) or `claude-in-chrome`
+(Claude Code) for new releases; both follow the same native-attachment rules. Historical bundles
 without the field retain their legacy renderer compatibility; continuing an
 old bundle for a new publication requires explicitly selecting browser mode
 and rebinding native attachments before release. Do not publish or migrate

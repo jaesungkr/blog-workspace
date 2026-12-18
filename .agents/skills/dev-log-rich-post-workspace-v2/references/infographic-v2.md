@@ -11,7 +11,13 @@ visual makes an explanation easier to follow:
 - `diagram-design`: build a deterministic, self-contained HTML/inline-SVG
   diagram when exact strings, numeric values, labels, or connector geometry
   carry the meaning. Resolve and read its `SKILL.md` from the active skill
-  catalog; the current installation is `~/.codex/skills/diagram-design/`.
+  catalog. `skill_session_v2.py` looks in `$DEVLOG_DIAGRAM_DESIGN_ROOT`,
+  `~/.codex/skills/`, `~/.claude/skills/` and the repository's `.claude/skills/`.
+
+When the runtime has no built-in image generation tool (Claude Code today),
+select the diagram-design route instead of max-txt2img, or record the visual
+as omitted with its reason. Do not switch to a paid image API or CLI unless the
+author asks for it.
 
 Both routes hand the exact publication raster to
 [dev-log-infographic-validation](../../dev-log-infographic-validation/SKILL.md)

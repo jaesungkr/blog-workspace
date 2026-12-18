@@ -66,7 +66,8 @@ the article validator owns that transition.
 4. Research unstable, niche, high-stakes, or source-sensitive claims before
    drafting. Prefer primary and official sources.
 5. If appropriate and no first-party result exists, run a reproducible
-   experiment Codex can actually perform. Record Codex as the actor.
+   experiment the running agent (Codex or Claude) can actually perform. Record
+   that agent as the actor.
 6. Draft Tistory-compatible Markdown. Keep metadata in frontmatter and the
    publishable article below it. For a new or materially revised
    Bible-character opening, follow the applicable guide's sequence: standard
@@ -86,7 +87,7 @@ the article validator owns that transition.
 
 - Never invent a test, personal experience, quotation, statistic, source,
   sermon statement, or scripture.
-- Distinguish user reports, Codex-run work, official claims, independent
+- Distinguish user reports, agent-run (Codex or Claude) work, official claims, independent
   verification, estimates, and structural examples.
 - Preserve inputs, environment, judging rule, representative raw output, and at
   least one failure or limitation for original tests.

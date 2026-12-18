@@ -10,6 +10,7 @@ from pathlib import Path
 from render_rich_post_v2 import render_outputs
 from skill_session_v2 import check_session
 from rich_post_v2_common import (
+    BROWSER_PUBLICATION_MODES,
     SKILL_DIR,
     atomic_write_json,
     is_tistory_media_url,
@@ -41,7 +42,7 @@ def main() -> int:
     for item in items if isinstance(items, list) else []:
         if not isinstance(item, dict):
             continue
-        if result["workflow"].get("publication_mode") == "codex-browser" and not representative_only(result["meta"]):
+        if result["workflow"].get("publication_mode") in BROWSER_PUBLICATION_MODES and not representative_only(result["meta"]):
             native_error = native_attachment_error(item)
             if native_error:
                 errors.append(f"{item.get('id', 'unknown')}: {native_error}")

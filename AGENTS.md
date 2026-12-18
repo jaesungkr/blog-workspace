@@ -11,7 +11,7 @@ framework that belongs on this blog.
 ## Start every blog task here
 
 - By default, continue drafting, revisions, authorized publication and Git delivery
-  for one article in the same Codex session, within the approved model and scope.
+  for one article in the same agent session (Codex or Claude Code), within the approved model and scope.
   A coordinating assistant returns the task to that session instead of publishing
   independently. If continuity or the approved format cannot be preserved, report
   the mismatch before using another route.
@@ -31,7 +31,8 @@ framework that belongs on this blog.
 - Treat every Git-tracked `.agents/skills/dev-log-*` directory as the only
   editable copy. For global Codex discovery, link all of them with
   `scripts/link_codex_skill.sh`; do not maintain copied skills under
-  `~/.codex/skills/`.
+  `~/.codex/skills/`. Claude Code discovers the same directories through the
+  tracked `.claude/skills` symlink and reads this file through `CLAUDE.md`.
 - Treat `standards/` as the editorial source of truth.
 - Read `standards/editorial-standard.md` for every writing or editing task.
 - Read only the additional category, image, memory, or Reflections guide that
@@ -49,9 +50,9 @@ framework that belongs on this blog.
   completed bundle, push it to `origin/master`, and verify the remote commit
   unless the user explicitly requests local-only work or the push is blocked.
 
-## Dedicated Codex session for active v2 articles
+## Dedicated agent session for active v2 articles
 
-Start a Codex session in this checkout for one article. Read the tracked v2
+Start one Codex or Claude Code session in this checkout for one article. Read the tracked v2
 orchestrator first. For a new article use its v2 initializer to scaffold the
 bundle, then bind the session immediately. For revisions bind the existing
 bundle before editing. Use the following from the repository root:
@@ -69,7 +70,7 @@ output from the actual file. Rerun the check until it exits 0 before writing
 the brief or prose. Read each subsequent specialist and routed reference
 before doing its work. When an infographic is routed, read its selected creator
 and independent validator. The `diagram-design/SKILL.md` argument resolves
-under the Codex skills directory. Independent reviewers retain their own roles.
+under the Codex or Claude skills directory. Independent reviewers retain their own roles.
 
 For draft handoff (including chat), use
 `python3 "$v2/scripts/skill_session_v2.py" handoff "$post"`; this emits
@@ -80,9 +81,11 @@ Pause on failure.
 The coordinating assistant returns the work to the article session for these
 checks. The article-specific author approval and existing QA gates still apply.
 
-Receipts in ignored `work/skill-session-v2/` bind the Codex thread, bundle,
+Receipts in ignored `work/skill-session-v2/` bind the agent session, bundle,
 canonical document paths and SHA-256 of the bytes shown. The helper relies
-on the runtime's `CODEX_THREAD_ID`. A new session must read the files again.
+on the runtime's session id: `CODEX_THREAD_ID` under Codex,
+`CLAUDE_CODE_SESSION_ID` under Claude Code, or an exported
+`DEVLOG_SESSION_ID` when neither is set. A new session must read the files again.
 The v2 source recorder, renderer, editor queue and finalizer enforce the
 relevant checks in code. Chat replies, direct filesystem edits and browser
 clicks depend on following this entry procedure. Anyone controlling the
@@ -99,7 +102,7 @@ remain available without an active writing session.
 - Track lifecycle in `article.md` frontmatter:
   `planning -> researching -> drafting -> reviewing -> ready -> published`.
 - Preserve original test inputs, outputs, screenshots, and logs in
-  `artifacts/`. Never present a Codex-run test as the author's personal test.
+  `artifacts/`. Never present an agent-run (Codex or Claude) test as the author's personal test.
 - Store generated publishable images in `assets/`. A complete post needs at
   least one inspected final image.
 - `archive/legacy-claude/` is read-only historical material. Do not treat it as
@@ -133,8 +136,8 @@ test suite and `python3 scripts/blog.py check --all`.
   headings, a bold-emphasis quota, a mandatory table, or a generic disclaimer.
 - For `dev-log-rich-post-workspace-v2`, follow its
   author-approved direct-publication workflow. After the author approves the
-  specific article and says to publish (for example, `올리자`), Codex uses the
-  Codex in-app browser to attach images, enter the approved article, preview,
+  specific article and says to publish (for example, `올리자`), the agent uses the
+  runtime browser (Codex in-app browser or Claude in Chrome) to attach images, enter the approved article, preview,
   publish, and confirm the successful publication and article URL. The author
   handles post-publication checks; do not run additional live layout, image,
   theme, or title/cover-contrast checks or repairs unless explicitly requested.
