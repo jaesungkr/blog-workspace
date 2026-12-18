@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "result": "pass",
+  "checked_at": "2026-12-18T08:07:58.478861Z",
+  "checked_by": "independent subagent source_review (Claude Code Agent acc92e42a7d5e4ba2)",
+  "article_content_sha256": "490501937039137cb80d3478f5ba69ed83a866c6609e4f6b6711b8101653274f",
+  "brief_sha256": "f08b300e9265b2355b7f3231e92daaa68d1cda1942f5a04118652d95a542533c",
+  "evidence_sha256": "7bf13833eea5b36dce29b8cd2b661312639c4dac33a774f0114cb2fd59b720e1",
+  "note": "작성자 확정 원고(2026-12-18 16:58 KST). 비차단 메모: Thoughts 2문단 연결은 Claude 제안을 작성자가 승인(evidence T05)."
+}

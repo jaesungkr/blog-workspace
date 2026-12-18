@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "lead_id": "busyness-thumbnail",
+  "items": [
+    {
+      "id": "busyness-thumbnail",
+      "kind": "image",
+      "origin": "generated",
+      "role": "lead",
+      "claim_ids": [
+        "C02",
+        "T02"
+      ],
+      "actor": "Claude Code / Python Pillow (artifacts/make_thumbnail_v2.py)",
+      "source_url": "",
+      "raw_path": "assets/busyness-thumbnail-v2.png",
+      "publish_path": "assets/busyness-thumbnail-v2.png",
+      "rights": "이 글을 위해 Claude Code가 Python Pillow 스크립트로 직접 그린 원본 이미지",
+      "alt": "아이보리 종이 위 왼쪽에 흩어진 가는 회색 선들이 가운데로 모여 한 줄로 이어지고, 오른쪽 끝에 작은 구릿빛 점이 있는 추상 패턴",
+      "caption": "흩어진 마음이 한곳으로 모이는 모습.",
+      "placement": "representative-only",
+      "processing": [],
+      "redactions": [],
+      "width": 1672,
+      "height": 941,
+      "sha256": "dc6dc12b9cdfe893ec9e9fe3339df9f218609e2849be52da67fb5ea1619e9947",
+      "status": "validated"
+    }
+  ]
+}
