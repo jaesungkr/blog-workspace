@@ -180,6 +180,31 @@ class BlogCheckerTests(unittest.TestCase):
         self.assertFalse([item for item in diagnostics if item.level == "ERROR"])
         self.assertFalse([item for item in diagnostics if item.level == "WARN"])
 
+    def test_greeting_is_rejected_for_posts_from_2026_12_20(self):
+        article = VALID_ARTICLE.replace("date: 2026-07-25", "date: 2026-12-21")
+        with tempfile.TemporaryDirectory() as temp:
+            post = make_bundle(Path(temp), article)
+            messages = [item.message for item in blog.check_post(post)]
+
+        self.assertTrue(any("인사" in message for message in messages))
+
+    def test_summary_opening_passes_greeting_check(self):
+        article = VALID_ARTICLE.replace("date: 2026-07-25", "date: 2026-12-21").replace(
+            "안녕하세요. dev.log입니다.\n\n", ""
+        )
+        with tempfile.TemporaryDirectory() as temp:
+            post = make_bundle(Path(temp), article)
+            messages = [item.message for item in blog.check_post(post)]
+
+        self.assertFalse(any("인사" in message for message in messages))
+
+    def test_earlier_posts_keep_their_greeting(self):
+        with tempfile.TemporaryDirectory() as temp:
+            post = make_bundle(Path(temp))
+            messages = [item.message for item in blog.check_post(post)]
+
+        self.assertFalse(any("인사" in message for message in messages))
+
     def test_new_command_copies_complete_template_bundle(self):
         with tempfile.TemporaryDirectory() as temp:
             posts_dir = Path(temp) / "posts"

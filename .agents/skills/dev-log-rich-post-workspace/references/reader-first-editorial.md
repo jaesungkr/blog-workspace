@@ -32,7 +32,7 @@ what the subject is.
 
 ## Open an unfamiliar subject
 
-After the standard greeting, make the first two or three paragraphs answer
+Without a greeting (see `standards/editorial-standard.md`), make the first two or three paragraphs answer
 these questions in order:
 
 1. What is it, using a familiar category or comparison?

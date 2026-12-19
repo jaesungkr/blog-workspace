@@ -70,6 +70,8 @@ working rules based on this blog's own statistics, not guarantees.
   description began with `안녕하세요. dev.log입니다.` and some pulled in image
   captions or the table of contents. Write the sentences right after the
   greeting as a self-contained summary, as `editorial-standard.md` describes.
+  On the same day the author chose to drop the greeting from new posts, so the
+  description starts directly with that summary.
 - **Search registration:** keep the blog registered and sitemap-submitted in
   Google Search Console, Naver Search Advisor, and Daum search. Recheck the
   referral mix monthly in the Tistory statistics.
@@ -96,7 +98,7 @@ working rules based on this blog's own statistics, not guarantees.
 - Reject titles built around vague combinations such as `시작과 운영이 달라진
   이유`, `사용 환경의 변화`, or `새 구조` when the title can name the actual
   object, task, conflict, or decision instead.
-- After the greeting, explain the subject with concrete nouns and direct verbs
+- In the opening, explain the subject with concrete nouns and direct verbs
   before introducing architecture. For a software product, name what the user
   can connect, inspect, change, or delegate. Do not make the reader translate
   `Gateway`, `흐름`, `경계`, or `운영` into an everyday benefit.

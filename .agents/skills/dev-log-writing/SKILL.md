@@ -70,7 +70,7 @@ the article validator owns that transition.
    that agent as the actor.
 6. Draft Tistory-compatible Markdown. Keep metadata in frontmatter and the
    publishable article below it. For a new or materially revised
-   Bible-character opening, follow the applicable guide's sequence: standard
+   Bible-character opening, follow the applicable guide's sequence: no
    greeting -> one or two natural bridge sentences -> compact scripture block
    or passage-grounded scene -> one concrete observation or question -> modest
    article promise. Keep the bridge useful to readers who did not see the

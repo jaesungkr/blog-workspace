@@ -219,10 +219,11 @@ as evidence.
    secrets out of raw files; recapture instead of blurring them later.
 4. Draft around evidence with `plain identity -> ordinary use -> easiest start
    -> evidence boundary`. This is an information order, not a four-paragraph
-   template. The one or two sentences after the greeting become the Tistory
-   search description, so they name the subject and the reader's answer in
-   about 120 characters (see `standards/editorial-standard.md`). After the
-   greeting, prefer a concrete reader situation such as a
+   template. Do not open with a greeting. The first one or two sentences
+   become the Tistory search description, so they name the subject and the
+   reader's answer in about 120 characters (see
+   `standards/editorial-standard.md`). In the opening, prefer a concrete
+   reader situation such as a
    choice at a meal, shop, settings screen, or failed task when it belongs to
    the subject. Let the competing expectation or confusion arise from that
    situation, give the practical answer before background detail, and use the

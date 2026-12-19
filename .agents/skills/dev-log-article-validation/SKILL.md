@@ -26,17 +26,19 @@ Act as an independent gate for the written post and its rendered HTML.
 
 ## Source audit
 
-Read the article from greeting to closing and verify:
+Read the article from the first sentence to closing and verify:
 
 - title and headings match search intent, repository syntax, and the applicable
   category-specific title pattern; their sequence follows this post's actual
   event or argument and does not rely on reusable labels alone;
+- a new or newly drafted post does not start with a greeting, and its first one
+  or two sentences work as the search description (`standards/editorial-standard.md`);
 - the opening gives context and the retained conclusion early;
 - a new or materially revised Bible-character opening uses a short,
   character-specific bridge before its canonical passage, remains clear to a
   reader who missed earlier installments, and carries one passage-grounded
-  observation or question into the body without an abrupt greeting-to-quote
-  jump or a complete answer in the setup;
+  observation or question into the body without an abrupt jump straight
+  into the quote or a complete answer in the setup;
 - any scripture used for that opening matches the named translation and
   immediate context, follows the applicable quotation format, and introduces
   no motive, emotion, or missing action that the passage does not state;

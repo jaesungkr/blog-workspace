@@ -152,7 +152,7 @@ internal mechanism.
 
 ### Build an opening that moves
 
-After the standard greeting, begin from a concrete decision or encounter that
+Begin, without a greeting, from a concrete decision or encounter that
 belongs to the subject. Those first one or two sentences double as the search
 description that Tistory extracts from the body, so they must name the subject
 and point to the answer within about 120 characters; follow the description
@@ -407,8 +407,8 @@ is not permission to remove the branch that a reader needs to succeed.
 ## Pass 4: compress the edges and read aloud
 
 The opening must earn the first screen. Give the reader the plain identity,
-useful consequence, or first safe action without a presenter roadmap. A
-greeting is allowed, but it cannot substitute for the answer. Move a caveat
+useful consequence, or first safe action without a presenter roadmap. Do
+not open with a greeting; new posts no longer use one. Move a caveat
 beside the claim it qualifies unless the caveat changes whether the reader
 should continue at all.
 
