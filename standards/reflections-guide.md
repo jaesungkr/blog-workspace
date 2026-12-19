@@ -95,6 +95,9 @@
   appears accidentally.
 - The opening starts with `안녕하세요. dev.log입니다.`, then contains context,
   roadmap, and humble confession without a long self-introduction.
+- The one or two sentences right after the greeting name the passage or person
+  and the message in concrete words, because Tistory uses the start of the body
+  as the search description (see `editorial-standard.md`).
 - The scripture lead exposes the core tension.
 - Each preacher's summary stays inside the transcript and uses the compact
   numbered form.

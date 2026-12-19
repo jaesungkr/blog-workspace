@@ -56,7 +56,20 @@
 
 - Start every post with the short greeting `안녕하세요. dev.log입니다.` unless
   the user supplies a different greeting.
-- Follow the greeting with a conversational setup of roughly 2-4 sentences:
+- Write the one or two sentences right after the greeting as the post's search
+  description. Tistory builds `meta description`, `og:description` and
+  `twitter:description` from the first 400 characters of body text, greeting,
+  image captions and the table of contents included, and search results show
+  only the start of it. Within about 120 characters after the greeting, name the
+  subject in concrete words and state what the reader learns or gets. A
+  concrete reader scene is fine when it already names the subject and points to
+  the answer; a scene that only sets the mood is not.
+- Follow Naver Search Advisor's description guidance for that summary: one or
+  two short sentences, not a copy of the title, no keyword repeated twice, no
+  keyword list, promotion or text unrelated to the post. Keep images, captions
+  and source labels out of the opening paragraph so they do not fall into the
+  description.
+- Follow the greeting and summary with a conversational setup of roughly 2-4 sentences:
   raise a familiar scene, question, or point of confusion and explain why the
   topic matters before presenting the main result.
 - Keep the setup warm but purposeful. Do not add a long self-introduction,

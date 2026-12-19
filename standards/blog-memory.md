@@ -66,6 +66,10 @@ working rules based on this blog's own statistics, not guarantees.
 - **Link spikes to evergreen posts:** in launch posts, link naturally to two or
   more related evergreen dev.log posts so readers arriving from a spike can
   find durable content.
+- **Search description from the opening:** on 2026-12-19 every post's
+  description began with `안녕하세요. dev.log입니다.` and some pulled in image
+  captions or the table of contents. Write the sentences right after the
+  greeting as a self-contained summary, as `editorial-standard.md` describes.
 - **Search registration:** keep the blog registered and sitemap-submitted in
   Google Search Console, Naver Search Advisor, and Daum search. Recheck the
   referral mix monthly in the Tistory statistics.

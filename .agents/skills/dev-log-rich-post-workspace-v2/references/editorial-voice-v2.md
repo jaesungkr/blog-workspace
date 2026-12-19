@@ -153,7 +153,10 @@ internal mechanism.
 ### Build an opening that moves
 
 After the standard greeting, begin from a concrete decision or encounter that
-belongs to the subject. Depending on the article, that may be choosing an
+belongs to the subject. Those first one or two sentences double as the search
+description that Tistory extracts from the body, so they must name the subject
+and point to the answer within about 120 characters; follow the description
+rules in `standards/editorial-standard.md`. Depending on the article, that may be choosing an
 ingredient at a meal, comparing two labels in a shop, looking for a setting,
 or facing a specific failure. Use only a situation that can be stated honestly;
 do not turn a plausible reader scene into the author's personal experience.
