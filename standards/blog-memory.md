@@ -20,6 +20,62 @@ them when decisions depend on current state.
 - Public navigation exposed categories but no prominent author/about destination
   in the inspected layout.
 
+## Traffic snapshot - 2026-12-19
+
+Observed by an agent in the Tistory admin statistics on 2026-12-19 (23:02 KST).
+Treat these as a dated snapshot, not a target.
+
+- Monthly views: Jul 7,096, Aug 6,817, Sep 10,765, Oct 7,106, Nov 9,575,
+  Dec 1-19 2,732 (about 144 per day, about 55% below November's daily
+  average).
+- Peaks came from single model-comparison posts published right after a model
+  launch: `GPT-6 Astra vs. Fable 5.1` (4,939 views in September) and
+  `Fable 5.2 vs Fable 5.1 vs Opus 5.5` (2,428 in November, posted the day after
+  the 2026-11-09 release). Such posts lost 70-93% of their views a month later.
+- The December `GPT-6.3 Astra` comparison went up three days after its launch
+  and stayed below 36 views that month.
+- Weekly views outside peak weeks fell from about 1,400 (late October and early
+  November) to about 930-970 in December. The timing overlaps Google's
+  December 2026 core update (2026-12-02 to 2026-12-18); the cause is not
+  verified without Search Console data.
+- Search traffic is almost entirely Google. Naver and Daum search referrals were
+  0-2 in every period checked from July to December.
+- `게임 내 한글 채팅 오류 해결 방법` (2023) keeps about 700-1,200 views per
+  month and is the most stable traffic source.
+- Google Search Console is connected through the Tistory plugin. Naver Search
+  Advisor and Daum search status were not confirmed on 2026-12-19.
+
+## Traffic rules - 2026-12-19
+
+The author asked to apply these improvements after the snapshot above. They are
+working rules based on this blog's own statistics, not guarantees.
+
+- **Launch speed for model comparisons:** when a major model launches, aim to
+  publish a short comparison built from official, verified facts within about
+  24 hours. Add independent benchmarks and hands-on tests later as a dated
+  update to the same post instead of waiting for them. The usual verification
+  and honesty rules still apply; speed never permits unverified numbers.
+- **Evergreen share:** balance launch posts with problem-solving posts that
+  readers search for long after publication (an exact error, environment and
+  fix). When scoring topics, give extra weight to evergreen search intent so
+  traffic depends less on one launch spike.
+- **First-hand value over secondhand summaries:** do not build a post mainly on
+  someone else's review, news report, or delegated test. Add the author's own
+  test, screenshots, or a decision framework, or choose another topic. If only
+  secondhand material exists, say so plainly and keep the scope narrow.
+- **Link spikes to evergreen posts:** in launch posts, link naturally to two or
+  more related evergreen dev.log posts so readers arriving from a spike can
+  find durable content.
+- **Search description from the opening:** on 2026-12-19 every post's
+  description began with `안녕하세요. dev.log입니다.` and some pulled in image
+  captions or the table of contents. Write the sentences right after the
+  greeting as a self-contained summary, as `editorial-standard.md` describes.
+  On the same day the author chose to drop the greeting from new posts, so the
+  description starts directly with that summary.
+- **Search registration:** keep the blog registered and sitemap-submitted in
+  Google Search Console, Naver Search Advisor, and Daum search. Recheck the
+  referral mix monthly in the Tistory statistics.
+
 ## Working diagnosis
 
 - Content volume is not the clearest constraint. The stronger risks are a broad
@@ -42,7 +98,7 @@ them when decisions depend on current state.
 - Reject titles built around vague combinations such as `시작과 운영이 달라진
   이유`, `사용 환경의 변화`, or `새 구조` when the title can name the actual
   object, task, conflict, or decision instead.
-- After the greeting, explain the subject with concrete nouns and direct verbs
+- In the opening, explain the subject with concrete nouns and direct verbs
   before introducing architecture. For a software product, name what the user
   can connect, inspect, change, or delegate. Do not make the reader translate
   `Gateway`, `흐름`, `경계`, or `운영` into an everyday benefit.

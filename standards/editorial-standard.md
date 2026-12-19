@@ -54,9 +54,24 @@
 
 ## Opening and structure
 
-- Start every post with the short greeting `안녕하세요. dev.log입니다.` unless
-  the user supplies a different greeting.
-- Follow the greeting with a conversational setup of roughly 2-4 sentences:
+- Do not open with a greeting. Since 2026-12-19, at the author's request, new
+  and newly drafted posts no longer start with `안녕하세요. dev.log입니다.`
+  so that search descriptions start with the post's own summary. Published
+  posts keep their existing greeting; do not edit them only to remove it.
+- Write the first one or two sentences of the body as the post's search
+  description. Tistory builds `meta description`, `og:description` and
+  `twitter:description` from the first 400 characters of body text, image
+  captions and the table of contents included, and search results show only
+  the start of it. Within about 120 characters, name the subject in concrete
+  words and state what the reader learns or gets. A concrete reader scene is
+  fine when it already names the subject and points to the answer; a scene that
+  only sets the mood is not.
+- Follow Naver Search Advisor's description guidance for that summary: one or
+  two short sentences, not a copy of the title, no keyword repeated twice, no
+  keyword list, promotion or text unrelated to the post. Keep images, captions
+  and source labels out of the opening paragraph so they do not fall into the
+  description.
+- Follow the opening summary with a conversational setup of roughly 2-4 sentences:
   raise a familiar scene, question, or point of confusion and explain why the
   topic matters before presenting the main result.
 - Keep the setup warm but purposeful. Do not add a long self-introduction,
@@ -87,7 +102,7 @@
   how scores should be read, and any sample-size or environment limitation
   before showing winners.
 - Place the compact final-results summary after that orientation, not
-  necessarily immediately after the greeting. Show the best choice by use case,
+  necessarily immediately after the opening summary. Show the best choice by use case,
   the observed result, and the important limitation.
 - Label the scope of every result table in its heading or lead-in. Distinguish a
   result from one scenario or small test from an overall recommendation so a
@@ -216,7 +231,7 @@
   information already available elsewhere remains generic.
 - Show why this author chose the question, what was inspected or run, what
   changed the initial view, and what the reader should do differently.
-- Avoid repeating the same greeting-plus-summary-table-plus-conclusion skeleton
+- Avoid repeating the same opening-plus-summary-table-plus-conclusion skeleton
   when the subject calls for a narrative test, troubleshooting sequence,
   annotated example, or failure analysis.
 - Read the title and headings alone. They should expose this post's own line of
@@ -258,11 +273,11 @@ Remove hedges such as `~라고 할 수 있다`, `~인 것으로 생각된다`, a
 Re-read from the start as if someone else wrote it. Revise until all applicable
 checks pass:
 
-- Body uses consistent 존대어 from greeting through closing and contains no
+- Body uses consistent 존대어 from the first sentence through closing and contains no
   accidental 한다체 paragraphs.
 - Title starts from search intent and title/headings do not end in `~다`.
-- The post starts with the standard greeting, then a short conversational setup
-  that explains why the topic matters.
+- The post starts with no greeting: a one- or two-sentence search-ready summary,
+  then a short conversational setup that explains why the topic matters.
 - The opening 5-6 sentences contain the memorable conclusion or question
   without a mechanical roadmap.
 - Every method, model, metric, and acronym used in a result table has already
@@ -318,7 +333,7 @@ Treat this audit as a revision pass, not a ceremonial sign-off. After the
 source-level checks pass, render the ready article and inspect the actual
 Tistory HTML together with every final image:
 
-- read the rendered article from greeting to closing at its natural display
+- read the rendered article from the first sentence to closing at its natural display
   width;
 - inspect table wrapping, code scrolling, heading rhythm, link placement, and
   the intended position of manually uploaded images;

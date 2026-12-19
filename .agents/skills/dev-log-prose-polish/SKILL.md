@@ -105,7 +105,7 @@ Then perform five human checks:
 4. Find smooth but empty lines that preview, summarize, or balance both sides
    without adding information.
 5. For a new or materially revised Bible-character opening, read from the
-   greeting through the passage and its follow-up question. Confirm that one or
+   first sentence through the passage and its follow-up question. Confirm that one or
    two natural, character-specific sentences prepare the scripture, the passage
    gives the setup a real textual anchor, and the resulting question carries
    into the body without giving away the whole conclusion.
@@ -162,8 +162,8 @@ Then perform five human checks:
 - In a Bible-character opening, make each seam earn its place: the bridge
   should lead into this person's selected passage, and the first sentence after
   the passage should pick up a concrete word, action, contrast, or unanswered
-  point from it. Do not cut the bridge so aggressively that the greeting jumps
-  straight into a quotation.
+  point from it. Do not cut the bridge so aggressively that the post opens
+  straight on a quotation.
 - Keep a previous-installment connection only when a first-time search reader
   can understand it. Replace generic series chatter with the character or
   scene that actually prepares the passage.

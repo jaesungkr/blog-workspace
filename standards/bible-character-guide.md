@@ -35,10 +35,12 @@ little more than a famous name or scene.
 Use this pattern for new installments and for Bible-character articles whose
 opening is being materially revised:
 
-1. Start with the standard greeting.
-2. Add one or two natural, character-specific sentences that connect the
+1. Start without a greeting (see `editorial-standard.md`).
+2. Open with one or two natural, character-specific sentences that connect the
    reader to the person, a familiar scene, or the previous installment. Make
    the bridge understandable to a search reader who has not read the series.
+   These sentences are also the search description, so name the person and
+   the scene.
 3. Move into one canonical passage that gives the opening its context. Quote a
    compact block when the wording itself carries the scene or tension;
    otherwise paraphrase the documented scene and name its reference.
@@ -51,8 +53,7 @@ that points back to an earlier encounter. Use whichever passage creates the
 clearest question for this person's article; do not force every installment to
 open with the same type of scene.
 
-Do not place a scripture block immediately after the greeting without a short
-bridge. Do not replace the bridge with generic small talk, a full biography, or
+Do not open the post with a scripture block before a short bridge. Do not replace the bridge with generic small talk, a full biography, or
 a section-by-section roadmap. Keep motives, emotions, and missing actions out
 of the setup unless the passage states them.
 
@@ -174,11 +175,11 @@ the article does not need to display its full complexity.
   reading.
 - The title uses one short, passage-grounded modifier before the person's name
   and contains no series label or episode number.
-- After the greeting, a short character-specific bridge prepares the selected
+- A short character-specific opening bridge prepares the selected
   canonical passage; the passage then raises one concrete question or tension
   that the article can carry forward.
 - The opening remains understandable without reading the previous installment,
-  avoids an abrupt greeting-to-quotation jump, and does not reveal the whole
+  avoids an abrupt jump straight into a quotation, and does not reveal the whole
   conclusion before the body.
 - One central event provides a clear story arc without pretending to be the
   person's undocumented conversion story.

@@ -93,8 +93,10 @@
 
 - Polite endings remain consistent throughout the post and no 한다체 paragraph
   appears accidentally.
-- The opening starts with `안녕하세요. dev.log입니다.`, then contains context,
-  roadmap, and humble confession without a long self-introduction.
+- The opening has no greeting. Its first one or two sentences name the passage
+  or person and the message in concrete words, because Tistory uses the start
+  of the body as the search description (see `editorial-standard.md`). Context,
+  roadmap, and humble confession follow without a long self-introduction.
 - The scripture lead exposes the core tension.
 - Each preacher's summary stays inside the transcript and uses the compact
   numbered form.

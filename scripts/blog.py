@@ -39,6 +39,8 @@ STATUSES = {
     "published",
 }
 FINAL_STATUSES = {"ready", "published"}
+LEGACY_GREETING = "안녕하세요. dev.log입니다."
+GREETING_REMOVED_FROM = "2026-12-20"
 POST_DIR_RE = re.compile(
     r"^(?P<date>\d{4}-\d{2}-\d{2})-(?P<slug>[a-z0-9]+(?:-[a-z0-9]+)*)$"
 )
@@ -256,12 +258,18 @@ def check_post(post_dir: Path) -> list[Diagnostic]:
         )
 
     stripped_body = body.lstrip()
-    if not stripped_body.startswith("안녕하세요. dev.log입니다."):
+    # Since 2026-12-20 new posts open with a search-ready summary instead of
+    # the former greeting; earlier posts keep their published greeting.
+    if (
+        date >= GREETING_REMOVED_FROM
+        and stripped_body.startswith(LEGACY_GREETING)
+    ):
         add(
             diagnostics,
             "ERROR",
             article,
-            "본문이 표준 인사 `안녕하세요. dev.log입니다.`로 시작하지 않습니다.",
+            f"{GREETING_REMOVED_FROM} 이후 글은 인사 `{LEGACY_GREETING}` 없이 "
+            "주제와 답을 담은 요약 문장으로 시작합니다.",
         )
 
     headings = HEADING_RE.findall(body)
