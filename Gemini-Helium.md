@@ -1,6 +1,8 @@
-# Gemini Helium vs Claude vs ChatGPT, 쓰던 AI를 바꿀 만할까?
+# Gemini Helium vs Opus 5.5 vs GPT-6.2 Sol, 쓰던 AI를 바꿀 만할까?
 
 Gemini Helium은 구글이 2026년 12월 18일 공개한 AI 모델입니다. 독립 평가의 종합 점수는 Claude Opus 5.5, ChatGPT의 GPT-6.2 Sol과 거의 같고, 모르는 문제에 틀린 답을 내놓는 일은 더 적었습니다.
+
+![구글 공식 블로그의 2026년 12월 18일 Gemini Helium 발표 화면](assets/gemini-helium/01-google-helium.png)
 
 그래도 **잘 쓰던 Claude나 ChatGPT 유료 구독을 해지할 정도는 아닙니다.** 어려운 코딩은 Opus 5.5가, 자동화 비용은 Sol이 더 낫습니다. Helium은 무료 Gemini 앱으로 먼저 써 보면서 영상이나 녹음 파일을 정리할 때, 다른 AI의 답을 다시 확인할 때 함께 쓰는 것을 추천합니다.
 
@@ -22,6 +24,10 @@ Opus 5.5와 GPT-6.2 Sol은 월 3만 원 안팎의 Claude Pro와 ChatGPT Plus에�
 
 **Helium은 Opus 5.5와 같은 점수를 3분의 1도 안 되는 비용으로 냈습니다.** 하지만 Sol은 Helium보다도 저렴합니다. 기본값으로 쓰면 점수는 2점 낮은 대신 비용은 5분의 1 정도이고 시간도 덜 걸립니다. 기본값은 Helium이 high, 나머지 두 모델이 medium입니다. [Helium](https://artificialanalysis.ai/models/gemini-helium) · [Opus 5.5](https://artificialanalysis.ai/models/claude-opus-5-5) · [GPT-6.2 Sol](https://artificialanalysis.ai/models/gpt-6-2-sol)
 
+아래 그래프는 비용과 점수를 함께 나타냅니다. 선 하나가 모델 하나이고, 선 위의 점은 추론 강도입니다. 왼쪽 위에 있을수록 적은 비용으로 높은 점수를 낸 모델입니다. Gemini Helium이라고 적힌 초록색 선은 주황색 Claude Opus 5.5 선보다 왼쪽에 있고, 검은색 GPT-6.2 Sol 선은 그보다 더 왼쪽에 있습니다.
+
+![과제당 비용과 종합 점수를 나타낸 Artificial Analysis 그래프. Gemini Helium은 Claude Opus 5.5보다 저렴하고 GPT-6.2 Sol보다 비싼 위치](assets/gemini-helium/02-score-cost.png)
+
 이 금액은 프로그램에서 AI를 불러 쓰는 API 요금으로 계산한 것입니다. 앱을 월 구독으로 쓴다면 비용보다 아래의 작업별 차이를 보는 편이 낫습니다. 강도를 올릴 때 점수와 비용이 얼마나 달라지는지는 [AI 추론 레벨 비교](https://dop3n.tistory.com/entry/AI-%EC%B6%94%EB%A1%A0-%EB%A0%88%EB%B2%A8-%EB%B9%84%EA%B5%90)에 정리해 두었습니다.
 
 ### 코딩은 Opus, 업무 자동화와 사실 확인은 Helium
@@ -41,7 +47,13 @@ Opus 5.5와 GPT-6.2 Sol은 월 3만 원 안팎의 Claude Pro와 ChatGPT Plus에�
 
 Helium의 강점은 여러 도구를 오가며 정해진 일을 처리하는 업무 자동화입니다. 같은 평가에서 Opus 5.5와 Sol을 16%포인트 넘게 앞섰습니다. 다만 일부만 해낸 과제도 부분 점수로 인정한 결과라, 맡긴 일의 85%를 끝까지 마쳤다는 뜻은 아닙니다.
 
-지식 문제에서는 Opus 5.5가 가장 많이 맞혔습니다. Helium은 덜 맞힌 대신 **모르는 문제에 틀린 답을 내놓는 비율이 8%로 가장 낮았습니다.** 날짜나 통계처럼 틀리면 곤란한 내용은 Claude나 ChatGPT의 답을 Gemini에도 물어보고, 서로 다르면 출처를 찾아보면 됩니다.
+지식 문제에서는 Opus 5.5가 가장 많이 맞혔습니다. Helium은 덜 맞힌 대신 **틀린 답이 전체 문항의 8%로 가장 적었습니다.**
+
+![정답이 아닌 응답 가운데 틀린 답의 비율을 모델별로 비교한 Artificial Analysis 그래프](assets/gemini-helium/03-hallucination.png)
+
+위 그래프는 전체 문항이 아니라 맞히지 못한 문항만 놓고 계산해서 표의 숫자보다 큽니다. Helium은 맞히지 못했을 때 18%만 틀린 답을 냈고, Opus 5.5는 50%, Sol은 55%였습니다. 나머지는 모른다고 하거나 일부만 답한 경우입니다.
+
+날짜나 통계처럼 틀리면 곤란한 내용은 Claude나 ChatGPT의 답을 Gemini에도 물어보고, 서로 다르면 출처를 찾아보면 됩니다.
 
 글쓰기는 점수로 고르기 어렵습니다. [아레나 일반 대화](https://arena.ai/leaderboard/chat/text)에서 Opus 5.5는 1,504점, Helium은 1,496점으로 오차 범위 안에 있고, Sol은 1,465점입니다. 최신 모델의 한국어 점수는 아직 모이지 않았으니, 평소 쓰던 메일이나 보고서 하나를 똑같이 맡겨 비교해 보는 것이 빠릅니다.
 
@@ -53,15 +65,23 @@ Gemini 앱은 무료 계정에서도 영상은 5분, 음성은 10분까지 올�
 
 ### 요금제별로 쓸 수 있는 모델
 
-ChatGPT와 Gemini는 한국 페이지의 원화 가격, Claude는 공식 페이지의 달러 가격을 월 결제 기준으로 적었습니다.
+ChatGPT와 Gemini는 한국 페이지의 원화 가격, Claude는 한국에서 접속했을 때 나오는 부가세 포함 달러 가격입니다. 모두 월 결제 기준입니다.
 
 | 앱 | 무료 | 기본 유료 요금제 |
 |---|---|---|
 | Gemini | Helium이나 경량 모델을 자동 선택 | AI Plus 월 7,500원부터: Helium 직접 선택 |
-| Claude | Sonnet 5.5 | Pro 월 $20: Opus 5.5 추가 |
+| Claude | Sonnet 5.5 | Pro 월 $22: Opus 5.5 추가 |
 | ChatGPT | GPT-6 Luna | Plus 월 29,000원: GPT-6.2 Sol, GPT-6.3 Astra |
 
+![한국 Google AI 요금제 화면. AI Plus 월 7,500원, AI Pro 월 29,000원, AI Ultra 월 119,000원부터](assets/gemini-helium/04-google-plans.png)
+
+![Claude 개인 요금제 화면. 월 결제 기준 Pro 22달러, Max 110달러, Ultra 220달러](assets/gemini-helium/06-claude-plans.png)
+
 Gemini 무료 채팅에서는 질문에 따라 경량 모델이 답할 수도 있습니다. 채팅에서 Helium을 직접 골라 비교하려면 AI Plus가 필요하고, 세 앱의 기본 유료 요금제 가운데 가장 저렴합니다. 다만 ChatGPT Plus에서는 종합 점수가 더 높은 GPT-6.3 Astra도 쓸 수 있고, 요금제마다 사용량 한도가 달라 가격만으로 비교하기는 어렵습니다. [Google AI 요금제](https://one.google.com/intl/ko_kr/about/google-ai-plans/) · [Claude 요금제](https://claude.com/pricing) · [ChatGPT 요금제](https://chatgpt.com/ko-KR/pricing/) · [ChatGPT 모델 안내](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
+
+아래는 구글이 안내한 요금제별 Gemini 모델입니다. 무료 계정도 여러 단계의 일을 맡기는 태스크 모드에서는 Helium을 쓸 수 있습니다.
+
+![요금제별로 채팅과 태스크에서 쓸 수 있는 Gemini 모델 표. 미가입 계정은 채팅 자동 선택, 태스크 Helium](assets/gemini-helium/05-gemini-models.png)
 
 Gemini 앱에서 Helium을 직접 고르면 사고 수준이 ‘낮음’으로 시작합니다. 빠른 답에는 괜찮지만, Claude나 ChatGPT와 제대로 비교하려면 ‘높음’으로 바꾸고 같은 질문을 넣어 보세요. [Gemini 모델 안내](https://support.google.com/gemini/answer/18648722?hl=ko)
 
