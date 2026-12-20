@@ -1,0 +1,24 @@
+{
+ "checked_at": "2026-12-20 KST",
+ "note": "AI 아레나 순위·점수·투표 수와 Artificial Analysis 점수는 각 사이트 화면과 페이지에 담긴 데이터를 2026-12-20에 읽은 값. agent 오차는 페이지 원자료 ci 값에 1000을 곱한 근사치로 화면의 오차 막대와 같은 크기임.",
+ "arena": {
+  "text": {"url": "https://arena.ai/leaderboard/chat/text", "date": "2026-12-18", "total": "9,505,901 votes", "rows": [
+   ["GPT-6.3 Astra","Max","o",1,1550,11,4143],["Gemini 4 Carbon","High","g",2,1527,7,12069],["Gemini 4 Neon","xHigh","g",4,1514,6,13829],["Claude Fable 5.2","Max","a",6,1507,7,10305],["Claude Opus 5.5","High","a",8,1504,5,24236],["Gemini Helium","xHigh","g",15,1496,10,5582],["Claude Sonnet 5.5","xHigh","a",51,1473,5,22883],["GPT-6.2 Sol","Max","o",65,1465,6,23171]]},
+  "webdev": {"url": "https://arena.ai/leaderboard/code/webdev", "date": "2026-12-19", "total": "1,141,933 votes", "rows": [
+   ["GPT-6.3 Astra","Max","o",1,1942,19,1875],["Claude Opus 5.5","Max","a",2,1819,10,6453],["Claude Fable 5.2","xHigh","a",3,1818,12,3433],["Claude Sonnet 5.5","xHigh","a",5,1771,8,8650],["Gemini 4 Neon","xHigh","g",7,1759,10,4846],["Gemini 4 Carbon","High","g",8,1757,10,5014],["Gemini Helium","xHigh","g",9,1755,14,3062],["GPT-6.2 Sol","Max","o",10,1755,11,4300]]},
+  "agent": {"url": "https://arena.ai/leaderboard/agent", "date": "2026-12-19", "total": "5,222,089 sessions", "rows": [
+   ["Claude Fable 5.2","Max","a",1,1448,23,15564],["GPT-6.3 Astra","Max","o",2,1396,25,9309],["Claude Opus 5.5","Max","a",3,1378,27,11163],["Gemini 4 Neon","xHigh","g",4,1342,16,15775],["Gemini 4 Carbon","High","g",5,1314,8,65446],["Claude Sonnet 5.5","Max","a",7,1289,39,6902],["Gemini Helium","xHigh","g",9,1285,22,8115],["GPT-6.2 Sol","Max","o",18,1220,19,11949]]},
+  "korean": {"url": "https://arena.ai/leaderboard/chat/text/korean", "date": "2026-12-18", "total": "140,961 votes", "rows": [
+   ["Gemini 4 Argon","High","g",1,1516,29,510,"1-14"],["Claude Opus 5.5","High","a",2,1500,35,328,"1-33"],["Claude Sonnet 5.5","xHigh","a",36,1440,34,299,"2-112"],["GPT-6.2 Sol","Max","o",38,1439,37,266,"2-115"]],
+   "not_listed": ["GPT-6.3 Astra","Claude Fable 5.2","Gemini 4 Carbon","Gemini 4 Neon","Gemini Helium"]}
+ },
+ "aa": {"version": "Intelligence Index v5.1", "url": "https://artificialanalysis.ai/leaderboards/models", "columns": ["model","setting","maker","index","usd_per_task","min_per_task","omniscience_accuracy","omniscience_hallucination_rate","gdp_pdf_all_pass"], "rows": [
+   ["Claude Fable 5.2","max","a",62,32.63,51.3,0.79133,0.59265,0.436],
+   ["GPT-6.3 Astra","max","o",61,8.06,16.2,0.65367,0.64004,0.476],
+   ["Gemini 4 Neon","xhigh","g",59,7.52,20.9,0.60467,0.14418,0.410],
+   ["Claude Opus 5.5","max","a",55,12.22,28.9,0.655,0.50338,0.394],
+   ["Gemini 4 Carbon","high","g",55,8.80,25.7,0.58267,0.11422,0.412],
+   ["Gemini Helium","xhigh","g",55,3.80,11.2,0.55933,0.18079,0.374],
+   ["GPT-6.2 Sol","max","o",54,1.14,11.7,0.61633,0.55430,0.448],
+   ["Claude Sonnet 5.5","max","a",52,12.25,39.0,0.51467,0.43269,0.440]]}
+}
