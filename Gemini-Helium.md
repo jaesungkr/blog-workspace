@@ -1,77 +1,91 @@
-# Gemini Helium vs Hydrogen·Sonnet 5.5·GPT-6.1 Terra, AI 모델 가격과 성능 비교
+# Gemini Helium 성능과 가격, Hydrogen에서 바꿔도 될까?
 
-Gemini Helium은 회의록을 정리하거나 프로그램 오류를 고칠 때 쓰는 구글의 AI 모델입니다. 두 일을 함께 맡긴다면 Helium을 추천합니다. 기존 Gemini Hydrogen과 API 단가가 같고, 독립 기관의 종합 평가에서 과제당 평균 3분을 덜 썼습니다.
+Gemini Helium은 구글이 2026년 12월 18일 공개한 AI 모델입니다. API 단가는 한 달 전에 나온 Hydrogen과 같고, 독립 평가에서는 같은 추론 강도로 작업을 21~27% 빨리 끝냈습니다.
 
-회의록 한 건에서 담당자와 마감일을 뽑을 때는 채팅창에 내용을 붙여 넣으면 됩니다. 매일 여러 팀의 회의록을 모아 업무 목록을 만든다면 프로그램에서 AI를 불러 쓰는 API가 편합니다.
+Hydrogen을 쓰고 있었다면 Helium으로 바꾸는 쪽을 추천합니다. 다만 **모델 이름만 바꾼다고 요금이 줄지는 않습니다.** 비용을 아끼려면 AI가 답하기 전에 얼마나 깊이 생각할지 정하는 추론 강도도 함께 낮춰야 합니다. PDF를 API로 처리한다면 바뀐 기본 설정도 확인해야 합니다.
 
-### 회의록 1천 건을 정리할 때 드는 API 비용
+### Hydrogen보다 빨라졌지만 요금은 비슷한 이유
 
-구글의 두 모델에 앤트로픽의 Claude Sonnet 5.5와 오픈AI의 GPT-6.1 Terra를 더해 계산했습니다. AI가 글을 나눠 읽는 단위를 토큰이라고 합니다. 회의록과 지시문은 입력으로, 답변과 요금이 붙는 추론 과정은 출력으로 계산합니다.
+두 모델의 API 단가는 입력 100만 토큰당 $1.50, 출력 100만 토큰당 $7.50입니다. 토큰은 AI가 글을 나눠 읽고 쓰는 단위이고, 답을 내기 전에 생각하면서 쓴 토큰도 출력 요금에 들어갑니다. 단가가 같으니 실제 비용은 토큰을 얼마나 쓰는지에 달려 있습니다. [구글 API 가격](https://ai.google.dev/gemini-api/docs/pricing)
 
-한 건에 입력 1만 토큰, 출력 1천 토큰을 쓴다고 가정했습니다. 1천 건이면 입력 단가의 10배에 출력 단가를 한 번 더합니다. 아래는 2026년 12월 20일 한국 시간 기준으로 캐시와 일괄 처리 할인을 제외한 일반 텍스트 요금입니다. 단가는 100만 토큰 기준이며 금액은 미국 달러입니다.
+독립 평가 기관 Artificial Analysis(AA)는 코딩, 업무, 과학 등 9개 평가를 묶어 종합 점수를 매기고, 과제 하나에 든 평균 시간과 비용도 공개합니다. 점수는 높을수록 좋습니다. 12월 20일에 확인한 결과입니다.
 
-| 모델 | 입력 | 출력 | 1천 건 예상액 |
+| 추론 강도 | Helium | Hydrogen |
+|---|---:|---:|
+| medium | 40점 · 3.0분 · $0.91 | 36점 · 4.1분 · $0.90 |
+| high (기본값) | 50점 · 6.6분 · $2.28 | 47점 · 9.0분 · $2.17 |
+| xhigh | 55점 · 11.2분 · $3.80 | 50점 · 14.2분 · $3.61 |
+
+추론 강도가 같으면 Helium의 점수가 3~5점 높고 시간도 덜 걸립니다. 비용은 거의 같거나 5%쯤 더 듭니다. [Helium 결과](https://artificialanalysis.ai/models/gemini-helium) · [Hydrogen 결과](https://artificialanalysis.ai/models/gemini-4-hydrogen)
+
+비용 차이는 점수가 같은 설정끼리 놓고 볼 때 드러납니다. **Helium high는 Hydrogen xhigh와 같은 50점을 받으면서 시간은 절반 이하, 비용은 37% 적게 들었습니다.** 구글이 출력 토큰을 40% 넘게 줄였다고 발표한 것도 Helium의 기본 설정을 Hydrogen의 최고 점수와 비교한 결과입니다. Hydrogen을 xhigh로 쓰던 작업이라면 Helium high부터 시험해 볼 만합니다. [구글 발표](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+[AI에게 코딩을 맡길 때](https://dop3n.tistory.com/entry/AI에게-코딩을-맡겼는데-왜-더-피곤할까)는 같은 파일을 몇 번 다시 읽는지도 비용에 영향을 줍니다. 구글은 내부 코딩 시험에서 Helium이 파일을 반복해서 읽는 횟수가 54% 적었고, medium으로 썼을 때 예상 비용이 20~30% 낮았다고 밝혔습니다. 반면 아래에서 소개할 개인 실험에서는 두 모델을 모두 high로 두고 간단한 버그를 고치게 하자 Helium이 26% 더 비쌌습니다. 코딩 비용은 맡기는 작업에 따라 달라질 수 있습니다.
+
+표의 시간은 AI가 답을 만드는 데 걸린 시간이라, 코드를 고친 뒤 테스트가 돌아가는 시간 등은 따로 더해야 합니다. [지난달 Hydrogen 글](https://dop3n.tistory.com/entry/Gemini-4-Hydrogen-%EB%B9%84%EA%B5%90-Claude-Sonnet-55%C2%B7GPT-61-Terra%EC%99%80-%EC%84%B1%EB%8A%A5%C2%B7%EA%B0%80%EA%B2%A9-%EC%B0%A8%EC%9D%B4)에는 Hydrogen xhigh를 54점으로 적었는데, 그 뒤 AA가 평가 구성을 v5.1로 바꾸면서 50점이 됐습니다.
+
+### 업무 메모를 보고서로 정리할 때 medium과 high
+
+회의록 정리에 참고할 만한 실험도 있습니다. 일본 블로그 플랫폼 note에 올라온 글로, Claude Code에서 작동하는 AI가 Helium, Hydrogen과 상위 모델 Neon에 같은 과제를 세 번씩 맡기고 결과를 적었습니다. 그중 하나가 일부러 오류를 넣은 업무 메모로 주간 보고서를 쓰는 과제입니다. [실험 글](https://note.com/iam_lima/n/nc277a7d2d9c8?hl=en)
+
+| 모델과 추론 강도 | 평균 시간 | 한 건당 비용 | 날짜와 안 맞는 요일 |
+|---|---:|---:|---|
+| Helium medium | 5.6초 | $0.0105 | 3번 중 2번은 본문에서 바로잡지 못함 |
+| Helium high | 8.5초 | $0.0168 | 3번 모두 지적 |
+| Hydrogen high | 11.1초 | $0.0155 | 3번 모두 지적 |
+
+Helium을 medium으로 낮추면 Hydrogen high보다 32% 저렴했지만 요일 오류를 놓쳤습니다. 같은 보고서를 1천 건 만든다고 단순 계산하면 medium은 약 $10.5, high는 약 $16.8입니다. 이미 지난 일정을 앞으로 할 일처럼 적은 실수는 모든 모델이 반복했습니다. 과제 하나를 세 번씩 돌린 작은 실험이지만, **날짜와 담당자가 중요한 문서라면 high로 쓰고 사람이 한 번 더 확인하는 편이 안전합니다.**
+
+Helium에는 medium보다 가벼운 low와 minimal도 있습니다. 구글은 생각을 거의 하지 않는 minimal을 정보 추출이나 분류처럼 짧은 작업에 권합니다. AA 종합 점수는 21점까지 떨어지므로 정해진 칸에 이름이나 날짜를 옮기는 정도로 쓰는 것이 좋습니다. [추론 강도별 용도](https://aistudio.google.com/docs/whats-new-gemini-helium#understanding-thinking-levels)
+
+Hydrogen보다 나빠진 항목도 있습니다. AA의 지식 문제에서 정답을 맞히지 못했을 때, 모른다고 하지 않고 틀린 답을 내놓은 비율은 high 기준으로 Hydrogen이 9%, Helium이 16%였습니다. 사실을 묻는 질문이라면 출처를 함께 확인해야 합니다.
+
+### 터미널 작업은 Sonnet 5.5, 비용은 GPT-6.1 Terra
+
+비슷한 가격대의 다른 회사 모델과도 비교했습니다. AA 결과는 각 모델을 가장 높은 추론 강도로 돌린 것입니다. 아래 세 평가는 구글이 모델 카드에 실은 수치이며, 모두 높을수록 좋습니다.
+
+| 비교 항목 | Helium | Claude Sonnet 5.5 | GPT-6.1 Terra |
 |---|---:|---:|---:|
-| [Gemini Helium](https://ai.google.dev/gemini-api/docs/pricing) | $1.50 | $7.50 | $22.50 |
-| [Gemini Hydrogen](https://ai.google.dev/gemini-api/docs/pricing#gemini-4-hydrogen) | $1.50 | $7.50 | $22.50 |
-| [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) | $2.00 | $10.00 | $30.00 |
-| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models) | $1.00 | $5.00 | $15.00 |
+| 100만 토큰당 입력 · 출력 | $1.50 · $7.50 | $2 · $10 | $1 · $5 |
+| AA 종합 점수 | 55 | 52 | 47 |
+| AA 과제당 시간 · 비용 | 11.2분 · $3.80 | 39.0분 · $12.25 | 21.1분 · $1.08 |
+| 업무 자동화 (AutomationBench 1.5) | 52.0% | 35.0% | 24.0% |
+| 코드 오류 찾아 고치기 (SWE-sweep) | 9.1% | 6.1% | 6.2% |
+| 터미널 작업 (Terminal-Bench 4.1) | 60.0% | 63.9% | 53.3% |
 
-**입출력 토큰 수가 같으면 Terra가 가장 저렴합니다.** 실제로는 같은 회의록을 읽어도 모델마다 토큰을 나누는 방식과 답을 내기까지 쓰는 토큰 수가 다릅니다.
+**여러 단계를 거치는 업무 자동화에서는 Helium이 가장 앞섰습니다.** AutomationBench는 과제 100개를 다섯 번씩 맡겨 다섯 번 모두 성공한 비율을 잽니다. 자동화 서비스 회사 Zapier가 운영하는 공개 순위표의 점수입니다.
 
-[여러 파일의 코드를 고칠 때](https://dop3n.tistory.com/entry/AI에게-코딩을-맡겼는데-왜-더-피곤할까)는 같은 파일을 몇 번 다시 읽는지도 비용에 영향을 줍니다. [구글의 내부 코딩 시험](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)에서 Helium은 Hydrogen보다 파일을 반복해서 읽는 횟수가 54% 적었습니다.
+명령어를 입력해 프로그램을 실행하고 문제를 해결하는 터미널 작업은 Sonnet 5.5가 3.9%포인트 높았습니다. Helium은 구글의 Antigravity CLI, Sonnet은 Claude Code, Terra는 Codex로 실행했기 때문에 도구의 차이도 섞여 있습니다. SWE-sweep에서는 세 모델이 같은 도구를 썼지만 Helium 점수는 구글이 직접 쟀고, 나머지는 공개 순위표에서 가져왔습니다. [구글 모델 카드](https://deepmind.google/models/model-cards/gemini-helium/) · [평가 방법](https://deepmind.google/models/evals-methodology/gemini-helium)
 
-답을 내기 전에 얼마나 깊이 생각할지를 정하는 추론 강도에 따라서도 비용이 달라집니다. 구글이 두 모델 모두 중간(medium)으로 설정했을 때 Helium의 예상 비용은 20~30% 낮았습니다.
+급하지 않은 일을 싸게 많이 처리하려면 Terra가 낫습니다. AA 과제당 비용이 Helium의 30%도 되지 않습니다. 강도를 모두 high로 맞춰도 Terra는 $0.31로 가장 저렴하고, Sonnet은 $1.98, Helium은 $2.28입니다. 이때 점수는 Helium이 50점, 나머지 두 모델이 38점입니다. 같은 high라도 생각하는 양은 모델마다 다릅니다. [Sonnet 결과](https://artificialanalysis.ai/models/claude-sonnet-5-5) · [Terra 결과](https://artificialanalysis.ai/models/gpt-6-1-terra) · [추론 강도를 고르는 기준](https://dop3n.tistory.com/entry/AI-%EC%B6%94%EB%A1%A0-%EB%A0%88%EB%B2%A8-%EB%B9%84%EA%B5%90)
 
-### 문서 업무는 Helium, 터미널은 Sonnet 5.5
+### 긴 문서에 강해졌지만 PDF 설정은 확인
 
-프로그램 오류를 고치려면 문제가 생긴 파일을 찾아 수정한 뒤 터미널에서 명령어를 실행해 결과를 확인합니다. [구글 딥마인드의 비교표](https://deepmind.google/models/model-cards/gemini-helium/)에는 이 두 작업을 따로 평가한 결과가 있습니다.
+긴 입력을 다루는 능력도 크게 나아졌습니다. GraphWalks는 25만 6천~100만 토큰 분량에 흩어진 연결 관계를 따라가는 시험인데, 구글이 잰 점수가 Hydrogen 58.5%에서 Helium 86.8%로 올랐습니다. Sonnet 5.5는 77.9%, Terra는 76.0%였습니다. 회의록으로 시험한 결과는 아니지만, 몇 달 치 기록을 한꺼번에 넣고 결정이 어떻게 바뀌었는지 찾을 때 시험해 볼 만합니다.
 
-SWE-sweep은 프로젝트 안에서 오류를 찾아 고친 정도를 세부 작업별로 가중치를 두어 채점합니다. Terminal-Bench 4.1은 터미널에서 문제를 해결한 비율을, Agents’ Last Exam 1.1은 문서 작성 등 업무 결과물이 채점 기준을 얼마나 충족했는지를 보여 줍니다. 각 행에서 점수가 높을수록 좋습니다.
+API로 PDF를 보낼 때는 조심해야 합니다. Hydrogen은 PDF 안의 텍스트를 페이지 이미지와 함께 읽었지만, Helium은 기본 설정에서 이미지만 봅니다. 한 개발자가 아주 작은 글씨(4.5pt)로 64자리 문자열을 넣은 PDF를 시험했더니 기본 설정에서는 글자를 잘못 읽었고, 텍스트를 함께 보내자 정확히 읽었습니다. 추론에 쓰는 토큰이 줄어 비용도 $0.159에서 $0.014로 내려갔습니다. [PDF 시험 결과](https://dev.to/aleksei_aleinikov/gemini-helium-explained-opus-55-score-at-31-of-the-cost-thinking-levels-and-the-api-traps-2043)
 
-| 평가 | Helium | Hydrogen | Sonnet 5.5 | Terra |
-|---|---:|---:|---:|---:|
-| SWE-sweep · mini-SWE | 9.1% | 5.3% | 6.1% | 6.2% |
-| Terminal-Bench 4.1 | 60.0% | 59.7% | 63.9% | 53.3% |
-| Agents’ Last Exam 1.1 | 74.3% | 67.3% | 68.8% | 65.0% |
-
-**문서 등 업무 평가에서 Helium은 Hydrogen보다 7.0%포인트 앞섰습니다.** 구글이 네 모델 모두에 같은 실행 도구(ALE-Claw)와 5시간의 제한을 두고 122개 과제를 채점했습니다. Hydrogen은 high, Sonnet과 Terra는 xhigh를 썼습니다. [평가 방법서](https://deepmind.google/models/evals-methodology/gemini-helium)는 Helium의 경우 가장 좋은 점수를 낸 설정을 쓴다는 원칙만 밝힙니다.
-
-코드 수정 평가에서는 네 모델이 같은 도구(mini-SWE)로 100개 과제를 풀었습니다. Helium은 구글이 과제당 한 번씩 실행했고, 나머지 세 모델의 최대 추론 설정 결과는 공개 순위표에서 가져왔습니다. [구글의 발표](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)에 따르면 두 Gemini의 추론 강도는 모두 xhigh였습니다. 같은 문제를 여러 AI에 나눠 맡기는 Antigravity CLI로 도구를 바꾸자 Helium 18.9%, Hydrogen 13.5%로 두 모델의 점수가 모두 올랐습니다.
-
-터미널에서는 **Sonnet 5.5가 Helium보다 3.9%포인트 앞섰습니다.** 구글은 두 Gemini를 Antigravity CLI로 과제당 다섯 번 실행해 평균을 냈습니다. Sonnet은 Claude Code, Terra는 Codex로 실행한 공식 순위표 점수입니다. 구글은 각 모델에서 점수가 가장 높은 추론 설정을 우선했고, 이 항목의 모델별 설정명은 따로 밝히지 않았습니다. 모두 규칙을 어긴 시도를 0점으로 처리했으며, 이 비교에는 명령을 실행하는 도구의 차이도 반영돼 있습니다.
-
-### 한 시간에 끝낼 수 있는 작업 수
-
-AI가 초당 몇 토큰을 쓰는지만으로는 코드 수정이 언제 끝날지 알기 어렵습니다. 파일을 읽고 명령을 실행하는 시간까지 포함해야 다음 작업을 언제 시작할지 가늠할 수 있습니다.
-
-독립 평가 기관 Artificial Analysis(AA)는 코딩과 문서 처리 등 9개 평가를 종합한 지수 5.1과 함께 과제당 평균 시간과 비용을 공개합니다. 아래는 각 모델의 최고 추론 단계에서 얻은 결과입니다. 종합 점수는 높을수록 좋습니다.
-
-| 모델과 추론 설정 | 종합 점수 | 초당 출력 토큰 | 한 건당 시간 · 비용 |
-|---|---:|---:|---:|
-| [Helium xhigh](https://artificialanalysis.ai/models/gemini-helium) | 55 | 247 | 11.2분 · $3.80 |
-| [Hydrogen xhigh](https://artificialanalysis.ai/models/gemini-4-hydrogen) | 50 | 198 | 14.2분 · $3.61 |
-| [Sonnet 5.5 max](https://artificialanalysis.ai/models/claude-sonnet-5-5) | 52 | 149 | 39.0분 · $12.25 |
-| [Terra max](https://artificialanalysis.ai/models/gpt-6-1-terra) | 47 | 53 | 21.1분 · $1.08 |
-
-Sonnet은 AA가 ‘Default Fallback’으로 표시한 기본 대체 설정을 허용한 결과입니다. 모델별 최고 단계에서 쓰는 연산량은 서로 다릅니다.
-
-이 평가에서 Helium은 Hydrogen보다 한 건에 3분 덜 걸렸고 비용은 0.19달러 더 들었습니다. 구글이 중간 강도로 코딩을 맡겼을 때와 달리, 여러 업무를 최고 강도로 풀게 하자 비용 순서가 바뀌었습니다.
-
-한 번에 한 건씩 쉬지 않고 처리한다고 가정해 60분을 평균 시간으로 나누면 **Helium은 시간당 약 5.4건, Terra는 약 2.8건**입니다. 이와 비슷한 작업을 밤새 처리해도 된다면 건당 비용이 낮은 Terra가 유리하고, 앞선 작업이 끝나야 다음 요청을 보낼 수 있는 서비스라면 Helium으로 대기 시간을 줄일 수 있습니다. 여러 건을 동시에 보낼 때는 계정별 요청 한도에 따라 처리량이 달라집니다.
+계약서나 정산표처럼 글자 하나가 중요한 문서라면 `content_layers`를 `["page_image", "page_text"]`로 지정하면 됩니다. 추출한 텍스트에도 입력 요금이 붙습니다. [PDF 설정 안내](https://aistudio.google.com/docs/whats-new-gemini-helium#migrate-from-gemini-4-hydrogen)
 
 ### 한국에서 Gemini Helium을 쓰는 방법
 
-구글은 [12월 18일 Helium을 공개](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)하고 앱과 API에 순차적으로 적용하기 시작했습니다. [한국에서 지원하는 Gemini 웹 앱](https://support.google.com/gemini/answer/13575153?hl=ko)에서 무료 계정으로 일반 채팅을 하면 Helium과 경량 모델 중 하나를 자동으로 선택합니다. [요금제별 안내](https://support.google.com/gemini/answer/18648722?hl=ko)에 따르면 무료 계정도 태스크 모드에서 Helium을 쓸 수 있고, 일반 채팅에서 직접 선택하려면 Google AI Plus 이상이 필요합니다.
+회의록 한두 건이라면 Gemini 앱에 붙여 넣으면 됩니다. 매일 여러 건을 자동으로 처리할 때는 프로그램에서 AI를 불러 쓰는 API가 편합니다.
 
-[한국에서 이용할 수 있는 Google AI Studio와 Gemini API](https://aistudio.google.com/docs/available-regions)에서는 [Helium](https://aistudio.google.com/docs/models/gemini-helium)과 [Hydrogen](https://aistudio.google.com/docs/models/gemini-4-hydrogen)을 모두 정식 버전(Stable)으로 제공합니다. Helium을 지정할 때는 `gemini-helium`을 씁니다. [기본 추론 강도](https://aistudio.google.com/docs/whats-new-gemini-helium)는 high입니다. 회의록에서 날짜와 이름만 뽑는 짧은 작업에는 구글이 권하는 minimal로 설정하면 답을 기다리는 시간을 줄일 수 있습니다.
+| 이용 방법 | Helium을 쓰는 방식 |
+|---|---|
+| Gemini 앱 무료 계정 | 채팅에서는 질문에 따라 Helium이나 경량 모델을 자동으로 선택, 태스크 모드에서는 Helium 사용 |
+| Google AI Plus 이상 | 채팅에서도 Helium을 직접 선택 |
+| Gemini API · Google AI Studio | 모델 이름에 `gemini-helium` 입력, 무료 등급 있음 |
 
-[앤트로픽](https://www.anthropic.com/supported-countries)과 [오픈AI](https://platform.openai.com/docs/supported-countries)도 한국에서 API를 지원합니다. API에서 지정하는 이름은 [`claude-sonnet-5-5`](https://www.anthropic.com/claude-sonnet-5-5)와 [`gpt-6.1-terra`](https://developers.openai.com/api/docs/models/gpt-6.1-terra)입니다. 위 가격표는 두 API의 사용료이며 Claude와 ChatGPT 앱의 월 구독료는 별도입니다.
+앱에서 Helium을 직접 고르고 사고 수준을 따로 정하지 않으면 ‘낮음’으로 설정됩니다. 복잡한 문서를 맡길 때는 ‘중간’이나 ‘높음’으로 바꿔 주세요. API의 기본값은 high입니다. 회사나 학교 계정은 계약에 따라 쓸 수 있는 모델이 다릅니다. [앱 모델 안내](https://support.google.com/gemini/answer/18648722?hl=ko) · [API 지원 지역](https://aistudio.google.com/docs/available-regions)
 
-회의록을 PDF로 받아 처리하던 경우에는 [Hydrogen에서 Helium으로 옮길 때 달라지는 PDF 설정](https://aistudio.google.com/docs/whats-new-gemini-helium#migrate-from-gemini-4-hydrogen)도 확인해야 합니다. Helium은 기본적으로 각 페이지를 288dpi 이미지로 만들어 글자를 읽습니다. PDF에 들어 있는 텍스트를 따로 추출해 이미지와 함께 보내려면 `content_layers`를 `["page_image", "page_text"]`로 설정합니다. 이때 추출한 텍스트에도 토큰 요금이 붙습니다.
+**회사 회의록을 API 무료 등급에 넣는 것은 피해야 합니다.** 무료 등급에 보낸 내용은 구글의 제품 개선에 쓰일 수 있고, 유료 등급은 쓰이지 않습니다. 결과를 바로 받지 않아도 된다면 유료 등급의 Batch API로 입출력 단가를 절반으로 줄일 수 있습니다. [등급별 조건과 가격](https://ai.google.dev/gemini-api/docs/pricing)
+
+Hydrogen에서 옮긴다면 쓰던 문서 몇 건을 Helium high와 medium으로 각각 돌려 보세요. medium에서도 날짜와 숫자가 모두 맞으면 강도를 낮춰 비용을 줄이고, 틀린 곳이 나오면 high를 유지하면 됩니다.
 
 ### 참고 자료
 
-- 구글 [Helium 발표](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · [모델 카드](https://deepmind.google/models/model-cards/gemini-helium/) · [평가 방법서 PDF](https://deepmind.google/models/evals-methodology/gemini-helium) · [API 가격](https://ai.google.dev/gemini-api/docs/pricing)
+- 구글 [Helium 발표](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · [모델 카드](https://deepmind.google/models/model-cards/gemini-helium/) · [평가 방법서 PDF](https://deepmind.google/models/evals-methodology/gemini-helium) · [개발자 안내](https://aistudio.google.com/docs/whats-new-gemini-helium) · [API 가격](https://ai.google.dev/gemini-api/docs/pricing)
 - [Claude Sonnet 5.5 발표](https://www.anthropic.com/claude-sonnet-5-5) · [OpenAI 모델별 가격](https://developers.openai.com/api/docs/models)
 - Artificial Analysis [Helium](https://artificialanalysis.ai/models/gemini-helium) · [Hydrogen](https://artificialanalysis.ai/models/gemini-4-hydrogen) · [Sonnet 5.5](https://artificialanalysis.ai/models/claude-sonnet-5-5) · [Terra](https://artificialanalysis.ai/models/gpt-6-1-terra)
+- 사용자 실험 [Helium·Hydrogen·Neon 비교](https://note.com/iam_lima/n/nc277a7d2d9c8?hl=en) · [추론 강도와 PDF 시험](https://dev.to/aleksei_aleinikov/gemini-helium-explained-opus-55-score-at-31-of-the-cost-thinking-levels-and-the-api-traps-2043)
