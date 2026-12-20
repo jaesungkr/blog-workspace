@@ -106,7 +106,7 @@ Duet에는 별도 구독료가 없습니다. 직접 맡긴 일에는 기존 요�
 
 Dots는 지원 지역에서 만 18세 이상 Pro 100·200·500 가입자에게 제공됩니다. Plus에는 순차 배포 중입니다. Business Standard·Premium, Enterprise·Edu·Healthcare는 워크스페이스 자격과 설정에 따라 이용할 수 있습니다. 모바일 앱·데스크톱 앱·데스크톱 웹에서 설정할 수 있습니다. [Dots 이용 조건](https://learn.chatgpt.com/docs/dots#access)
 
-Pro와 Business Premium에서는 dot과 나누는 대화가 ChatGPT 사용 한도에 포함되지 않습니다. dot이 Work나 Codex에 맡긴 일에는 각 제품의 한도가 적용됩니다. [Dots 사용량 안내](https://learn.chatgpt.com/docs/dots#access)
+Pro, 공유 한도가 적용된 Plus 계정, 대상 셀프서비스 Business 워크스페이스의 Standard·Premium 좌석에서는 ChatGPT와 Codex가 사용 한도를 공유합니다. 현재 dot이 직접 처리하는 일은 이 한도에서 차감되지 않습니다. dot이 ChatGPT나 Codex에서 작업을 시작하면 그 작업은 공유 한도에 포함됩니다. [공유 사용량 안내](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits), [ChatGPT의 Chat·Work 통합 안내](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt)
 
 ### 회의 준비부터 개발 후속 점검까지
 
