@@ -1,0 +1,18 @@
+{
+  "instruction": "푸쉬하고 게시해줘 (첫 게시 지시) / 이대로 게시 (사실 오류를 고친 수정본을 확인한 뒤)",
+  "source_pass_sha256": "cf1ae25afbe91c85c9273523179b237436c103bb4524890336178a8f70ad84e3",
+  "media_sha256": {
+    "helium-launch": "9acbbbfb3139a44a984e5b92611b26c44c9dc82ef028232ed360745bc19e389f",
+    "score-cost": "7f4e0f81057768a631984fa125e20da6c5efe6c980c26e4ba0304389727430fa",
+    "hallucination": "c3b9f3b562f21c43458ce123d684579328497064b412c6afbeece2b3de496d86",
+    "google-plans": "3458ce9d60cba10b8af12145ab9019988a0a10876d50b7098b256cc123a02493",
+    "claude-plans": "8209b7b31065cf1267883bc0fedc5a4be0917e1ebbbc8ae4929e985ddfc1ea66",
+    "gemini-models": "74eefda4f4a7c0408af520dead445e8a1dd4cb9a70e841dce8245cf2b4f3ae87"
+  },
+  "approved_draft_commit": "b9f0f647f18d616c64662ea96441a8121ae5dfd1",
+  "target_blog": "https://dop3n.tistory.com",
+  "recorded_at": "2026-12-20T13:06:22+09:00",
+  "authorized_scope": "attach_assemble_preview_publish",
+  "final_publish_authorized": true,
+  "runtime_browser": "Claude in Chrome"
+}

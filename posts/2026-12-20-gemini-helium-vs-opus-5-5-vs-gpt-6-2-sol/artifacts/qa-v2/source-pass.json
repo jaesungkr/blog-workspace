@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "result": "pass",
+  "checked_at": "2026-12-20T03:53:43.494073Z",
+  "checked_by": "Claude source_review sub-agent",
+  "article_content_sha256": "8396f0cca6b7b11e212bbacffc0ef49c777f9a82d122ae1c4f57219f14bdaf88",
+  "brief_sha256": "6067b8ef5a7f44e90909ce754b5f14a80a2af275719eadc05b56a8f8cc307f3d",
+  "evidence_sha256": "5f8720a51cc83e20adac89b307aba5f323facc0bcaf0b97b7f9d3bcb32cf6517",
+  "note": "2차 조건부 pass의 필수 문장 1건을 제안대로 반영"
+}

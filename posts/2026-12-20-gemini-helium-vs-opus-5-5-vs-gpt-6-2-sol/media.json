@@ -1,0 +1,192 @@
+{
+  "version": 2,
+  "lead_id": "helium-launch",
+  "items": [
+    {
+      "id": "helium-launch",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "lead",
+      "claim_ids": [
+        "C01"
+      ],
+      "actor": "Google",
+      "captured_at": "2026-12-20",
+      "environment": "Chrome 헤드리스, 한국 접속, 로그인 없음",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "raw_path": "artifacts/captures/01-google-helium.png",
+      "publish_path": "assets/01-google-helium.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/20JBA/dJMcab7URwd/AAAAAAAAAAAAAAAAAAAAAJRRhkvs1feuNvAKTlmExOOrvRRkY9WW9z3aP3XJfIE-/img.png",
+      "width": 1280,
+      "height": 1010,
+      "display_width": 700,
+      "placement": "after:opening",
+      "rights": "Google가 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 Google에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "구글 공식 블로그의 Gemini Helium 발표 화면",
+      "caption": "구글이 12월 18일 공개한 Gemini Helium입니다.",
+      "processing": [
+        "공개 페이지에서 해당 영역만 캡처"
+      ],
+      "redactions": [],
+      "sha256": "9acbbbfb3139a44a984e5b92611b26c44c9dc82ef028232ed360745bc19e389f",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@20JBA/dJMcab7URwd/AAAAAAAAAAAAAAAAAAAAAJRRhkvs1feuNvAKTlmExOOrvRRkY9WW9z3aP3XJfIE-/img.png|CDM|1.3|{\"originWidth\":1280,\"originHeight\":1010,\"style\":\"alignCenter\",\"filename\":\"01-google-helium.png\",\"alt\":\"구글 공식 블로그의 Gemini Helium 발표 화면\"}_##]"
+    },
+    {
+      "id": "score-cost",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "comparison",
+      "claim_ids": [
+        "C02",
+        "C03"
+      ],
+      "actor": "Artificial Analysis",
+      "captured_at": "2026-12-20",
+      "environment": "Chrome 헤드리스, 한국 접속, 로그인 없음",
+      "source_url": "https://artificialanalysis.ai/articles/gemini-helium",
+      "raw_path": "artifacts/captures/02-score-cost.png",
+      "publish_path": "assets/02-score-cost.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/bhVsp5/dJMcab7URwb/AAAAAAAAAAAAAAAAAAAAAKCXB-srYlxYuQx2D6wtFXQwYokZA5Dqa1Iz7it6WDgO/img.png",
+      "width": 1600,
+      "height": 844,
+      "display_width": 820,
+      "placement": "after:종합 점수는 비슷, 비용은 10배 넘게 차이",
+      "rights": "Artificial Analysis가 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 Artificial Analysis에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "과제당 비용과 종합 점수 그래프. Gemini Helium은 Claude Opus 5.5보다 저렴하고 GPT-6.2 Sol보다 비싼 위치에 있음",
+      "caption": "가로축은 과제당 비용, 세로축은 종합 점수입니다. 모바일에서는 그래프를 좌우로 밀어 보세요.",
+      "processing": [
+        "공개 페이지에서 해당 영역만 캡처"
+      ],
+      "redactions": [],
+      "sha256": "7f4e0f81057768a631984fa125e20da6c5efe6c980c26e4ba0304389727430fa",
+      "status": "validated",
+      "mobile_scroll_width": 760,
+      "tistory_embed": "[##_Image|kage@bhVsp5/dJMcab7URwb/AAAAAAAAAAAAAAAAAAAAAKCXB-srYlxYuQx2D6wtFXQwYokZA5Dqa1Iz7it6WDgO/img.png|CDM|1.3|{\"originWidth\":1600,\"originHeight\":844,\"style\":\"alignCenter\",\"filename\":\"02-score-cost.png\",\"alt\":\"과제당 비용과 종합 점수 그래프. Gemini Helium은 Claude Opus 5.5보다 저렴하고 GPT-6.2 Sol보다 비싼 위치에 있음\"}_##]"
+    },
+    {
+      "id": "hallucination",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "comparison",
+      "claim_ids": [
+        "C06"
+      ],
+      "actor": "Artificial Analysis",
+      "captured_at": "2026-12-20",
+      "environment": "Chrome 헤드리스, 한국 접속, 로그인 없음",
+      "source_url": "https://artificialanalysis.ai/articles/gemini-helium",
+      "raw_path": "artifacts/captures/03-hallucination.png",
+      "publish_path": "assets/03-hallucination.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/bIbeYy/dJMcadkr9xh/AAAAAAAAAAAAAAAAAAAAAForDNrPczW1rbJxXq2Ufj2egW_qf5X37SDKoVRNX7xS/img.png",
+      "width": 1600,
+      "height": 682,
+      "display_width": 900,
+      "placement": "after:코딩은 Opus, 업무 자동화와 사실 확인은 Helium",
+      "rights": "Artificial Analysis가 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 Artificial Analysis에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "맞히지 못한 문항 가운데 틀린 답을 낸 비율 그래프. Helium xhigh 18%, Opus 5.5 max 50%, GPT-6.2 Sol max 55%",
+      "caption": "막대가 낮을수록 틀린 답을 덜 냈습니다. 모바일에서는 그래프를 좌우로 밀어 보세요.",
+      "processing": [
+        "공개 페이지에서 해당 영역만 캡처"
+      ],
+      "redactions": [],
+      "sha256": "c3b9f3b562f21c43458ce123d684579328497064b412c6afbeece2b3de496d86",
+      "status": "validated",
+      "mobile_scroll_width": 900,
+      "tistory_embed": "[##_Image|kage@bIbeYy/dJMcadkr9xh/AAAAAAAAAAAAAAAAAAAAAForDNrPczW1rbJxXq2Ufj2egW_qf5X37SDKoVRNX7xS/img.png|CDM|1.3|{\"originWidth\":1600,\"originHeight\":682,\"style\":\"alignCenter\",\"filename\":\"03-hallucination.png\",\"alt\":\"맞히지 못한 문항 가운데 틀린 답을 낸 비율 그래프. Helium xhigh 18%, Opus 5.5 max 50%, GPT-6.2 Sol max 55%\"}_##]"
+    },
+    {
+      "id": "google-plans",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "comparison",
+      "claim_ids": [
+        "C08"
+      ],
+      "actor": "Google",
+      "captured_at": "2026-12-20",
+      "environment": "Chrome 헤드리스, 한국 접속, 로그인 없음",
+      "source_url": "https://one.google.com/intl/ko_kr/about/google-ai-plans/",
+      "raw_path": "artifacts/captures/04-google-plans.png",
+      "publish_path": "assets/04-google-plans.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/unNRu/dJMcaanqYha/AAAAAAAAAAAAAAAAAAAAAIeRUlZ4fgp2WbSyCDNZ26KKVXKYT61OMzU-zaCIG26W/img.png",
+      "width": 1600,
+      "height": 754,
+      "display_width": 800,
+      "placement": "after:요금제별로 쓸 수 있는 모델",
+      "rights": "Google가 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 Google에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "Google AI 요금제 화면. AI Plus 월 7,500원, AI Pro 월 29,000원, AI Ultra 월 119,000원부터",
+      "caption": "한국에서 가입할 수 있는 Google AI 요금제입니다. 모바일에서는 화면을 좌우로 밀어 보세요.",
+      "processing": [
+        "공개 페이지에서 해당 영역만 캡처"
+      ],
+      "redactions": [],
+      "sha256": "3458ce9d60cba10b8af12145ab9019988a0a10876d50b7098b256cc123a02493",
+      "status": "validated",
+      "mobile_scroll_width": 700,
+      "tistory_embed": "[##_Image|kage@unNRu/dJMcaanqYha/AAAAAAAAAAAAAAAAAAAAAIeRUlZ4fgp2WbSyCDNZ26KKVXKYT61OMzU-zaCIG26W/img.png|CDM|1.3|{\"originWidth\":1600,\"originHeight\":754,\"style\":\"alignCenter\",\"filename\":\"04-google-plans.png\",\"alt\":\"Google AI 요금제 화면. AI Plus 월 7,500원, AI Pro 월 29,000원, AI Ultra 월 119,000원부터\"}_##]"
+    },
+    {
+      "id": "claude-plans",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "comparison",
+      "claim_ids": [
+        "C08"
+      ],
+      "actor": "Anthropic",
+      "captured_at": "2026-12-20",
+      "environment": "Chrome 헤드리스, 한국 접속, 로그인 없음",
+      "source_url": "https://claude.com/pricing",
+      "raw_path": "artifacts/captures/06-claude-plans.png",
+      "publish_path": "assets/06-claude-plans.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/Ob9dO/dJMcab7URwc/AAAAAAAAAAAAAAAAAAAAANfHjXAINITaGRTxtXSgxKe6GGFl9hWrpQD0akwOQo__/img.png",
+      "width": 1600,
+      "height": 1200,
+      "display_width": 760,
+      "placement": "after:요금제별로 쓸 수 있는 모델",
+      "rights": "Anthropic가 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 Anthropic에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "Claude 개인 요금제 화면. 월 결제 기준 Pro 22달러, Max 110달러, Ultra 220달러",
+      "caption": "Claude Pro의 18.34달러는 연간 결제를 월로 나눈 가격이고, 월 결제는 22달러입니다. 모바일에서는 화면을 좌우로 밀어 보세요.",
+      "processing": [
+        "공개 페이지에서 해당 영역만 캡처"
+      ],
+      "redactions": [],
+      "sha256": "8209b7b31065cf1267883bc0fedc5a4be0917e1ebbbc8ae4929e985ddfc1ea66",
+      "status": "validated",
+      "mobile_scroll_width": 700,
+      "tistory_embed": "[##_Image|kage@Ob9dO/dJMcab7URwc/AAAAAAAAAAAAAAAAAAAAANfHjXAINITaGRTxtXSgxKe6GGFl9hWrpQD0akwOQo__/img.png|CDM|1.3|{\"originWidth\":1600,\"originHeight\":1200,\"style\":\"alignCenter\",\"filename\":\"06-claude-plans.png\",\"alt\":\"Claude 개인 요금제 화면. 월 결제 기준 Pro 22달러, Max 110달러, Ultra 220달러\"}_##]"
+    },
+    {
+      "id": "gemini-models",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "comparison",
+      "claim_ids": [
+        "C09"
+      ],
+      "actor": "Google",
+      "captured_at": "2026-12-20",
+      "environment": "Chrome 헤드리스, 한국 접속, 로그인 없음",
+      "source_url": "https://support.google.com/gemini/answer/18648722?hl=ko",
+      "raw_path": "artifacts/captures/05-gemini-models.png",
+      "publish_path": "assets/05-gemini-models.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/b6l5fC/dJMcadkr9xg/AAAAAAAAAAAAAAAAAAAAACX90U4ZWUkLYtAPznu2sxraqr8B-kM6tMsp5Le7kV6l/img.png",
+      "width": 1468,
+      "height": 936,
+      "display_width": 700,
+      "placement": "after:요금제별로 쓸 수 있는 모델",
+      "rights": "Google가 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 Google에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "요금제별 Gemini 모델 표. 미가입 계정은 채팅에서 자동 선택, 태스크에서 Helium 사용",
+      "caption": "‘자동’은 Helium과 경량 모델 중 하나를 질문에 맞춰 고르는 방식입니다. 모바일에서는 표를 좌우로 밀어 보세요.",
+      "processing": [
+        "공개 페이지에서 해당 영역만 캡처"
+      ],
+      "redactions": [],
+      "sha256": "74eefda4f4a7c0408af520dead445e8a1dd4cb9a70e841dce8245cf2b4f3ae87",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@b6l5fC/dJMcadkr9xg/AAAAAAAAAAAAAAAAAAAAACX90U4ZWUkLYtAPznu2sxraqr8B-kM6tMsp5Le7kV6l/img.png|CDM|1.3|{\"originWidth\":1468,\"originHeight\":936,\"style\":\"alignCenter\",\"filename\":\"05-gemini-models.png\",\"alt\":\"요금제별 Gemini 모델 표. 미가입 계정은 채팅에서 자동 선택, 태스크에서 Helium 사용\"}_##]",
+      "mobile_scroll_width": 700
+    }
+  ]
+}

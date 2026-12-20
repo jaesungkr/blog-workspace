@@ -1,0 +1,80 @@
+{
+  "version": 2,
+  "status": "published",
+  "post_id": null,
+  "published_url": "https://dop3n.tistory.com/entry/Gemini-Helium-vs-Opus-55-vs-GPT-62-Sol-%EC%93%B0%EB%8D%98-AI%EB%A5%BC-%EB%B0%94%EA%BF%80-%EB%A7%8C%ED%95%A0%EA%B9%8C",
+  "title": "Gemini Helium vs Opus 5.5 vs GPT-6.2 Sol, 쓰던 AI를 바꿀 만할까?",
+  "published_at": "2026-12-20T13:28:00+09:00",
+  "time_precision": "minute",
+  "live_category": "AI·개발/AI 모델·비교",
+  "visibility": "public",
+  "tags": [
+    "Gemini Helium",
+    "Claude Opus 5.5",
+    "GPT-6.2 Sol",
+    "AI 모델 비교",
+    "제미나이",
+    "클로드",
+    "챗GPT"
+  ],
+  "operator": "author (final publish click and security check); Claude Code prepared the editor in Claude in Chrome",
+  "confirmation": "저자가 발행을 알렸고, 티스토리 글 관리 목록에서 제목, 주소, 분류, 시각을 확인함.",
+  "approval_record_sha256": "890a0614b78fcb1a6fdc7a99128e24bced742ba76ae6c3675eacc4dad27b8d80",
+  "source_pass_sha256": "cf1ae25afbe91c85c9273523179b237436c103bb4524890336178a8f70ad84e3",
+  "article_content_sha256": "8396f0cca6b7b11e212bbacffc0ef49c777f9a82d122ae1c4f57219f14bdaf88",
+  "pre_publication_article_sha256": "13fe5e35111c52fdaa8d250b8cfac977fea4ab8aa2975acd1c9917c911197c6e",
+  "submitted_fragment_sha256": "0b40debb2917e2de7d59a4dec18e50a752f2ecb5a89200869579d6a6ed844573",
+  "fragment_archive": "delivery/gemini-helium-vs-opus-5-5-vs-gpt-6-2-sol-tistory-fragment-sanitized.txt",
+  "fragment_archive_note": "편집기에 넣은 HTML은 발행 직전 해시까지 같음을 확인했다. Git 보관본과 media.json에서는 이미지 서명 값을 지웠다.",
+  "body_media": [
+    {
+      "id": "helium-launch",
+      "role": "lead",
+      "sha256": "9acbbbfb3139a44a984e5b92611b26c44c9dc82ef028232ed360745bc19e389f"
+    },
+    {
+      "id": "score-cost",
+      "role": "comparison",
+      "sha256": "7f4e0f81057768a631984fa125e20da6c5efe6c980c26e4ba0304389727430fa"
+    },
+    {
+      "id": "hallucination",
+      "role": "comparison",
+      "sha256": "c3b9f3b562f21c43458ce123d684579328497064b412c6afbeece2b3de496d86"
+    },
+    {
+      "id": "google-plans",
+      "role": "comparison",
+      "sha256": "3458ce9d60cba10b8af12145ab9019988a0a10876d50b7098b256cc123a02493"
+    },
+    {
+      "id": "claude-plans",
+      "role": "comparison",
+      "sha256": "8209b7b31065cf1267883bc0fedc5a4be0917e1ebbbc8ae4929e985ddfc1ea66"
+    },
+    {
+      "id": "gemini-models",
+      "role": "comparison",
+      "sha256": "74eefda4f4a7c0408af520dead445e8a1dd4cb9a70e841dce8245cf2b4f3ae87"
+    }
+  ],
+  "representative_image": {
+    "path": "assets/thumbnail.png",
+    "sha256": "e3f977f67ad3bacdb2605b1b8ff98507f03fc56207d569352fc1592dbe7040e2",
+    "source_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+    "source_page": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "placement": "representative-only (publish dialog)",
+    "note": "저자가 처음 지정한 썸네일이 잘려 보인다고 알려 구글 공식 그림으로 교체. 발행 창의 정사각형 썸네일에서 확인."
+  },
+  "qa": {
+    "independent_source": "pass",
+    "remote_media": "pass",
+    "independent_final_page": "pass (1280/360, light/dark, local remote-media preview)",
+    "native_editor_preview": "이미지 6장과 표 4개 확인. 360px과 어두운 화면은 첫 번째 편집기에서 확인했고, 어두운 화면은 미리보기의 테마 버튼이 동작하지 않아 dark 클래스를 미리보기에만 붙여 PC 크기로 봄. 360px에서 글 밖 광고가 화면보다 넓음.",
+    "live_visual_qa": "omitted by standing author preference"
+  },
+  "incidents": [
+    "첫 발행 시도는 보안 확인 뒤 저장 요청이 HTTP 500으로 실패했고 글은 만들어지지 않음. 새 편집기에서 이미지를 다시 올려 연결한 뒤 발행함."
+  ],
+  "git_archive_note": "서명된 주소와 로컬 경로가 든 remote-media.json, final-page.json, 첨부 원본, 최종 캡처와 렌더링 파일은 Git에서 제외했다."
+}

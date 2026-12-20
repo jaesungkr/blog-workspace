@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "standard-rich",
+  "scope": "complete",
+  "primary_reader": "Claude Pro나 ChatGPT Plus를 쓰면서 새로 나온 Gemini Helium으로 바꿀지 고민하는 독자",
+  "direct_capture": false,
+  "gif": false,
+  "generated_lead": false,
+  "infographic": false,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": false,
+  "include_768": false,
+  "second_remote_fetch": false,
+  "decision_note": "공개 평가와 공식 문서로 세 모델을 비교한다. 앱에 로그인한 직접 시험은 없고 그렇게 쓰지 않는다. 저자 요청에 따라 공식 페이지 화면 6장을 넣는다. 발표 화면은 대상 확인, 점수·비용 그래프는 세 모델의 위치, 환각률 그래프는 틀린 답의 비율, 요금제 화면 두 장은 한국 가격, 모델 표는 무료 계정에서 Helium을 쓰는 범위에 답한다. ChatGPT와 AI 아레나 화면은 보안 확인이 떠서 넣지 않았다. 작업별 비교는 3~4열 표로 충분해 새 인포그래픽은 만들지 않는다.",
+  "publication_mode": "claude-in-chrome"
+}

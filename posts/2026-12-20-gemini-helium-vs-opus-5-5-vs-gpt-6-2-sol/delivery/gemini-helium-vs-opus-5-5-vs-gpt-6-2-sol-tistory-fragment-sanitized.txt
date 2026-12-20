@@ -1,0 +1,496 @@
+<style>
+.devlog-rich,
+.devlog-rich * {
+  box-sizing: border-box;
+}
+
+/* v2: source-frozen article surface validated by one final light/dark gate. */
+.devlog-rich {
+  --rich-canvas: 980px;
+  --rich-reading: 760px;
+  --rich-surface: #ffffff;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #1d1d1f;
+  --rich-body: #333333;
+  --rich-muted: #636366;
+  --rich-link: #0066cc;
+  --rich-border: #e0e0e0;
+  --rich-alt: #f5f5f7;
+  --rich-code-bg: #f0f0f0;
+  --rich-code-text: #333333;
+  --rich-pre-bg: #f6f6f6;
+  width: min(100%, var(--rich-canvas));
+  margin: 0 auto;
+  background: var(--rich-surface);
+  color: var(--rich-text);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  line-height: 1.47;
+}
+
+/* hELLO 스킨의 다크모드(html.dark) 대응 */
+.dark .devlog-rich {
+  --rich-surface: #1e1f21;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #f5f5f7;
+  --rich-body: #d1d1d6;
+  --rich-muted: #a1a1aa;
+  --rich-link: #66b3ff;
+  --rich-border: #3a3a3c;
+  --rich-alt: #2a2b2e;
+  --rich-code-bg: #333438;
+  --rich-code-text: #f5f5f7;
+  --rich-pre-bg: #252629;
+}
+
+.devlog-rich a {
+  color: var(--rich-link);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.devlog-rich a:hover {
+  text-decoration: underline;
+}
+
+/* Native benchmark figures retain readable labels in both publication themes. */
+.devlog-rich__benchmark {
+  width: min(100%, var(--rich-reading));
+  margin: 32px auto;
+  padding: 24px 20px;
+  border: 1px solid var(--rich-border);
+  border-radius: 14px;
+  background: var(--rich-surface);
+  color: var(--rich-body);
+}
+.devlog-rich__benchmark-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--rich-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.devlog-rich__benchmark-axis,
+.devlog-rich__benchmark-cost {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--rich-muted);
+}
+.devlog-rich__benchmark-group { margin: 24px 0; }
+.devlog-rich__benchmark-group-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.devlog-rich__benchmark-row { margin: 0 0 16px; }
+.devlog-rich__benchmark-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.devlog-rich__benchmark-label strong { flex-shrink: 0; }
+.devlog-rich__benchmark-track {
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--rich-border);
+}
+.devlog-rich__benchmark-track > span { display: block; height: 100%; }
+.devlog-rich__benchmark-track .is-sol { background: #c18a20; }
+.devlog-rich__benchmark-track .is-opus { background: #426be0; }
+.devlog-rich__benchmark-track .is-astra { background: #9365cf; }
+.devlog-rich__benchmark-track .is-neutral { background: #85858e; }
+.devlog-rich__benchmark > .devlog-rich__caption { margin-bottom: 0; }
+
+.devlog-rich__section {
+  padding: 56px 32px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__section.is-alt {
+  background: var(--rich-alt);
+}
+
+.devlog-rich__section.is-intro {
+  padding-top: 72px;
+  padding-bottom: 48px;
+}
+
+.devlog-rich__section.is-toc {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.devlog-rich__section > p,
+.devlog-rich__section > h2,
+.devlog-rich__section > h3,
+.devlog-rich__section > h4,
+.devlog-rich__section > ul,
+.devlog-rich__section > ol,
+.devlog-rich__section > blockquote,
+.devlog-rich__section > .rich-table-wrap,
+.devlog-rich__toc {
+  width: min(100%, var(--rich-reading));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Markdown conversion puts a margin directly on <pre>. Override only code
+   blocks so their left and right edges follow the reading column in Tistory. */
+.devlog-rich__section > pre {
+  width: min(100%, var(--rich-reading)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.devlog-rich__section > h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--rich-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  word-break: keep-all;
+  scroll-margin-top: 24px;
+}
+
+.devlog-rich__section > h3,
+.devlog-rich__section > h4 {
+  color: var(--rich-text);
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.devlog-rich__section > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+  color: var(--rich-body);
+  font-size: 17px;
+  letter-spacing: -0.018em;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.devlog-rich__section > ul,
+.devlog-rich__section > ol {
+  color: var(--rich-body);
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+/* Tistory skins often reset list markers globally. Restore them inside the
+   rich fragment so Markdown bullets remain visible after HTML paste. */
+.devlog-rich__section > ul {
+  list-style: disc outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ol,
+.devlog-rich__toc ol {
+  list-style: decimal outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ul > li,
+.devlog-rich__section > ol > li,
+.devlog-rich__toc li {
+  display: list-item !important;
+}
+
+.devlog-rich__section > ul > li + li,
+.devlog-rich__section > ol > li + li {
+  margin-top: 0.4em !important;
+}
+
+.devlog-rich__section > ul + p,
+.devlog-rich__section > ol + p {
+  margin-top: 1.15em !important;
+}
+
+.devlog-rich :not(pre) > code {
+  background: var(--rich-code-bg);
+  color: var(--rich-code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Markdown blockquotes are neutral quote/input boxes. No prompt labels are added. */
+.devlog-rich .devlog-rich__section > blockquote {
+  box-sizing: border-box !important;
+  width: min(100%, var(--rich-reading)) !important;
+  max-width: 100% !important;
+  margin: 24px auto !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--rich-border) !important;
+  border-left: 3px solid var(--rich-link) !important;
+  border-radius: 12px !important;
+  background: var(--rich-pre-bg) !important;
+  color: var(--rich-body) !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 735px) {
+  .devlog-rich .devlog-rich__section > blockquote {
+    padding: 16px !important;
+  }
+}
+
+.devlog-rich__toc {
+  padding: 24px 26px;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__toc-title {
+  margin: 0 0 12px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.devlog-rich__toc ol {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.devlog-rich__figure {
+  width: min(100%, var(--rich-media-width, 916px));
+  margin: 36px auto;
+}
+
+.devlog-rich__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: clip;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__media-scroll {
+  width: 100%;
+}
+.devlog-rich__native-image.devlog-rich__image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.devlog-rich__native-image figure.imageblock {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  transform: none !important;
+}
+.devlog-rich__native-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__poster {
+  display: none;
+}
+
+.devlog-rich__caption {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.devlog-rich__credit {
+  white-space: normal;
+}
+
+.devlog-rich .rich-table-wrap {
+  margin-top: 28px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.devlog-rich .rich-table-wrap table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: var(--rich-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.devlog-rich .rich-table-wrap th,
+.devlog-rich .rich-table-wrap td {
+  padding: 11px 13px;
+  border: 1px solid var(--rich-border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+}
+
+.devlog-rich .rich-table-wrap th {
+  background: var(--rich-alt);
+  color: var(--rich-text);
+  font-weight: 700;
+}
+
+.devlog-rich pre {
+  max-width: var(--rich-reading);
+  overflow-x: auto;
+  background: var(--rich-pre-bg);
+  color: var(--rich-body);
+}
+
+/* Tistory/Markdown inline styles must not pin the article to light colors. */
+.dark .devlog-rich a[style] {
+  color: var(--rich-link) !important;
+}
+
+.dark .devlog-rich :not(pre) > code[style] {
+  background: var(--rich-code-bg) !important;
+  color: var(--rich-code-text) !important;
+}
+
+.dark .devlog-rich pre[style] {
+  background: var(--rich-pre-bg) !important;
+  border-color: var(--rich-border) !important;
+  color: var(--rich-body) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devlog-rich__motion {
+    display: none;
+  }
+
+  .devlog-rich__poster {
+    display: block;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .devlog-rich__section,
+  .devlog-rich__section.is-intro {
+    padding: 48px 20px;
+  }
+
+  .devlog-rich__section.is-toc {
+    padding: 28px 20px 40px;
+  }
+
+  .devlog-rich__section > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .devlog-rich__toc {
+    padding: 20px;
+  }
+
+  .devlog-rich__figure {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__media-scroll {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__image {
+    width: var(--rich-mobile-scroll-width, 720px);
+    max-width: none;
+  }
+}
+
+</style>
+<article class="devlog-rich">
+<section class="devlog-rich__section is-intro">
+<p>Gemini Helium은 구글이 2026년 12월 18일 공개한 AI 모델입니다. 독립 평가의 종합 점수는 Claude Opus 5.5, ChatGPT의 GPT-6.2 Sol과 거의 같고, 모르는 문제에 틀린 답을 내놓는 일은 더 적었습니다.</p>
+<div class="devlog-rich__figure" data-media-id="helium-launch" style="--rich-media-width:700px"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@20JBA/dJMcab7URwd/AAAAAAAAAAAAAAAAAAAAAJRRhkvs1feuNvAKTlmExOOrvRRkY9WW9z3aP3XJfIE-/img.png|CDM|1.3|{"originWidth":1280,"originHeight":1010,"style":"alignCenter","filename":"01-google-helium.png","alt":"구글 공식 블로그의 Gemini Helium 발표 화면"}_##]</div><p class="devlog-rich__caption">구글이 12월 18일 공개한 Gemini Helium입니다.</p></div>
+<p>그래도 <strong>잘 쓰던 Claude나 ChatGPT 유료 구독을 해지할 정도는 아닙니다.</strong> 어려운 코딩은 Opus 5.5가, 자동화 비용은 Sol이 더 낫습니다. Helium은 무료 Gemini 앱으로 먼저 써 보면서 영상이나 녹음 파일을 정리할 때, 다른 AI의 답을 다시 확인할 때 함께 쓰는 것을 추천합니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>지금 쓰는 AI</th><th>Helium을 함께 쓰면 좋은 일</th><th>그대로 맡길 일</th></tr></thead><tbody><tr><td>Claude Pro (Opus 5.5)</td><td>영상·녹음 정리, API로 돌리는 반복 업무</td><td>여러 파일을 고치는 코딩, 웹페이지 제작</td></tr><tr><td>ChatGPT Plus (GPT-6.2 Sol)</td><td>사실 확인, 여러 앱을 오가는 업무 자동화</td><td>긴 PDF 검토, 비용이 중요한 API 작업</td></tr></tbody></table></div>
+</section>
+<section class="devlog-rich__section is-toc">
+<nav class="devlog-rich__toc" aria-label="글 목차"><p class="devlog-rich__toc-title">목차</p><ol>
+<li><a href="#종합-점수는-비슷-비용은-10배-넘게-차이">종합 점수는 비슷, 비용은 10배 넘게 차이</a></li>
+<li><a href="#코딩은-opus-업무-자동화와-사실-확인은-helium">코딩은 Opus, 업무 자동화와 사실 확인은 Helium</a></li>
+<li><a href="#영상과-녹음-파일은-gemini-앱이-편리">영상과 녹음 파일은 Gemini 앱이 편리</a></li>
+<li><a href="#요금제별로-쓸-수-있는-모델">요금제별로 쓸 수 있는 모델</a></li>
+<li><a href="#api로-쓴다면-확인할-세-가지">API로 쓴다면 확인할 세 가지</a></li>
+<li><a href="#참고-자료">참고 자료</a></li>
+</ol></nav></section>
+<section class="devlog-rich__section" aria-labelledby="종합-점수는-비슷-비용은-10배-넘게-차이">
+<h2 id="종합-점수는-비슷-비용은-10배-넘게-차이">종합 점수는 비슷, 비용은 10배 넘게 차이</h2>
+<p>Opus 5.5와 GPT-6.2 Sol은 월 3만 원 안팎의 Claude Pro와 ChatGPT Plus에서 쓸 수 있는 모델입니다. 두 회사의 최상위 모델인 Claude Fable 5.2와 GPT-6.3 Astra는 같은 평가에서 각각 62점과 61점으로 Helium보다 높습니다.</p>
+<p>독립 평가 기관 Artificial Analysis(AA)는 코딩, 업무, 과학 등 9개 평가를 묶어 종합 점수를 매기고 과제 하나에 든 시간과 비용도 공개합니다. 추론 강도는 AI가 답하기 전에 얼마나 깊이 생각할지 정하는 설정입니다. 12월 20일에 확인한 결과입니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>추론 강도</th><th>Gemini Helium</th><th>Claude Opus 5.5</th><th>GPT-6.2 Sol</th></tr></thead><tbody><tr><td>가장 높게</td><td>55점 · 11.2분 · $3.80</td><td>55점 · 28.9분 · $12.22</td><td>54점 · 11.7분 · $1.14</td></tr><tr><td>API 기본값</td><td>50점 · 6.6분 · $2.28</td><td>45점 · 8.2분 · $2.91</td><td>48점 · 4.5분 · $0.47</td></tr></tbody></table></div>
+<p><strong>Helium은 Opus 5.5와 같은 점수를 3분의 1도 안 되는 비용으로 냈습니다.</strong> 하지만 Sol은 Helium보다도 저렴합니다. 기본값으로 쓰면 점수는 2점 낮은 대신 비용은 5분의 1 정도이고 시간도 덜 걸립니다. 기본값은 Helium이 high, 나머지 두 모델이 medium입니다. <a href="https://artificialanalysis.ai/models/gemini-helium" style="color:#1a73e8;text-decoration:none;" target="_blank">Helium</a> · <a href="https://artificialanalysis.ai/models/claude-opus-5-5" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.5</a> · <a href="https://artificialanalysis.ai/models/gpt-6-2-sol" style="color:#1a73e8;text-decoration:none;" target="_blank">GPT-6.2 Sol</a></p>
+<p>아래 그래프는 비용과 점수를 함께 나타냅니다. 선 하나가 모델 하나이고, 선 위의 점은 추론 강도입니다. 왼쪽 위에 있을수록 적은 비용으로 높은 점수를 낸 모델입니다. Gemini Helium이라고 적힌 초록색 선은 주황색 Claude Opus 5.5 선보다 왼쪽에 있고, 검은색 GPT-6.2 Sol 선은 그보다 더 왼쪽에 있습니다.</p>
+<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="score-cost" style="--rich-media-width:820px;--rich-mobile-scroll-width:760px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@bhVsp5/dJMcab7URwb/AAAAAAAAAAAAAAAAAAAAAKCXB-srYlxYuQx2D6wtFXQwYokZA5Dqa1Iz7it6WDgO/img.png|CDM|1.3|{"originWidth":1600,"originHeight":844,"style":"alignCenter","filename":"02-score-cost.png","alt":"과제당 비용과 종합 점수 그래프. Gemini Helium은 Claude Opus 5.5보다 저렴하고 GPT-6.2 Sol보다 비싼 위치에 있음"}_##]</div></div><p class="devlog-rich__caption">가로축은 과제당 비용, 세로축은 종합 점수입니다. 모바일에서는 그래프를 좌우로 밀어 보세요.</p></div>
+<p>이 금액은 프로그램에서 AI를 불러 쓰는 API 요금으로 계산한 것입니다. 앱을 월 구독으로 쓴다면 비용보다 아래의 작업별 차이를 보는 편이 낫습니다. 강도를 올릴 때 점수와 비용이 얼마나 달라지는지는 <a href="https://dop3n.tistory.com/entry/AI-%EC%B6%94%EB%A1%A0-%EB%A0%88%EB%B2%A8-%EB%B9%84%EA%B5%90" style="color:#1a73e8;text-decoration:none;" target="_blank">AI 추론 레벨 비교</a>에 정리해 두었습니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="코딩은-opus-업무-자동화와-사실-확인은-helium">
+<h2 id="코딩은-opus-업무-자동화와-사실-확인은-helium">코딩은 Opus, 업무 자동화와 사실 확인은 Helium</h2>
+<p>종합 점수가 비슷해도 작업별로는 차이가 큽니다. 아래는 AA가 세 모델을 모두 가장 높은 추론 강도로 돌린 결과입니다. 마지막 줄은 AA가 공개한 정답률과 환각률로 계산한 값이고, 이 줄만 낮을수록 좋습니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>평가한 작업</th><th>Gemini Helium</th><th>Claude Opus 5.5</th><th>GPT-6.2 Sol</th></tr></thead><tbody><tr><td>어려운 코딩 (FrontierCode 2.0)</td><td>40%</td><td><strong>47%</strong></td><td>44%</td></tr><tr><td>터미널 작업 (Terminal-Bench 4.1)</td><td>62%</td><td>59%</td><td>60%</td></tr><tr><td>업무 자동화 (AutomationBench-AA)</td><td><strong>85%</strong></td><td>65%</td><td>69%</td></tr><tr><td>긴 업무용 PDF 검토 (GDP.pdf)</td><td>37%</td><td>39%</td><td><strong>45%</strong></td></tr><tr><td>지식 문제 정답 (AA-Omniscience)</td><td>56%</td><td><strong>66%</strong></td><td>62%</td></tr><tr><td>지식 문제 오답</td><td><strong>8%</strong></td><td>17%</td><td>21%</td></tr></tbody></table></div>
+<p>가장 높은 추론 강도에서는 Opus 5.5가 코딩에서 앞섭니다. 이용자가 두 결과물을 나란히 보고 투표하는 <a href="https://arena.ai/leaderboard/code/webdev" style="color:#1a73e8;text-decoration:none;" target="_blank">AI 아레나의 웹 개발 순위</a>에서도 Opus 5.5는 1,819점, Helium과 Sol은 1,755점이었습니다. Claude Code로 개발하고 있다면 모델을 바꾸기보다 <a href="https://dop3n.tistory.com/entry/Claude-모델-비교-및-Effort" style="color:#1a73e8;text-decoration:none;" target="_blank">작업에 맞게 Effort를 조절하는 것</a>부터 해 볼 만합니다.</p>
+<p>Helium의 강점은 여러 도구를 오가며 정해진 일을 처리하는 업무 자동화입니다. 같은 평가에서 Opus 5.5와 Sol을 16%포인트 넘게 앞섰습니다. 이 점수에는 일부만 해낸 과제에 준 부분 점수도 들어 있습니다.</p>
+<p>지식 문제에서는 Opus 5.5가 가장 많이 맞혔습니다. Helium은 덜 맞힌 대신 <strong>틀린 답이 전체 문항의 8%로 가장 적었습니다.</strong></p>
+<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="hallucination" style="--rich-media-width:900px;--rich-mobile-scroll-width:900px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@bIbeYy/dJMcadkr9xh/AAAAAAAAAAAAAAAAAAAAAForDNrPczW1rbJxXq2Ufj2egW_qf5X37SDKoVRNX7xS/img.png|CDM|1.3|{"originWidth":1600,"originHeight":682,"style":"alignCenter","filename":"03-hallucination.png","alt":"맞히지 못한 문항 가운데 틀린 답을 낸 비율 그래프. Helium xhigh 18%, Opus 5.5 max 50%, GPT-6.2 Sol max 55%"}_##]</div></div><p class="devlog-rich__caption">막대가 낮을수록 틀린 답을 덜 냈습니다. 모바일에서는 그래프를 좌우로 밀어 보세요.</p></div>
+<p>위 그래프는 맞히지 못한 문항만 놓고 계산한 비율이라, 전체 문항으로 계산한 표의 숫자보다 큽니다. Helium은 맞히지 못했을 때 18%만 틀린 답을 냈고, Opus 5.5는 50%, Sol은 55%였습니다. 나머지는 모른다고 하거나 일부만 답한 경우입니다.</p>
+<p>날짜나 통계처럼 틀리면 곤란한 내용은 Claude나 ChatGPT의 답을 Gemini에도 물어보고, 서로 다르면 출처를 찾아보면 됩니다.</p>
+<p>글쓰기는 점수로 고르기 어렵습니다. <a href="https://arena.ai/leaderboard/chat/text" style="color:#1a73e8;text-decoration:none;" target="_blank">아레나 일반 대화</a>에서 Opus 5.5는 1,504점, Helium은 1,496점으로 오차 범위 안에 있고, Sol은 1,465점입니다. Helium의 한국어 점수는 아직 없으니, 평소 쓰던 메일이나 보고서 하나를 똑같이 맡겨 비교해 보는 것이 빠릅니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="영상과-녹음-파일은-gemini-앱이-편리">
+<h2 id="영상과-녹음-파일은-gemini-앱이-편리">영상과 녹음 파일은 Gemini 앱이 편리</h2>
+<p>Claude 앱에는 문서와 이미지를 올릴 수 있지만, 지원 형식에 영상과 음성은 없습니다. ChatGPT에서 녹음 파일을 올리려면 유료 요금제가 필요하고, 영상 분석은 유료 요금제의 GPT-6.3 Astra로 할 수 있습니다. <a href="https://support.claude.com/en/articles/8241126-uploading-files-to-claude" style="color:#1a73e8;text-decoration:none;" target="_blank">Claude 지원 형식</a> · <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq" style="color:#1a73e8;text-decoration:none;" target="_blank">ChatGPT 안내</a></p>
+<p>Gemini 앱은 무료 계정에서도 영상은 5분, 음성은 10분까지 올릴 수 있습니다. Google AI Pro부터는 영상 1시간, 음성 3시간으로 늘어납니다. 짧은 회의 녹음에서 할 일을 뽑는 정도라면 무료로 시험해 볼 수 있습니다. <a href="https://support.google.com/gemini/answer/14903178?hl=ko" style="color:#1a73e8;text-decoration:none;" target="_blank">Gemini 파일 첨부 한도</a></p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="요금제별로-쓸-수-있는-모델">
+<h2 id="요금제별로-쓸-수-있는-모델">요금제별로 쓸 수 있는 모델</h2>
+<p>ChatGPT와 Gemini는 한국 페이지의 원화 가격, Claude는 한국에서 접속했을 때 나오는 부가세 포함 달러 가격입니다. 모두 월 결제 기준입니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>앱</th><th>무료</th><th>비교한 모델을 쓸 수 있는 요금제</th></tr></thead><tbody><tr><td>Gemini</td><td>Helium이나 경량 모델을 자동 선택</td><td>AI Plus 월 7,500원부터: Helium 직접 선택</td></tr><tr><td>Claude</td><td>Sonnet 5.5</td><td>Pro 월 $22: Opus 5.5 추가</td></tr><tr><td>ChatGPT</td><td>GPT-6 Luna</td><td>Plus 월 29,000원: GPT-6.2 Sol, GPT-6.3 Astra</td></tr></tbody></table></div>
+<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="google-plans" style="--rich-media-width:800px;--rich-mobile-scroll-width:700px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@unNRu/dJMcaanqYha/AAAAAAAAAAAAAAAAAAAAAIeRUlZ4fgp2WbSyCDNZ26KKVXKYT61OMzU-zaCIG26W/img.png|CDM|1.3|{"originWidth":1600,"originHeight":754,"style":"alignCenter","filename":"04-google-plans.png","alt":"Google AI 요금제 화면. AI Plus 월 7,500원, AI Pro 월 29,000원, AI Ultra 월 119,000원부터"}_##]</div></div><p class="devlog-rich__caption">한국에서 가입할 수 있는 Google AI 요금제입니다. 모바일에서는 화면을 좌우로 밀어 보세요.</p></div>
+<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="claude-plans" style="--rich-media-width:760px;--rich-mobile-scroll-width:700px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@Ob9dO/dJMcab7URwc/AAAAAAAAAAAAAAAAAAAAANfHjXAINITaGRTxtXSgxKe6GGFl9hWrpQD0akwOQo__/img.png|CDM|1.3|{"originWidth":1600,"originHeight":1200,"style":"alignCenter","filename":"06-claude-plans.png","alt":"Claude 개인 요금제 화면. 월 결제 기준 Pro 22달러, Max 110달러, Ultra 220달러"}_##]</div></div><p class="devlog-rich__caption">Claude Pro의 18.34달러는 연간 결제를 월로 나눈 가격이고, 월 결제는 22달러입니다. 모바일에서는 화면을 좌우로 밀어 보세요.</p></div>
+<p>Gemini 무료 채팅에서는 질문에 따라 경량 모델이 답할 수도 있습니다. 채팅에서 Helium을 직접 골라 비교하려면 AI Plus가 필요하고, 표의 세 유료 요금제 가운데 가장 저렴합니다. ChatGPT에는 월 13,000원인 Go도 있지만 채팅 기본 모델은 무료와 같은 GPT-6 Luna입니다. 다만 ChatGPT Plus에서는 종합 점수가 더 높은 GPT-6.3 Astra도 쓸 수 있고, 요금제마다 사용량 한도가 달라 가격만으로 비교하기는 어렵습니다. <a href="https://one.google.com/intl/ko_kr/about/google-ai-plans/" style="color:#1a73e8;text-decoration:none;" target="_blank">Google AI 요금제</a> · <a href="https://claude.com/pricing" style="color:#1a73e8;text-decoration:none;" target="_blank">Claude 요금제</a> · <a href="https://chatgpt.com/ko-KR/pricing/" style="color:#1a73e8;text-decoration:none;" target="_blank">ChatGPT 요금제</a> · <a href="https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt" style="color:#1a73e8;text-decoration:none;" target="_blank">ChatGPT 모델 안내</a></p>
+<p>아래는 구글이 안내한 요금제별 Gemini 모델입니다. 무료 계정도 여러 단계의 일을 맡기는 태스크 모드에서는 Helium을 쓸 수 있습니다.</p>
+<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="gemini-models" style="--rich-media-width:700px;--rich-mobile-scroll-width:700px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@b6l5fC/dJMcadkr9xg/AAAAAAAAAAAAAAAAAAAAACX90U4ZWUkLYtAPznu2sxraqr8B-kM6tMsp5Le7kV6l/img.png|CDM|1.3|{"originWidth":1468,"originHeight":936,"style":"alignCenter","filename":"05-gemini-models.png","alt":"요금제별 Gemini 모델 표. 미가입 계정은 채팅에서 자동 선택, 태스크에서 Helium 사용"}_##]</div></div><p class="devlog-rich__caption">‘자동’은 Helium과 경량 모델 중 하나를 질문에 맞춰 고르는 방식입니다. 모바일에서는 표를 좌우로 밀어 보세요.</p></div>
+<p>Gemini 앱에서 Helium을 직접 고르면 사고 수준이 ‘낮음’으로 시작합니다. 빠른 답에는 괜찮지만, Claude나 ChatGPT와 제대로 비교하려면 ‘높음’으로 바꾸고 같은 질문을 넣어 보세요. <a href="https://support.google.com/gemini/answer/18648722?hl=ko" style="color:#1a73e8;text-decoration:none;" target="_blank">Gemini 모델 안내</a></p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="api로-쓴다면-확인할-세-가지">
+<h2 id="api로-쓴다면-확인할-세-가지">API로 쓴다면 확인할 세 가지</h2>
+<p>100만 토큰당 입력과 출력 단가는 Helium이 $1.50와 $7.50, Opus 5.5가 $4와 $20, GPT-6.2 Sol이 $2와 $10입니다. 토큰은 AI가 글을 나눠 처리하는 단위입니다. 단가는 Helium이 가장 낮지만, Sol이 토큰을 적게 써서 실제 과제 비용은 앞의 표처럼 Sol이 더 저렴했습니다. <a href="https://ai.google.dev/gemini-api/docs/pricing" style="color:#1a73e8;text-decoration:none;" target="_blank">Gemini API 가격</a></p>
+<ul><li><strong>추론 강도:</strong> Helium을 medium으로 낮추면 비용은 줄지만 실수가 늘 수 있습니다. 업무 메모로 보고서를 쓰게 한 <a href="https://note.com/iam_lima/n/nc277a7d2d9c8?hl=en" style="color:#1a73e8;text-decoration:none;" target="_blank">공개 실험</a>에서 high는 잘못된 요일을 세 번 모두 지적했고, medium은 세 번 중 두 번 본문에서 바로잡지 못했습니다.</li><li><strong>PDF:</strong> Helium은 기본 설정에서 PDF를 이미지로만 읽습니다. 숫자가 작은 정산표나 계약서는 <code style="background:#f0f0f0;border-radius:3px;padding:2px 5px;font-family:Menlo,Consolas,monospace;font-size:0.92em;">content_layers</code>를 <code style="background:#f0f0f0;border-radius:3px;padding:2px 5px;font-family:Menlo,Consolas,monospace;font-size:0.92em;">["page_image", "page_text"]</code>로 지정해 텍스트도 함께 보내는 편이 안전합니다. <a href="https://aistudio.google.com/docs/whats-new-gemini-helium#migrate-from-gemini-4-hydrogen" style="color:#1a73e8;text-decoration:none;" target="_blank">PDF 설정 안내</a></li><li><strong>무료 등급:</strong> 무료 등급에 보낸 내용은 구글의 제품 개선에 쓰일 수 있습니다. 회사 자료는 유료 등급에서 처리해야 합니다.</li></ul>
+<p><a href="https://dop3n.tistory.com/entry/Gemini-4-Hydrogen-%EB%B9%84%EA%B5%90-Claude-Sonnet-55%C2%B7GPT-61-Terra%EC%99%80-%EC%84%B1%EB%8A%A5%C2%B7%EA%B0%80%EA%B2%A9-%EC%B0%A8%EC%9D%B4" style="color:#1a73e8;text-decoration:none;" target="_blank">지난달 소개한 Gemini 4 Hydrogen</a>을 API로 쓰고 있었다면 단가가 같은 Helium으로 옮길 만합니다. AA 평가에서는 medium 이상의 같은 추론 강도일 때 점수가 3~5점 높고 시간은 21~27% 짧았습니다. 다만 가장 높은 강도에서 맞히지 못한 문항에 틀린 답을 낸 비율은 8%에서 18%로 늘었으니, 사실 확인이 중요한 작업은 옮기기 전에 결과를 비교해 보세요.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="참고-자료">
+<h2 id="참고-자료">참고 자료</h2>
+<ul><li>구글 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" style="color:#1a73e8;text-decoration:none;" target="_blank">Helium 발표</a> · <a href="https://aistudio.google.com/docs/whats-new-gemini-helium" style="color:#1a73e8;text-decoration:none;" target="_blank">개발자 안내</a> · <a href="https://support.google.com/gemini/answer/18648722?hl=ko" style="color:#1a73e8;text-decoration:none;" target="_blank">앱 모델 안내</a> · <a href="https://ai.google.dev/gemini-api/docs/pricing" style="color:#1a73e8;text-decoration:none;" target="_blank">API 가격</a></li><li>앤트로픽 <a href="https://claude.com/pricing" style="color:#1a73e8;text-decoration:none;" target="_blank">Claude 요금제와 API 가격</a> · OpenAI <a href="https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt" style="color:#1a73e8;text-decoration:none;" target="_blank">ChatGPT 모델 안내</a></li><li>Artificial Analysis <a href="https://artificialanalysis.ai/articles/gemini-helium" style="color:#1a73e8;text-decoration:none;" target="_blank">Helium 평가 글</a> · <a href="https://artificialanalysis.ai/models/gemini-helium" style="color:#1a73e8;text-decoration:none;" target="_blank">Helium</a> · <a href="https://artificialanalysis.ai/models/claude-opus-5-5" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.5</a> · <a href="https://artificialanalysis.ai/models/gpt-6-2-sol" style="color:#1a73e8;text-decoration:none;" target="_blank">GPT-6.2 Sol</a> · <a href="https://artificialanalysis.ai/evaluations/omniscience" style="color:#1a73e8;text-decoration:none;" target="_blank">지식 문제 평가</a></li><li>AI 아레나 <a href="https://arena.ai/leaderboard/chat/text" style="color:#1a73e8;text-decoration:none;" target="_blank">일반 대화</a> · <a href="https://arena.ai/leaderboard/code/webdev" style="color:#1a73e8;text-decoration:none;" target="_blank">웹 개발</a></li><li>사용자 실험 <a href="https://note.com/iam_lima/n/nc277a7d2d9c8?hl=en" style="color:#1a73e8;text-decoration:none;" target="_blank">Helium·Hydrogen·Neon 비교</a></li></ul>
+</section>
+</article>
