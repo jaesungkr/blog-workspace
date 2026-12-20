@@ -13,7 +13,7 @@ Gemini Helium은 구글이 2026년 12월 18일 공개한 AI 모델입니다. 독
 
 ### 종합 점수는 비슷, 비용은 10배 넘게 차이
 
-Opus 5.5와 GPT-6.2 Sol은 월 3만 원 안팎의 Claude Pro와 ChatGPT Plus에서 쓸 수 있는 모델입니다. 두 회사의 최상위 모델은 아닙니다. Claude Fable 5.2와 GPT-6.3 Astra는 같은 평가에서 각각 62점과 61점으로 Helium보다 높습니다.
+Opus 5.5와 GPT-6.2 Sol은 월 3만 원 안팎의 Claude Pro와 ChatGPT Plus에서 쓸 수 있는 모델입니다. 두 회사의 최상위 모델인 Claude Fable 5.2와 GPT-6.3 Astra는 같은 평가에서 각각 62점과 61점으로 Helium보다 높습니다.
 
 독립 평가 기관 Artificial Analysis(AA)는 코딩, 업무, 과학 등 9개 평가를 묶어 종합 점수를 매기고 과제 하나에 든 시간과 비용도 공개합니다. 추론 강도는 AI가 답하기 전에 얼마나 깊이 생각할지 정하는 설정입니다. 12월 20일에 확인한 결과입니다.
 
@@ -32,7 +32,7 @@ Opus 5.5와 GPT-6.2 Sol은 월 3만 원 안팎의 Claude Pro와 ChatGPT Plus에�
 
 ### 코딩은 Opus, 업무 자동화와 사실 확인은 Helium
 
-종합 점수가 비슷해도 작업별로는 차이가 큽니다. 아래는 AA가 세 모델을 모두 가장 높은 추론 강도로 돌린 결과입니다. 마지막 줄만 낮을수록 좋습니다.
+종합 점수가 비슷해도 작업별로는 차이가 큽니다. 아래는 AA가 세 모델을 모두 가장 높은 추론 강도로 돌린 결과입니다. 마지막 줄은 AA가 공개한 정답률과 환각률로 계산한 값이고, 이 줄만 낮을수록 좋습니다.
 
 | 평가한 작업 | Gemini Helium | Claude Opus 5.5 | GPT-6.2 Sol |
 |---|---:|---:|---:|
@@ -43,19 +43,19 @@ Opus 5.5와 GPT-6.2 Sol은 월 3만 원 안팎의 Claude Pro와 ChatGPT Plus에�
 | 지식 문제 정답 (AA-Omniscience) | 56% | **66%** | 62% |
 | 지식 문제 오답 | **8%** | 17% | 21% |
 
-코딩에서는 Opus 5.5가 앞섭니다. 이용자가 두 결과물을 나란히 보고 투표하는 [AI 아레나의 웹 개발 순위](https://arena.ai/leaderboard/code/webdev)에서도 Opus 5.5는 1,819점, Helium과 Sol은 1,755점이었습니다. Claude Code로 개발하고 있다면 모델을 바꾸기보다 [작업에 맞게 Effort를 조절하는 것](https://dop3n.tistory.com/entry/Claude-모델-비교-및-Effort)부터 해 볼 만합니다.
+가장 높은 추론 강도에서는 Opus 5.5가 코딩에서 앞섭니다. 이용자가 두 결과물을 나란히 보고 투표하는 [AI 아레나의 웹 개발 순위](https://arena.ai/leaderboard/code/webdev)에서도 Opus 5.5는 1,819점, Helium과 Sol은 1,755점이었습니다. Claude Code로 개발하고 있다면 모델을 바꾸기보다 [작업에 맞게 Effort를 조절하는 것](https://dop3n.tistory.com/entry/Claude-모델-비교-및-Effort)부터 해 볼 만합니다.
 
-Helium의 강점은 여러 도구를 오가며 정해진 일을 처리하는 업무 자동화입니다. 같은 평가에서 Opus 5.5와 Sol을 16%포인트 넘게 앞섰습니다. 다만 일부만 해낸 과제도 부분 점수로 인정한 결과라, 맡긴 일의 85%를 끝까지 마쳤다는 뜻은 아닙니다.
+Helium의 강점은 여러 도구를 오가며 정해진 일을 처리하는 업무 자동화입니다. 같은 평가에서 Opus 5.5와 Sol을 16%포인트 넘게 앞섰습니다. 이 점수에는 일부만 해낸 과제에 준 부분 점수도 들어 있습니다.
 
 지식 문제에서는 Opus 5.5가 가장 많이 맞혔습니다. Helium은 덜 맞힌 대신 **틀린 답이 전체 문항의 8%로 가장 적었습니다.**
 
 ![정답이 아닌 응답 가운데 틀린 답의 비율을 모델별로 비교한 Artificial Analysis 그래프](assets/gemini-helium/03-hallucination.png)
 
-위 그래프는 전체 문항이 아니라 맞히지 못한 문항만 놓고 계산해서 표의 숫자보다 큽니다. Helium은 맞히지 못했을 때 18%만 틀린 답을 냈고, Opus 5.5는 50%, Sol은 55%였습니다. 나머지는 모른다고 하거나 일부만 답한 경우입니다.
+위 그래프는 맞히지 못한 문항만 놓고 계산한 비율이라, 전체 문항으로 계산한 표의 숫자보다 큽니다. Helium은 맞히지 못했을 때 18%만 틀린 답을 냈고, Opus 5.5는 50%, Sol은 55%였습니다. 나머지는 모른다고 하거나 일부만 답한 경우입니다.
 
 날짜나 통계처럼 틀리면 곤란한 내용은 Claude나 ChatGPT의 답을 Gemini에도 물어보고, 서로 다르면 출처를 찾아보면 됩니다.
 
-글쓰기는 점수로 고르기 어렵습니다. [아레나 일반 대화](https://arena.ai/leaderboard/chat/text)에서 Opus 5.5는 1,504점, Helium은 1,496점으로 오차 범위 안에 있고, Sol은 1,465점입니다. 최신 모델의 한국어 점수는 아직 모이지 않았으니, 평소 쓰던 메일이나 보고서 하나를 똑같이 맡겨 비교해 보는 것이 빠릅니다.
+글쓰기는 점수로 고르기 어렵습니다. [아레나 일반 대화](https://arena.ai/leaderboard/chat/text)에서 Opus 5.5는 1,504점, Helium은 1,496점으로 오차 범위 안에 있고, Sol은 1,465점입니다. Helium의 한국어 점수는 아직 없으니, 평소 쓰던 메일이나 보고서 하나를 똑같이 맡겨 비교해 보는 것이 빠릅니다.
 
 ### 영상과 녹음 파일은 Gemini 앱이 편리
 
@@ -67,7 +67,7 @@ Gemini 앱은 무료 계정에서도 영상은 5분, 음성은 10분까지 올�
 
 ChatGPT와 Gemini는 한국 페이지의 원화 가격, Claude는 한국에서 접속했을 때 나오는 부가세 포함 달러 가격입니다. 모두 월 결제 기준입니다.
 
-| 앱 | 무료 | 기본 유료 요금제 |
+| 앱 | 무료 | 비교한 모델을 쓸 수 있는 요금제 |
 |---|---|---|
 | Gemini | Helium이나 경량 모델을 자동 선택 | AI Plus 월 7,500원부터: Helium 직접 선택 |
 | Claude | Sonnet 5.5 | Pro 월 $22: Opus 5.5 추가 |
@@ -77,7 +77,7 @@ ChatGPT와 Gemini는 한국 페이지의 원화 가격, Claude는 한국에서 �
 
 ![Claude 개인 요금제 화면. 월 결제 기준 Pro 22달러, Max 110달러, Ultra 220달러](assets/gemini-helium/06-claude-plans.png)
 
-Gemini 무료 채팅에서는 질문에 따라 경량 모델이 답할 수도 있습니다. 채팅에서 Helium을 직접 골라 비교하려면 AI Plus가 필요하고, 세 앱의 기본 유료 요금제 가운데 가장 저렴합니다. 다만 ChatGPT Plus에서는 종합 점수가 더 높은 GPT-6.3 Astra도 쓸 수 있고, 요금제마다 사용량 한도가 달라 가격만으로 비교하기는 어렵습니다. [Google AI 요금제](https://one.google.com/intl/ko_kr/about/google-ai-plans/) · [Claude 요금제](https://claude.com/pricing) · [ChatGPT 요금제](https://chatgpt.com/ko-KR/pricing/) · [ChatGPT 모델 안내](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
+Gemini 무료 채팅에서는 질문에 따라 경량 모델이 답할 수도 있습니다. 채팅에서 Helium을 직접 골라 비교하려면 AI Plus가 필요하고, 표의 세 유료 요금제 가운데 가장 저렴합니다. ChatGPT에는 월 13,000원인 Go도 있지만 채팅 기본 모델은 무료와 같은 GPT-6 Luna입니다. 다만 ChatGPT Plus에서는 종합 점수가 더 높은 GPT-6.3 Astra도 쓸 수 있고, 요금제마다 사용량 한도가 달라 가격만으로 비교하기는 어렵습니다. [Google AI 요금제](https://one.google.com/intl/ko_kr/about/google-ai-plans/) · [Claude 요금제](https://claude.com/pricing) · [ChatGPT 요금제](https://chatgpt.com/ko-KR/pricing/) · [ChatGPT 모델 안내](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
 
 아래는 구글이 안내한 요금제별 Gemini 모델입니다. 무료 계정도 여러 단계의 일을 맡기는 태스크 모드에서는 Helium을 쓸 수 있습니다.
 
@@ -93,7 +93,7 @@ Gemini 앱에서 Helium을 직접 고르면 사고 수준이 ‘낮음’으로 
 - **PDF:** Helium은 기본 설정에서 PDF를 이미지로만 읽습니다. 숫자가 작은 정산표나 계약서는 `content_layers`를 `["page_image", "page_text"]`로 지정해 텍스트도 함께 보내는 편이 안전합니다. [PDF 설정 안내](https://aistudio.google.com/docs/whats-new-gemini-helium#migrate-from-gemini-4-hydrogen)
 - **무료 등급:** 무료 등급에 보낸 내용은 구글의 제품 개선에 쓰일 수 있습니다. 회사 자료는 유료 등급에서 처리해야 합니다.
 
-[지난달 소개한 Gemini 4 Hydrogen](https://dop3n.tistory.com/entry/Gemini-4-Hydrogen-%EB%B9%84%EA%B5%90-Claude-Sonnet-55%C2%B7GPT-61-Terra%EC%99%80-%EC%84%B1%EB%8A%A5%C2%B7%EA%B0%80%EA%B2%A9-%EC%B0%A8%EC%9D%B4)을 API로 쓰고 있었다면 단가가 같은 Helium으로 옮길 만합니다. AA 평가에서는 같은 추론 강도일 때 점수가 3~5점 높고 시간은 21~27% 짧았습니다.
+[지난달 소개한 Gemini 4 Hydrogen](https://dop3n.tistory.com/entry/Gemini-4-Hydrogen-%EB%B9%84%EA%B5%90-Claude-Sonnet-55%C2%B7GPT-61-Terra%EC%99%80-%EC%84%B1%EB%8A%A5%C2%B7%EA%B0%80%EA%B2%A9-%EC%B0%A8%EC%9D%B4)을 API로 쓰고 있었다면 단가가 같은 Helium으로 옮길 만합니다. AA 평가에서는 medium 이상의 같은 추론 강도일 때 점수가 3~5점 높고 시간은 21~27% 짧았습니다. 다만 가장 높은 강도에서 맞히지 못한 문항에 틀린 답을 낸 비율은 8%에서 18%로 늘었으니, 사실 확인이 중요한 작업은 옮기기 전에 결과를 비교해 보세요.
 
 ### 참고 자료
 
