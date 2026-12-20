@@ -1,17 +1,48 @@
 {
   "url": "https://dop3n.tistory.com/181",
   "published_at": "2026-11-17T22:08:30+09:00",
-  "revised_date_kst": "2026-12-10",
+  "revised_date_kst": "2026-12-20",
   "visibility": "public",
-  "snapshot": "Published title and text in Markdown. The supplemental HTML preserves the ten exam cards, hELLO heading override, 640 px body-photo styling and 17-row timeline. The native photo token stays in the Tistory editor.",
+  "snapshot": "Published title and text in Markdown. The supplemental HTML preserves the ten exam cards, hELLO heading override, 640 px body-photo styling and 18-row timeline. The native photo token stays in the Tistory editor.",
   "sha256": {
-    "article.md": "aa7f0597e9a54ef67a420483a382d0b001947657490f7630e4084e28ca3221c6",
+    "article.md": "3002da78ff0e660e9d5160e4a1e59de261bbfbf72701e07529fcbafa0bc41b80",
     "assets/exam-smart-glasses.png": "5661756921681ad3677b7dfea7f34e865b7ee2a77fef0799de1fee4da9b1d130",
-    "cards-published.html": "75cd2e579cf908aa472347f169b7da1dd597c5c584cacf3959294e35cc502529"
+    "cards-published.html": "d99ebcd525c995d3ae76ac4c03dc3dce348d45e24d8f78e5906f87822e61420a"
   },
   "representative_image": "assets/exam-smart-glasses.png",
   "layout_source": "cards-published.html",
   "latest_revision_verification": {
+    "confirmed_by": "Codex authenticated Mac Chrome editor readback, Tistory preview and reloaded numeric public page",
+    "date_kst": "2026-12-20",
+    "archive_verified_at_utc": "2026-12-20T08:18:15+00:00",
+    "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
+    "published_at": "2026-11-17T22:08:30+09:00",
+    "change": "Updated promulgation and commencement language and added the December 17 CSAT decisions. Distinguished 475 reviewed cases (6, 88 and 381) from 474 interim detections, including 112 smart-device cases.",
+    "notice_date": "2026-12-17",
+    "exam_cards": 10,
+    "history_rows": 18,
+    "new_row_date": "2026-12-17",
+    "new_row_occurrences": 1,
+    "prior_history_rows_preserved": 17,
+    "original_entry_slug_preserved": true,
+    "body_photo_id": "bo8qDA",
+    "og_representative_image_id": "dm3bmU",
+    "guarded_body_replacements": 5,
+    "native_editor_chars_before": 42536,
+    "native_editor_chars_after": 43357,
+    "editor_readback_matched": true,
+    "inverse_patch_restored_original": true,
+    "source_verification": {
+      "skill": "dev-log-rich-post-workspace-v2",
+      "prose_polish": "Dambaek v0.3.0",
+      "independent_reviewer": "Codex source_review",
+      "source_result": "pass",
+      "handoff_sha256": "a7178126f8d4ff9bb68cc77c0431e13de169f1153876e4be117a79e776cc1566",
+      "reviewed_article_content_sha256": "806d87702606df98a82900e3996197fecaa9674115ed39771b5f0deba6f50078",
+      "editor_patch_sha256": "215b85e12e1ebb535f6b974ea122b9f0301749b01f697eb4de65674cb6452fbd"
+    }
+  },
+  "previous_revision_verification": {
     "confirmed_by": "Dot authenticated editor readback, preview and fresh public-page verification",
     "date_kst": "2026-12-10",
     "archive_verified_at_utc": "2026-12-10T12:54:18+00:00",
@@ -38,39 +69,6 @@
       "published_and_reviewed_markdown_body_sha256": "b04e2f73b7b6e3ab75551dc45c9ea83d1a16aedb4e39fa9b72e654125a49af68",
       "editor_patch_sha256": "b585f09da5bcfd3f231ea36d65a40f365bf3fc1c835e533e9f655c70df14d512",
       "note": "The published Markdown body matches the source handoff. Replaying the eight verified editor operations against the previous supplemental HTML reproduces the archived layout."
-    }
-  },
-  "previous_revision_verification": {
-    "confirmed_by": "Dot authenticated editor readback and fresh public-page DOM",
-    "date_kst": "2026-12-06",
-    "archive_verified_at_utc": "2026-12-06T14:46:49+00:00",
-    "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
-    "published_at": "2026-11-17T22:08:30+09:00",
-    "change": "Inserted the 2027 bar exam navigation link, exam card and November 30 Ministry of Justice notice row immediately after the December 4 university finals row.",
-    "notice_date": "2026-11-30",
-    "exam_cards": 10,
-    "history_rows": 16,
-    "new_row_date": "2026-11-30",
-    "new_row_occurrences": 1,
-    "new_card_occurrences": 1,
-    "new_card_anchor": "제16회-변호사시험",
-    "new_intro_link_occurrences": 1,
-    "new_card_official_links": 2,
-    "body_photo_id": "bo8qDA",
-    "og_representative_image_id": "dm3bmU",
-    "guarded_body_insertions": 3,
-    "editor_readback_matched": true,
-    "inverse_patch_restored_original": true,
-    "source_verification": {
-      "skill": "dev-log-rich-post-workspace-v2",
-      "prose_polish": "Dambaek v0.3.0",
-      "independent_reviewer": "Codex source_review",
-      "source_result": "pass",
-      "handoff_sha256": "64be9594f5e5ab108ec5cbf7a50049e6608157d0bebc74a681715f3e7fa876b5",
-      "reviewed_article_content_sha256": "464f5badd396134eff83a39a529ca5af808f13383701b3f6eed443bbe79a7077",
-      "published_and_reviewed_markdown_body_sha256": "26ac529405cf550125d676ccc7885920fc88a83d58b32a7faef485c950f27d9b",
-      "editor_patch_sha256": "238ec174659b3cca4dcc2d27dcfe027333438522cc580feaf824f065fde24e24",
-      "note": "Archived title and body match the reviewed source. The supplemental layout reproduces the three verified insertions using the archive’s existing HTML serialization."
     }
   },
   "revision_history": [
@@ -188,6 +186,39 @@
         "published_and_reviewed_markdown_body_sha256": "7bb31d43e712a5ff78b8b8ec624d0c555f39a2fa36c890f50b710404adae9234",
         "editor_patch_sha256": "a53c1abfb0a035d2defe4fda3925981ef09986945842417360969ad0ce35c49e",
         "note": "The title and body match the reviewed source. The supplemental HTML uses its existing table markup. In the native editor the December 4 row was inserted after the line-separated table header and tbody boundary, before the November 30 row."
+      }
+    },
+    {
+      "confirmed_by": "Dot authenticated editor readback and fresh public-page DOM",
+      "date_kst": "2026-12-06",
+      "archive_verified_at_utc": "2026-12-06T14:46:49+00:00",
+      "title": "시험장 AI 규제, 수능·토익·임용시험에서 달라진 점",
+      "published_at": "2026-11-17T22:08:30+09:00",
+      "change": "Inserted the 2027 bar exam navigation link, exam card and November 30 Ministry of Justice notice row immediately after the December 4 university finals row.",
+      "notice_date": "2026-11-30",
+      "exam_cards": 10,
+      "history_rows": 16,
+      "new_row_date": "2026-11-30",
+      "new_row_occurrences": 1,
+      "new_card_occurrences": 1,
+      "new_card_anchor": "제16회-변호사시험",
+      "new_intro_link_occurrences": 1,
+      "new_card_official_links": 2,
+      "body_photo_id": "bo8qDA",
+      "og_representative_image_id": "dm3bmU",
+      "guarded_body_insertions": 3,
+      "editor_readback_matched": true,
+      "inverse_patch_restored_original": true,
+      "source_verification": {
+        "skill": "dev-log-rich-post-workspace-v2",
+        "prose_polish": "Dambaek v0.3.0",
+        "independent_reviewer": "Codex source_review",
+        "source_result": "pass",
+        "handoff_sha256": "64be9594f5e5ab108ec5cbf7a50049e6608157d0bebc74a681715f3e7fa876b5",
+        "reviewed_article_content_sha256": "464f5badd396134eff83a39a529ca5af808f13383701b3f6eed443bbe79a7077",
+        "published_and_reviewed_markdown_body_sha256": "26ac529405cf550125d676ccc7885920fc88a83d58b32a7faef485c950f27d9b",
+        "editor_patch_sha256": "238ec174659b3cca4dcc2d27dcfe027333438522cc580feaf824f065fde24e24",
+        "note": "Archived title and body match the reviewed source. The supplemental layout reproduces the three verified insertions using the archive’s existing HTML serialization."
       }
     }
   ]
