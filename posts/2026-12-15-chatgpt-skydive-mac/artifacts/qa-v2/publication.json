@@ -35,5 +35,65 @@
     "author_approved": true,
     "verification": "공개 글 제목과 og:title이 일치합니다. 저장 전후 편집기 본문 24,337자가 동일하며 글 주소, 대표 이미지, 발행 시각, 카테고리와 공개 설정을 유지했습니다.",
     "macos_final_page_qa": "not_rerun"
+  },
+  "product_revision": {
+    "verified_on": "2026-12-20",
+    "scope": "Windows 지원과 Mac 요구 사양, 요금제별 한시 체험, 계정 확인 및 공유 한도 설명. 기존 공개본 세 문단을 다섯 문단으로 교체했습니다.",
+    "previous_editor_sha256": "d2c859792c53db7921cfca73b3bbbc0ebd7ec3a9254bdf7fa364000c010c1b59",
+    "submitted_editor_sha256": "57822d77c43ea32893c366a89deea4e2d3da5a5a319da6d8247f2ec8dcb6ddca",
+    "archive_markdown_sha256": "286ffc1155fa4cb3b60936fb703a5c53f9203455a58cb36cd9fad8dcf8900a70",
+    "public_text_sha256": "e7784e2b1698b715e8b23aa27f81cbf973f87313d7984eb158d8e96f5fb04602",
+    "public_text_normalization": "게시물 .contents_style의 innerText에서 연속 공백 문자를 공백 한 칸으로 바꾸고 양 끝 공백을 제거한 UTF-8입니다. 목차, 두 인용문, 이미지 설명, 표와 끝의 링크 카드를 포함합니다.",
+    "public_paragraphs_sha256": "e1d8d5311667dee5ab3388c4403f889cddeb5d937ac55bbc5adfe2a201ac002b",
+    "public_paragraphs_normalization": "공개 .devlog-rich 안의 p,h2,li,td,th,figcaption 요소의 innerText를 순서대로 trim한 뒤 빈 항목을 빼고 LF로 이은 66개 항목입니다.",
+    "verification": "편집기에서 세 영역을 원복하면 이전 원문과 일치했습니다. 데스크톱 및 360px 미리보기에서 표 한 개와 사진 다섯 장을 확인했습니다. 공개 주소와 고유주소에서 수정 문구 및 기존 본문을 대조했습니다. 제목, 발행 시각, 카테고리와 대표 이미지를 유지했습니다.",
+    "archive_scope": "article.md는 기존 공개 서론과 체험 절까지 포함한 최신 본문입니다. 체험 사진 세 장은 원문 링크와 위치를 보존했습니다. 상위의 제출 해시, 보관 HTML과 초기 QA는 최초 발행 당시 자료입니다. 이번 저장의 서명된 편집기 HTML과 사진 파일은 포함하지 않았습니다.",
+    "formal_v2_revalidation": "not_rerun",
+    "experience_media": {
+      "url": "https://dop3n.tistory.com/196#tideline-section-1",
+      "position": "마지막 체험 문단 다음, Meet Skydive 링크 카드 앞",
+      "binary_archived": false,
+      "photos": [
+        {
+          "order_in_post": 3,
+          "description": "챗GPT 대화와 스크린샷 첨부",
+          "original": [
+            1552,
+            1366
+          ],
+          "decoded": [
+            1280,
+            1126
+          ],
+          "alt": ""
+        },
+        {
+          "order_in_post": 4,
+          "description": "맥의 손쉬운 사용과 Skydive 권한 설정",
+          "original": [
+            2228,
+            1734
+          ],
+          "decoded": [
+            1280,
+            996
+          ],
+          "alt": "macOS 손쉬운 사용 목록과 Skydive 권한 설정 화면. Accessibility는 Done, Screen Recording은 Allow로 표시됨."
+        },
+        {
+          "order_in_post": 5,
+          "description": "티스토리 편집기 위의 음성 답변",
+          "original": [
+            2356,
+            1950
+          ],
+          "decoded": [
+            1280,
+            1059
+          ],
+          "alt": ""
+        }
+      ]
+    }
   }
 }
