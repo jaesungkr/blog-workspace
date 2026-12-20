@@ -1,13 +1,13 @@
 ---
-title: "2026년 12월 AI 모델 비교, GPT·Claude·Gemini 순위와 작업별 추천"
+title: "2026년 AI 모델 총정리, GPT·Claude·Gemini 순위와 작업별 추천"
 slug: ai-models-2026
 date: 2026-12-20
 category: "Log"
 subcategory: "AI 모델 · 비교"
 status: reviewing
 tags: [AI 모델 비교, AI 아레나, GPT-6.3 Astra, Claude Fable 5.2, Gemini 4 Carbon, Gemini Helium]
-summary: "2026년 12월 기준 GPT·Claude·Gemini 주요 모델 8개를 AI 아레나와 외부 평가 점수로 비교하고, 작업별로 먼저 쓸 모델을 정리했습니다."
-hero_image: assets/arena-scores-20261220.png
+summary: "2026년에 나온 GPT·Claude·Gemini 주요 모델 8개를 AI 아레나와 외부 평가 점수로 비교하고, 작업별로 먼저 쓸 모델을 정리했습니다."
+hero_image: assets/ai-models-2026-hero-v1.png
 published_url: ""
 sources:
   - https://arena.ai/leaderboard
@@ -17,7 +17,7 @@ sources:
   - https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 ---
 
-2026년 12월 기준 GPT·Claude·Gemini 주요 모델 8개를 AI 아레나와 외부 평가 점수로 비교하고, 작업별 추천을 정리했습니다.
+2026년에 나온 GPT·Claude·Gemini 주요 모델 8개를 AI 아레나와 외부 평가 점수로 비교하고, 작업별 추천을 정리했습니다.
 
 1위는 평가마다 달랐습니다. 일반 대화와 웹 개발에서는 GPT-6.3 Astra가, 여러 단계를 맡기는 에이전트 작업에서는 Claude Fable 5.2가 앞섰습니다. 틀린 답을 가장 적게 낸 모델은 Gemini 4 Carbon이었습니다. 그래서 맡길 일에 가까운 평가를 기준으로 모델을 골랐습니다.
 

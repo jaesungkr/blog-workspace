@@ -1,0 +1,79 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:P;font-weight:800;src:local("Pretendard ExtraBold"),local("Pretendard-ExtraBold")}
+@font-face{font-family:P;font-weight:700;src:local("Pretendard Bold"),local("Pretendard-Bold")}
+@font-face{font-family:P;font-weight:600;src:local("Pretendard SemiBold"),local("Pretendard-SemiBold")}
+body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id="c" width="1672" height="941"></canvas>
+<script>
+const W=1672,H=941,load=s=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=s});
+const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+(async()=>{
+const [fi,g,gem,book,gpt]=await Promise.all(['f.png','g.png','gem.png','book.png','gpt.png'].map(load));
+await Promise.all(['800 90px P','700 40px P','600 30px P'].map(f=>document.fonts.load(f,'가A')));
+// 1) 배경판: 기존 이미지 두 장에서 가려지지 않은 아치, 기둥, 바닥만 모아 다시 조합
+const get=im=>{const k=mk(W,H),t=k.getContext('2d');t.drawImage(im,0,0);return t.getImageData(0,0,W,H).data};
+const fd=get(fi),gd=get(g);
+const sm=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)};
+const px=(A,x,y,c)=>A[(Math.max(0,Math.min(H-1,y|0))*W+Math.max(0,Math.min(W-1,x|0)))*4+c];
+const bi=(A,x,y,c)=>{const x0=Math.floor(x),y0=Math.floor(y),u=x-x0,v=y-y0;return (px(A,x0,y0,c)*(1-u)+px(A,x0+1,y0,c)*u)*(1-v)+(px(A,x0,y0+1,c)*(1-u)+px(A,x0+1,y0+1,c)*u)*v};
+// 중앙의 VS 글자를 좌우 색으로 지움
+for(let y=498;y<584;y++)for(let x=776;x<904;x++){const t=(x-776)/128,e=sm(498,508,y)*(1-sm(574,584,y));for(let c=0;c<3;c++){let l=0,r=0;for(let k=1;k<10;k++){l+=px(fd,776-k,y,c);r+=px(fd,904+k,y,c)}const i=(y*W+x)*4+c;fd[i]=fd[i]*(1-e)+(l/9*(1-t)+r/9*t)*e}}
+for(let y=400;y<660;y++)for(let x=640;x<790;x++){const e=sm(405,450,y)*(1-sm(730,790,x));for(let c=0;c<3;c++){const i=(y*W+x)*4+c;fd[i]=fd[i]*(1-e)+px(fd,Math.min(978,1656-x),y,c)*e}}
+// 값 노이즈로 옅은 안개 결을 만듦
+const N=(x,y)=>{const h=(a,b)=>{const s=Math.sin(a*127.1+b*311.7)*43758.5453;return s-Math.floor(s)};const a=Math.floor(x),b=Math.floor(y),u=sm(0,1,x-a),v=sm(0,1,y-b);return (h(a,b)*(1-u)+h(a+1,b)*u)*(1-v)+(h(a,b+1)*(1-u)+h(a+1,b+1)*u)*v};
+const fog=(x,y)=>N(x/190,y/95)*.5+N(x/90+7,y/46)*.3+N(x/42+3,y/22)*.2-.5;
+const avg=(A,x0,x1,y0,y1)=>{const r=[0,0,0];let n=0;for(let y=y0;y<y1;y+=2)for(let x=x0;x<x1;x+=3){n++;for(let c=0;c<3;c++)r[c]+=px(A,x,y,c)}return r.map(v=>v/n)};
+const top=avg(fd,220,620,80,112),mid=avg(fd,712,940,420,470);
+// 바닥: 행마다 깨끗한 중앙 띠의 평균 밝기를 쓰고, 질감은 중앙 띠를 거울처럼 이어 붙임
+const fx0=742,fx1=968,row=[];for(let y=640;y<H;y++)row[y]=avg(fd,fx0,fx1,y,y+1);
+const rs=[];for(let y=640;y<H;y++){const r=[0,0,0];let n=0;for(let k=-5;k<=5;k++){const q=row[Math.max(644,Math.min(H-1,y+k))];n++;for(let c=0;c<3;c++)r[c]+=q[c]}rs[y]=r.map(v=>v/n)}
+const bl=mk(W,H),bb=bl.getContext('2d');bb.filter='blur(14px)';bb.drawImage(fi,0,0);const bd=bb.getImageData(0,0,W,H).data;
+const mir=x=>{const w=fx1-fx0;let t=((x-fx0)%(2*w)+2*w)%(2*w);return fx0+(t<w?t:2*w-1-t)};
+const pc=mk(W,H),p=pc.getContext('2d'),id=p.createImageData(W,H),d=id.data;
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647-.5;
+for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*4,nz=rnd()*3;d[i+3]=255;
+ const side=x<836,bx=side?(x-160)/530:(1523-x)/540;               // 양옆 공간 안의 위치 0~1
+ const sx=side?938-bx*200:738+bx*200;                              // 아치 안 풍경을 넓게 펼쳐 씀
+ const cw=14+70*sm(470,560,y),cen=sm(680,680+cw,x)*(1-sm(978-cw,978,x));
+ for(let c=0;c<3;c++){
+  let v=top[c]+(mid[c]*.80-top[c])*sm(110,430,y)+fog(x,y)*26*sm(60,300,y);
+  const land=bi(fd,sx,y,c)*.86;v=v*(1-sm(375,470,y))+land*sm(375,470,y);
+  if(y<122){const k=1-sm(20,118,y);v=v*(1-k)+px(fd,x,y,c)*k}
+  v=v*(1-cen)+px(fd,x,y,c)*cen;
+  if(y>640){const m=mir(x),j=x>fx0&&x<fx1||y>800?x:m,hp=((px(fd,j,y,0)-px(bd,j,y,0))+(px(fd,j,y,1)-px(bd,j,y,1)))/2;
+   const fl=rs[y][c]*(1-.30*Math.pow(Math.abs(x-836)/836,1.6))+(hp>0?14*Math.tanh(hp/14):hp);const k=sm(642,656,y);v=v*(1-k)+fl*k}
+  // 기둥
+  const gx=x<836?x:1671-x,le=y<392?158:y<455?162:y<610?175:y<664?203:0;
+  const kk=le?(1-sm(le-3,le+2,gx))*(1-sm(655,664,y)):0;
+  if(kk)v=v*(1-kk)+px(gd,gx,y,c)*.80*kk;
+  d[i+c]=v+nz}}
+p.putImageData(id,0,0);
+const c=document.getElementById('c').getContext('2d');c.drawImage(pc,0,0);
+if(location.hash=='#plate'){document.title='done';return}
+// 2) 색 보정: 양쪽 밝기를 맞추고 제목 뒤를 어둡게 정리
+let q=c.createLinearGradient(0,0,0,H);q.addColorStop(0,'rgba(18,16,40,.62)');q.addColorStop(.27,'rgba(20,18,44,.52)');q.addColorStop(.45,'rgba(24,22,48,.22)');q.addColorStop(.62,'rgba(24,22,48,0)');
+c.fillStyle=q;c.fillRect(0,0,W,H);
+q=c.createRadialGradient(836,520,250,836,520,1050);q.addColorStop(0,'rgba(12,10,28,0)');q.addColorStop(1,'rgba(12,10,28,.5)');c.fillStyle=q;c.fillRect(0,0,W,H);
+// 3) 조형물: [이미지, 중심x, 바닥y, 배율, 원본 바닥y, 반사색]
+const base=806;
+const items=[[gpt,345,base,.88,424,'#f2b54a'],[gem,1331,base,.80,448,'#4a78f0'],[book,836,base+14,.80,437,'#a792ff']];
+for(const [im,cx,by,s,ib,col] of items){const w=im.width*s,h=im.height*s,x=cx-w/2,y=by-ib*s;
+ c.save();c.filter='blur(16px)';c.fillStyle='rgba(8,7,16,.62)';c.beginPath();c.ellipse(cx,by-6,w*.40,20,0,0,7);c.fill();c.restore();
+ const r=mk(Math.ceil(w),Math.ceil(h)),t=r.getContext('2d');t.translate(0,h);t.scale(1,-1);t.drawImage(im,0,0,w,h);t.setTransform(1,0,0,1,0,0);
+ t.globalCompositeOperation='destination-in';const off=(im.height-ib)*s;let f=t.createLinearGradient(0,off,0,off+130);f.addColorStop(0,'rgba(0,0,0,.42)');f.addColorStop(1,'rgba(0,0,0,0)');t.fillStyle=f;t.fillRect(0,0,w,h);
+ c.save();c.filter='blur(5px)';c.drawImage(r,x,by-off-4);c.restore();
+ c.save();c.filter='blur(5px)';c.fillStyle='rgba(6,5,14,.7)';c.beginPath();c.ellipse(cx,by-3,w*.26,6,0,0,7);c.fill();c.restore();
+ c.drawImage(im,x,y,w,h)}
+// 4) 글자
+c.textAlign='center';c.textBaseline='alphabetic';
+q=c.createRadialGradient(0,0,0,0,0,1);q.addColorStop(0,'rgba(22,18,46,.55)');q.addColorStop(1,'rgba(22,18,46,0)');c.save();c.translate(836,350);c.scale(210,62);c.fillStyle=q;c.beginPath();c.arc(0,0,1,0,7);c.fill();c.restore();
+const T=(s,x,y,f,col,sh=22)=>{c.font=f;c.shadowColor='rgba(10,8,26,.75)';c.shadowBlur=sh;c.shadowOffsetY=3;c.fillStyle=col;c.fillText(s,x,y);c.shadowColor='transparent'};
+T('2026 AI 모델 총정리',836,178,'800 128px P','#fff');
+T('순위 · 비용 · 작업별 추천',836,250,'600 46px P','#e6e1f7');
+T('GPT',345,372,'700 62px P','#ffd58a');T('Claude',836,372,'700 62px P','#d9d0ff');T('Gemini',1331,372,'700 62px P','#a9c4ff');
+if(location.hash=='#zoom'){const t=mk(W,H),u=t.getContext('2d');u.drawImage(c.canvas,0,0);c.drawImage(t,600,380,500,281,0,0,836,470);c.drawImage(t,1172,380,500,281,836,0,836,470);c.drawImage(t,0,660,500,281,0,470,836,471);c.drawImage(t,1000,660,500,281,836,470,836,471)}
+if(location.hash=='#thumb'){const t=mk(420,236),u=t.getContext('2d');u.imageSmoothingQuality='high';u.drawImage(c.canvas,0,0,420,236);c.fillStyle='#fff';c.fillRect(0,0,W,H);c.drawImage(t,20,20)}
+document.title='done';
+})();
+</script>

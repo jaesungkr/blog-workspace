@@ -1,4 +1,4 @@
-# 근거 기록: 2026년 12월 AI 모델 비교
+# 근거 기록: 2026년 AI 모델 총정리
 
 확인일: 2026-12-20 (KST). 확인 주체: Claude(Opus 5.5). 작성자가 직접 시험한 결과는 없다.
 점수 원본은 `artifacts/scores.json`, 그래프 생성은 `artifacts/build_charts.py`, 받은 초안은 `artifacts/draft-before.md`.
