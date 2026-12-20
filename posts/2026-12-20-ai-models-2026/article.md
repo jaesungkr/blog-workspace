@@ -4,11 +4,11 @@ slug: ai-models-2026
 date: 2026-12-20
 category: "Log"
 subcategory: "AI 모델 · 비교"
-status: reviewing
+status: published
 tags: [AI 모델 비교, AI 아레나, GPT-6.3 Astra, Claude Fable 5.2, Gemini 4 Carbon, Gemini Helium]
 summary: "2026년에 나온 GPT·Claude·Gemini 주요 모델 8개를 AI 아레나와 외부 평가 점수로 비교하고, 작업별로 먼저 쓸 모델을 정리했습니다."
-hero_image: assets/ai-models-2026-hero-v1.png
-published_url: ""
+hero_image: assets/ai-models-2026-hero-v3.png
+published_url: "https://dop3n.tistory.com/entry/2026%EB%85%84-AI-%EB%AA%A8%EB%8D%B8-%EC%B4%9D%EC%A0%95%EB%A6%AC-GPT%C2%B7Claude%C2%B7Gemini-%EC%88%9C%EC%9C%84%EC%99%80-%EC%9E%91%EC%97%85%EB%B3%84-%EC%B6%94%EC%B2%9C"
 sources:
   - https://arena.ai/leaderboard
   - https://artificialanalysis.ai/leaderboards/models
@@ -22,6 +22,8 @@ sources:
 1위는 평가마다 달랐습니다. 일반 대화와 웹 개발에서는 GPT-6.3 Astra가, 여러 단계를 맡기는 에이전트 작업에서는 Claude Fable 5.2가 앞섰습니다. 틀린 답을 가장 적게 낸 모델은 Gemini 4 Carbon이었습니다. 그래서 맡길 일에 가까운 평가를 기준으로 모델을 골랐습니다.
 
 세 회사가 지금 제공하는 범용 모델 가운데 최상위 모델과 일상용 모델을 함께 넣었고, 메타나 xAI 등 다른 회사 모델은 뺐습니다. 점수는 모두 12월 20일에 확인한 공개 자료이며, 이 글을 위해 따로 성능 시험을 하지는 않았습니다.
+
+글 마지막에는 제가 평소 코딩과 글쓰기에 직접 써 보고 고른 모델 세 가지도 소개합니다.
 
 ### 작업별로 먼저 쓸 모델
 
@@ -139,6 +141,20 @@ Carbon은 처음에 일부 보안 기관에만 제공됐고, [11월 10일](https
 회의 자료를 외부 서비스에 올릴 수 없는 환경이라면 모델 파일을 내려받아 내 컴퓨터에서 실행하는 방법이 있습니다. 구글의 [Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)는 휴대기기용 E2B부터 31B까지 여러 크기로 나왔고, 상업적으로도 쓸 수 있는 아파치 2.0 라이선스입니다.
 
 대신 성능은 낮아집니다. 아레나 웹 개발에서 Gemma 4 31B는 1,371점으로, Gemini Helium과 GPT-6.2 Sol의 1,755점에 크게 못 미칩니다. 회의 녹음까지 다룬다면 음성을 글로 바꾸는 프로그램도 기기 안에서 처리하는지 확인해야 합니다.
+
+### 제가 추천하는 2026년 AI 모델 TOP 3
+
+저는 ChatGPT와 Claude를 둘 다 씁니다. 평소 코딩과 글쓰기에 써 본 모델 가운데 비용 대비 만족도가 높았던 세 가지를 꼽았습니다.
+
+| 순위 | 모델 | 제 평가 | AA 종합 점수 |
+|---|---|---|---|
+| 1위 | Claude Opus 5.5 | 코딩과 글쓰기 모두 원하는 결과가 잘 나와 가격 대비 가장 만족스러웠습니다. | 55점 |
+| 2위 | GPT-6.3 Astra | 성능은 뛰어나지만 제가 주로 하는 작업에서는 Opus의 가성비가 더 매력적이었습니다. | 61점 |
+| 3위 | Claude Fable 5.2 | 성능만 보면 가장 뛰어나다고 느꼈습니다. 평소엔 Opus나 Astra와 결과가 비슷해 추가 비용을 들일 만한 복잡한 작업에만 씁니다. | 62점 |
+
+[Artificial Analysis(AA)가 12월 18일 발표한 종합 지수 v5.1](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1)은 코딩, 문서 분석, 업무 자동화, 지식·과학 추론 등 9개 평가를 합친 결과입니다. 세 모델 모두 추론 설정은 Max입니다. Opus와 Fable에는 [기본 대체 설정(Default Fallback)](https://artificialanalysis.ai/leaderboards/models)도 적용됐습니다.
+
+제가 순위를 매길 때 고려한 블로그 글의 완성도와 가성비는 이 지수에서 따로 평가하지 않습니다.
 
 ### 참고 자료
 

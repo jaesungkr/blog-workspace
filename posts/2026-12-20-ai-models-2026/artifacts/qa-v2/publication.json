@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "status": "published",
+  "post_id": null,
+  "published_url": "https://dop3n.tistory.com/entry/2026%EB%85%84-AI-%EB%AA%A8%EB%8D%B8-%EC%B4%9D%EC%A0%95%EB%A6%AC-GPT%C2%B7Claude%C2%B7Gemini-%EC%88%9C%EC%9C%84%EC%99%80-%EC%9E%91%EC%97%85%EB%B3%84-%EC%B6%94%EC%B2%9C",
+  "title": "2026년 AI 모델 총정리, GPT·Claude·Gemini 순위와 작업별 추천",
+  "published_at": "2026-12-20T14:28:20+09:00",
+  "visibility": "public",
+  "confirmation": "글 관리 목록과 공개 페이지에서 제목과 주소를 확인했습니다. 공개 페이지에 og:image와 본문 이미지 4장이 있고 참고 자료 앞 추천 표의 점수는 순서대로 55점, 61점, 62점입니다.",
+  "approved_markdown_sha256": "cd16e108c58ffc88dde5de6ea26b025cb66120cec80faab31f873ba9a58b93e6",
+  "archived_markdown_sha256": "1eeb4d8fcc06f43a798d3a332dcd5d8e0ccc75495d0bb793453b7bf79a379003",
+  "hero_placement": "body-lead",
+  "representative_only": false,
+  "media_sha256": {
+    "assets/ai-models-2026-hero-v3.png": "0163f53f80994cb0865536f579cdb23dbd098cb661db00cc91e239c4fdefea91",
+    "assets/arena-scores-20261220.png": "e71ff32aa66e443696a04ff0cf92b9d6e774a0b64782e16764618e0c3d9b1ade",
+    "assets/aa-score-cost-20261220.png": "d2a0524a73cc70eeac5a5f37345f33eeea12912ff4e78010165c9be4fd0d24f4",
+    "assets/answer-breakdown-20261220.png": "8bc99985347478b417195deb76acb779a81fea662142ab9432a5f549dbdc0fe5"
+  },
+  "verification": "입력 전에 승인 원고와 이미지 해시를 대조했고 편집기와 미리보기에서 이미지 4장이 표시됐습니다. 자동 저장본을 복구해 발행했으며 실제 제출 HTML의 바이트 일치는 확인하지 못했습니다. DNS 조회 실패로 원격 파일 검증과 최종 페이지 자동 검사를 완료하지 못했습니다."
+}
