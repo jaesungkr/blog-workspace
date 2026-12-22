@@ -1,10 +1,10 @@
 {
   "version": 2,
   "result": "pass",
-  "checked_at": "2026-12-22T05:08:01.481677Z",
-  "checked_by": "Claude 독립 원고 검토자 (Opus 글)",
-  "article_content_sha256": "f13d3a631a76117e142f19a07a791586f9b3a613135c9f0bb27215dd00ab70cb",
-  "brief_sha256": "2d80c84024f9bc1dfb2741b6a136f69a4668a49f3f9a7d6e676e825d100d5be8",
-  "evidence_sha256": "09c9aef939b8b7f20de3272aa5aea7c194668512a10fd9b8b846b2bf3a7c8204",
-  "note": "발행된 Sonnet 글 링크 추가분 재확인"
+  "checked_at": "2026-12-22T15:36:32.109900Z",
+  "checked_by": "comparison_review",
+  "article_content_sha256": "3a0752f8925798d0f07b63bf1a83a4ea1c0d78645a651597cf7644ae9ace6d5e",
+  "brief_sha256": "50f91c3f0c4c314d1da98636ea31f017399d9650fcfddf505ae41337d093bc4d",
+  "evidence_sha256": "dfd4dfc73029483f1ed156441aff3b91d097c21f1f6f7227dfda3a4d1d765b5b",
+  "note": ""
 }

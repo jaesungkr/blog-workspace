@@ -19,3 +19,8 @@
 
 ## 미해결 항목
 
+
+## #205 검토안 추가 근거
+- C13. C02의 동일 차트로 계산. 1.35/1.70과 C05의 1.62/2.91로 각각 20.59%, 44.33% 절감. Low 100회와 Medium 추가 5회 또는 6회 가정. 각 시도 비용 고정, 같은 100건 통과, Medium 추가 재시도 없음. 관측 실패율 아님.
+- C14. AA https://artificialanalysis.ai/models/comparisons 비교표 Medium 열 대조. Opus 5.6/Astra 순으로 FrontierCode-AA 2.0 52.9/44.8, GDP.pdf 1.1 41.0/45.2, AutomationBench-AA 1.5 82.1/71.3. C03에서 보류했던 Medium 값을 표에서 확인. Max/Persistent 수치는 원표에 유지.
+- C15. 공식 행사 안내에서 인증 Ultra는 주간 한도만 적용, 초기화는 기준 시각 이전에 추가한 좌석만 해당함을 확인.

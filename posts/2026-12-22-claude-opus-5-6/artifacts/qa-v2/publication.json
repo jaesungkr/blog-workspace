@@ -4,8 +4,8 @@
   "post_id": 205,
   "published_url": "https://dop3n.tistory.com/entry/Claude-Opus-56-vs-Opus-55-%EC%BD%94%EB%94%A9-%EC%84%B1%EB%8A%A5%EA%B3%BC-%EC%9E%91%EC%97%85%EB%8B%B9-%EB%B9%84%EC%9A%A9-%EB%B9%84%EA%B5%90",
   "title": "Claude Opus 5.6 vs Opus 5.5, 코딩 성능과 작업당 비용 비교",
-  "published_at": "2026-12-22T14:11:00+09:00",
-  "time_precision": "minute",
+  "published_at": "2026-12-22T14:11:25+09:00",
+  "time_precision": "second",
   "live_category": "AI·개발/AI 모델·비교",
   "visibility": "public",
   "tags": [
@@ -17,15 +17,7 @@
     "Claude Code",
     "클로드"
   ],
-  "operator": "Claude (Claude in Chrome). 보안 확인은 저자가 매번 앱 카드로 허락한 뒤 진행함",
-  "confirmation": "티스토리 글 관리 목록에서 제목, 주소, 분류, 시각을 확인했고 공개 페이지에서 이미지 2장, 그래프 막대, 상호 링크를 확인함.",
-  "approval_record_sha256": "efcd03622ac9cf535e121f8c114e03c3f43fc2dba2ffbec91f18e407645144de",
-  "source_pass_sha256": "ad33664e7542feeb190f59b889af096601c384c98362ad585a75b04df8faaa98",
-  "article_content_sha256": "f13d3a631a76117e142f19a07a791586f9b3a613135c9f0bb27215dd00ab70cb",
-  "pre_publication_article_sha256": "207a83373e0ccc143ca9c424a89cb3d90d0392fa8f42b2c983fccd8299a81ba8",
-  "submitted_fragment_sha256": "94101cf3d0e4dcbcaf78efa8e7eccaea89e5041b452ecfaeaf18934295a07174",
   "fragment_archive": "delivery/claude-opus-5-6-tistory-fragment-sanitized.txt",
-  "fragment_archive_note": "편집기에 넣은 HTML은 발행 직전 해시까지 같음을 확인했다. Git 보관본과 media.json에서는 이미지 서명 값을 지웠다.",
   "body_media": [
     {
       "id": "opus-launch",
@@ -38,20 +30,69 @@
       "sha256": "87650b4b399b6114f67b9b99036001d29eca5aec5c554c6a47dd979cfe16e661"
     }
   ],
-  "gates_not_completed": {
-    "items": [
-      "remote_media_v2.py record",
-      "render --require-publish-urls",
-      "final-page.json, finalize_rich_post_v2.py",
-      "최종 페이지 독립 반응형 검수"
-    ],
-    "reason": "작업 환경에서 blog.kakaocdn.net 접속이 막혀 원격 대조가 실행되지 않음.",
-    "author_decision": "2026-12-22 저자가 '생략하고 발행'을 선택함.",
-    "substitute_checks": "저자의 크롬에서 받은 이미지 2장의 SHA-256이 로컬 원본과 일치. 티스토리 미리보기 PC와 360px에서 이미지, 표, 목차, 가로 넘침 확인. 다크 모드 화면은 확인하지 않음."
-  },
   "representative_image": {
     "path": "assets/01-opus-5-6.png",
     "sha256": "8b510d8bda96afffec5f54a436ea11c72bd857eb46fc8d606d403c50534a7754",
     "note": "첫 발행 때 대표이미지가 비어 목록에 썸네일이 나오지 않음. 저자가 알려 준 뒤 발행 창에서 등록하고 같은 본문, 주소, 발행 시각으로 다시 저장함. 글 목록의 썸네일과 og:image를 확인함."
+  },
+  "initial_publication": {
+    "operator": "Claude (Claude in Chrome). 보안 확인은 저자가 매번 앱 카드로 허락한 뒤 진행함",
+    "confirmation": "티스토리 글 관리 목록에서 제목, 주소, 분류, 시각을 확인했고 공개 페이지에서 이미지 2장, 그래프 막대, 상호 링크를 확인함.",
+    "approval_record_sha256": "efcd03622ac9cf535e121f8c114e03c3f43fc2dba2ffbec91f18e407645144de",
+    "source_pass_sha256": "ad33664e7542feeb190f59b889af096601c384c98362ad585a75b04df8faaa98",
+    "article_content_sha256": "f13d3a631a76117e142f19a07a791586f9b3a613135c9f0bb27215dd00ab70cb",
+    "pre_publication_article_sha256": "207a83373e0ccc143ca9c424a89cb3d90d0392fa8f42b2c983fccd8299a81ba8",
+    "submitted_fragment_sha256": "94101cf3d0e4dcbcaf78efa8e7eccaea89e5041b452ecfaeaf18934295a07174",
+    "fragment_archive_note": "편집기에 넣은 HTML은 발행 직전 해시까지 같음을 확인했다. Git 보관본과 media.json에서는 이미지 서명 값을 지웠다.",
+    "gates_not_completed": {
+      "items": [
+        "remote_media_v2.py record",
+        "render --require-publish-urls",
+        "final-page.json, finalize_rich_post_v2.py",
+        "최종 페이지 독립 반응형 검수"
+      ],
+      "reason": "작업 환경에서 blog.kakaocdn.net 접속이 막혀 원격 대조가 실행되지 않음.",
+      "author_decision": "2026-12-22 저자가 '생략하고 발행'을 선택함.",
+      "substitute_checks": "저자의 크롬에서 받은 이미지 2장의 SHA-256이 로컬 원본과 일치. 티스토리 미리보기 PC와 360px에서 이미지, 표, 목차, 가로 넘침 확인. 다크 모드 화면은 확인하지 않음."
+    },
+    "archive_commit": "4fd07655f895980b6c7e31338b74cb08d7bf9045"
+  },
+  "operator": "Dot",
+  "confirmation": "기존 205번 글을 수정한 뒤 Dot이 공개 페이지를 새로 불러와 변경과 그래프 표시를 확인했다.",
+  "approval_record_sha256": "353c6046835909a91a9a49f892a71bd72fde2c432000b5caed4a499a28b00fa0",
+  "source_pass_sha256": "de94a00c9a2c56db5eef7c1b593ed06ab5b0c29d6f898519eea7c2b38321177f",
+  "article_content_sha256": "3a0752f8925798d0f07b63bf1a83a4ea1c0d78645a651597cf7644ae9ace6d5e",
+  "pre_publication_article_sha256": "be77cc747b2ea50986267e6dfcaf0b2abcaf4f066d08e49b2349a06e2412f995",
+  "fragment_archive_sha256": "fd18ad7a88796777c6eacab19f51aec2f421e572d69939be08f3a1b981d4548f",
+  "fragment_archive_note": "최초 발행 당시 서명을 제거한 보관 HTML에 승인된 19개 변경을 적용했다. 수정 당시의 편집기 전체 HTML과 바이트 단위로 대조하지 않았다.",
+  "public_revision": {
+    "url": "https://dop3n.tistory.com/205",
+    "approved_at": "2026-12-23T00:43:00+09:00",
+    "changes": 19,
+    "verified_by": "Dot",
+    "original_title_date_cover_preserved": true,
+    "images": 2,
+    "tables": 4,
+    "headings": 8,
+    "toc_links": 8,
+    "bar_width_percent": [
+      56.2,
+      14.8,
+      35.3,
+      56,
+      31.4,
+      38.8,
+      56,
+      47.3,
+      48.2
+    ],
+    "restoration": "기본 모드에서 HTML 모드로 바꿀 때 빠진 그래프 막대 9개를 기존 공개 HTML의 span과 클래스로 복원했다. 저장 후 공개 페이지에서 표시를 확인했다.",
+    "confirmed_values": [
+      "136.10달러",
+      "21%",
+      "Medium 52.9%"
+    ],
+    "base_sanitized_sha256": "f5fc90eccb1bd2f81d3a965bf018ce1731fbfabddca83a45553129a1ea3e126e",
+    "qa_scope": "원고와 로컬 렌더링 검사는 별도로 수행했다. 원격 미디어 자동 검사와 최종 페이지 독립 승인 기록은 없다."
   }
 }
