@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "published",
-  "post_id": null,
+  "post_id": 203,
   "published_url": "https://dop3n.tistory.com/entry/2026%EB%85%84-AI-%EB%AA%A8%EB%8D%B8-%EC%B4%9D%EC%A0%95%EB%A6%AC-GPT%C2%B7Claude%C2%B7Gemini-%EC%88%9C%EC%9C%84%EC%99%80-%EC%9E%91%EC%97%85%EB%B3%84-%EC%B6%94%EC%B2%9C",
   "title": "2026년 AI 모델 총정리, GPT·Claude·Gemini 순위와 작업별 추천",
   "published_at": "2026-12-20T14:28:20+09:00",
@@ -17,5 +17,18 @@
     "assets/aa-score-cost-20261220.png": "d2a0524a73cc70eeac5a5f37345f33eeea12912ff4e78010165c9be4fd0d24f4",
     "assets/answer-breakdown-20261220.png": "8bc99985347478b417195deb76acb779a81fea662142ab9432a5f549dbdc0fe5"
   },
-  "verification": "입력 전에 승인 원고와 이미지 해시를 대조했고 편집기와 미리보기에서 이미지 4장이 표시됐습니다. 자동 저장본을 복구해 발행했으며 실제 제출 HTML의 바이트 일치는 확인하지 못했습니다. DNS 조회 실패로 원격 파일 검증과 최종 페이지 자동 검사를 완료하지 못했습니다."
+  "verification": "입력 전에 승인 원고와 이미지 해시를 대조했고 편집기와 미리보기에서 이미지 4장이 표시됐습니다. 자동 저장본을 복구해 발행했으며 실제 제출 HTML의 바이트 일치는 확인하지 못했습니다. DNS 조회 실패로 원격 파일 검증과 최종 페이지 자동 검사를 완료하지 못했습니다.",
+  "latest_revision": {
+    "revision": "12월 20일 비교 기준일과 개인 순위 시점을 명시하고, 12월 22일 작업별 추천과 204·205번 링크를 추가했습니다. Claude 요금표와 API 가격표 안내를 수정했습니다.",
+    "original_publication_preserved": true,
+    "approved_at": "2026-12-23T00:03+09:00",
+    "status": "published",
+    "public_url": "https://dop3n.tistory.com/203",
+    "verification": "Dot이 승인한 다섯 곳의 변경을 되돌렸을 때 원본 HTML과 바이트 단위로 일치함을 확인했습니다. 공개본에서 원 발행 시각(12월 20일 14시 28분), 이미지 4장, 표 5개, og:image, 추가 추천 문단, 요금표와 개인 순위 문단을 확인했습니다. 기존 작업별 추천표와 개인 순위를 유지했습니다.",
+    "archive_note": "상위 원고 해시는 최초 발행 기록입니다. 이번 수정본의 해시는 archive_sha256에 기록했습니다.",
+    "previous_markdown_sha256": "a27a2e964b3353124dd65eb7958cd35c62eaffaa1eaae070a8971b7148c18bf6",
+    "archive_sha256": {
+      "article.md": "5ed89d6fbba0690ba4a2bbddf04db7efd346768178cfd57aa2f4110d3f51555b"
+    }
+  }
 }

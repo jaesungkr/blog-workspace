@@ -17,7 +17,7 @@ sources:
   - https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 ---
 
-2026년에 나온 GPT·Claude·Gemini 주요 모델 8개를 AI 아레나와 외부 평가 점수로 비교하고, 작업별 추천을 정리했습니다.
+2026년에 나온 GPT·Claude·Gemini 주요 모델 8개를 12월 20일에 확인한 AI 아레나 순위와 외부 평가 점수로 비교하고, 작업별 추천을 정리했습니다.
 
 1위는 평가마다 달랐습니다. 일반 대화와 웹 개발에서는 GPT-6.3 Astra가, 여러 단계를 맡기는 에이전트 작업에서는 Claude Fable 5.2가 앞섰습니다. 틀린 답을 가장 적게 낸 모델은 Gemini 4 Carbon이었습니다. 그래서 맡길 일에 가까운 평가를 기준으로 모델을 골랐습니다.
 
@@ -26,6 +26,14 @@ sources:
 글 마지막에는 제가 평소 코딩과 글쓰기에 직접 써 보고 고른 모델 세 가지도 소개합니다.
 
 ### 작업별로 먼저 쓸 모델
+
+**2026년 12월 22일 추가**
+
+[앤트로픽은 12월 21일](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) 무료 Claude 앱의 기본 모델을 Sonnet 5.6으로 바꿨습니다. 메일 초안을 쓰거나 회의록을 요약할 때는 [무료 Sonnet 5.6](https://dop3n.tistory.com/204)으로 시작하는 게 좋습니다.
+
+Claude Pro를 쓰고 있다면 여러 파일을 살펴보며 오류의 원인을 찾을 때 [Opus 5.6](https://dop3n.tistory.com/205)을 먼저 써 볼 만합니다. [Opus 5.6은 Pro 구독료에 포함되지만](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6) Fable 5.2는 사용 크레딧을 따로 사야 합니다.
+
+아래 표는 Sonnet 5.6과 Opus 5.6이 나오기 전인 **12월 20일 기준의 작업별 추천**입니다.
 
 | 맡길 일 | 먼저 쓸 모델 | 고른 근거 |
 |---|---|---|
@@ -114,12 +122,12 @@ OpenAI API에서는 GPT-6.3 Astra만 [영상 분석 도구](https://developers.o
 | 앱 | 무료 | 기본 유료 요금제 | 상위 요금제 |
 |---|---|---|---|
 | ChatGPT | GPT-6 텍스트 채팅 | Plus 29,000원: GPT-6.3 Astra, GPT-6.2 Sol | Pro 159,000원부터: 사용량 확대 |
-| Claude | Sonnet 5.5 | Pro 20달러: Opus 5.5 추가 | Max 100달러, Ultra 200달러: Fable 5.2를 주간 한도의 50%까지 |
+| Claude | Sonnet 5.6 | Pro 20달러: Opus 5.6 추가 | Max 100달러, Ultra 200달러: Fable 5.2를 주간 한도의 50%까지 |
 | Gemini | 자동 선택(Helium 포함) | AI Pro 29,000원: Gemini 4 Neon | AI Ultra 119,000원부터: Gemini 4 Carbon |
 
 Claude Pro에서도 Fable 5.2를 쓸 수 있지만 [구독료와 별도로 사용 크레딧](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan)을 사야 합니다. 구글에는 월 7,500원인 AI Plus도 있으며 Helium이 포함됩니다.
 
-API 가격은 100만 토큰당 달러입니다. 토큰은 AI가 글을 나눠 처리하는 단위입니다.
+12월 20일에 비교한 8개 모델의 API 가격을 100만 토큰당 달러로 표시했습니다. 토큰은 AI가 글을 나눠 처리하는 단위입니다.
 
 | 모델 | 발표일 | 입력 | 출력 |
 |---|---|---:|---:|
@@ -144,7 +152,7 @@ Carbon은 처음에 일부 보안 기관에만 제공됐고, [11월 10일](https
 
 ### 제가 추천하는 2026년 AI 모델 TOP 3
 
-저는 ChatGPT와 Claude를 둘 다 씁니다. 평소 코딩과 글쓰기에 써 본 모델 가운데 비용 대비 만족도가 높았던 세 가지를 꼽았습니다.
+저는 ChatGPT와 Claude를 둘 다 씁니다. 평소 코딩과 글쓰기에 써 본 모델 가운데 비용 대비 만족도가 높았던 세 가지를 12월 20일에 꼽았습니다.
 
 | 순위 | 모델 | 제 평가 | AA 종합 점수 |
 |---|---|---|---|
