@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "status": "published",
+  "post_id": 205,
+  "published_url": "https://dop3n.tistory.com/entry/Claude-Opus-56-vs-Opus-55-%EC%BD%94%EB%94%A9-%EC%84%B1%EB%8A%A5%EA%B3%BC-%EC%9E%91%EC%97%85%EB%8B%B9-%EB%B9%84%EC%9A%A9-%EB%B9%84%EA%B5%90",
+  "title": "Claude Opus 5.6 vs Opus 5.5, 코딩 성능과 작업당 비용 비교",
+  "published_at": "2026-12-22T14:11:00+09:00",
+  "time_precision": "minute",
+  "live_category": "AI·개발/AI 모델·비교",
+  "visibility": "public",
+  "tags": [
+    "Claude Opus 5.6",
+    "Claude Opus 5.5",
+    "Claude Fable 5.2",
+    "GPT-6.3 Astra",
+    "AI 모델 비교",
+    "Claude Code",
+    "클로드"
+  ],
+  "operator": "Claude (Claude in Chrome). 보안 확인은 저자가 매번 앱 카드로 허락한 뒤 진행함",
+  "confirmation": "티스토리 글 관리 목록에서 제목, 주소, 분류, 시각을 확인했고 공개 페이지에서 이미지 2장, 그래프 막대, 상호 링크를 확인함.",
+  "approval_record_sha256": "efcd03622ac9cf535e121f8c114e03c3f43fc2dba2ffbec91f18e407645144de",
+  "source_pass_sha256": "ad33664e7542feeb190f59b889af096601c384c98362ad585a75b04df8faaa98",
+  "article_content_sha256": "f13d3a631a76117e142f19a07a791586f9b3a613135c9f0bb27215dd00ab70cb",
+  "pre_publication_article_sha256": "207a83373e0ccc143ca9c424a89cb3d90d0392fa8f42b2c983fccd8299a81ba8",
+  "submitted_fragment_sha256": "94101cf3d0e4dcbcaf78efa8e7eccaea89e5041b452ecfaeaf18934295a07174",
+  "fragment_archive": "delivery/claude-opus-5-6-tistory-fragment-sanitized.txt",
+  "fragment_archive_note": "편집기에 넣은 HTML은 발행 직전 해시까지 같음을 확인했다. Git 보관본과 media.json에서는 이미지 서명 값을 지웠다.",
+  "body_media": [
+    {
+      "id": "opus-launch",
+      "role": "lead",
+      "sha256": "8b510d8bda96afffec5f54a436ea11c72bd857eb46fc8d606d403c50534a7754"
+    },
+    {
+      "id": "garden-compare",
+      "role": "comparison",
+      "sha256": "87650b4b399b6114f67b9b99036001d29eca5aec5c554c6a47dd979cfe16e661"
+    }
+  ],
+  "gates_not_completed": {
+    "items": [
+      "remote_media_v2.py record",
+      "render --require-publish-urls",
+      "final-page.json, finalize_rich_post_v2.py",
+      "최종 페이지 독립 반응형 검수"
+    ],
+    "reason": "작업 환경에서 blog.kakaocdn.net 접속이 막혀 원격 대조가 실행되지 않음.",
+    "author_decision": "2026-12-22 저자가 '생략하고 발행'을 선택함.",
+    "substitute_checks": "저자의 크롬에서 받은 이미지 2장의 SHA-256이 로컬 원본과 일치. 티스토리 미리보기 PC와 360px에서 이미지, 표, 목차, 가로 넘침 확인. 다크 모드 화면은 확인하지 않음."
+  }
+}

@@ -4,12 +4,12 @@ slug: claude-opus-5-6
 date: 2026-12-22
 category: "Log"
 subcategory: "AI 모델 · 비교"
-status: reviewing
+status: published
 format: rich-post-v2
 tags: [Claude Opus 5.6, Claude Opus 5.5, Claude Fable 5.2, GPT-6.3 Astra, AI 모델 비교, Claude Code, 클로드]
 summary: "Claude Opus 5.6을 Opus 5.5, Fable 5.2, GPT-6.3 Astra와 추론 강도별 코딩 점수·작업당 비용·작업별 성능으로 비교하고, 어떤 설정으로 쓰면 좋은지 정리했습니다."
 hero_image: assets/01-opus-5-6.png
-published_url: ""
+published_url: "https://dop3n.tistory.com/entry/Claude-Opus-56-vs-Opus-55-%EC%BD%94%EB%94%A9-%EC%84%B1%EB%8A%A5%EA%B3%BC-%EC%9E%91%EC%97%85%EB%8B%B9-%EB%B9%84%EC%9A%A9-%EB%B9%84%EA%B5%90"
 sources:
   - https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
   - https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6

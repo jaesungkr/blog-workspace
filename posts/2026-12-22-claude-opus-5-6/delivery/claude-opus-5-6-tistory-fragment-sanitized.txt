@@ -432,7 +432,7 @@
 <article class="devlog-rich">
 <section class="devlog-rich__section is-intro">
 <p>Claude Opus 5.6은 앤트로픽이 2026년 12월 21일 공개한 AI 모델입니다. 이전 모델인 Opus 5.5와 API 단가는 같은데, 기본 설정의 코딩 점수는 31%에서 56%로 올랐습니다.</p>
-<div class="devlog-rich__figure" data-media-id="opus-launch" style="--rich-media-width:618px"><div class="devlog-rich__native-image devlog-rich__image">@@MEDIA:opus-launch@@</div><p class="devlog-rich__caption">앤트로픽이 12월 21일 공개한 Claude Opus 5.6입니다.</p></div>
+<div class="devlog-rich__figure" data-media-id="opus-launch" style="--rich-media-width:618px"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@cRoRur/dJMcahtG5vl/AAAAAAAAAAAAAAAAAAAAAP3wyFmdKDF9OALzotPp9XFWUovs4KxWYYxv84YwklIG/img.png|CDM|1.3|{"originWidth":618,"originHeight":420,"style":"alignCenter","filename":"01-opus-5-6.png","alt":"짙은 초록 배경에 흰 글씨로 Claude Opus 5.6이라고 적힌 앤트로픽 발표 화면"}_##]</div><p class="devlog-rich__caption">앤트로픽이 12월 21일 공개한 Claude Opus 5.6입니다.</p></div>
 <p><strong>Opus 5.5를 쓰고 있었다면 5.6으로 바꾸고, 추론 강도는 기본값인 Medium으로 두는 것을 추천합니다.</strong> 추론 강도는 AI가 답하기 전에 얼마나 깊이 생각할지 정하는 설정입니다. 5.6은 강도를 높여도 코딩 점수가 거의 그대로였고 비용만 크게 늘었습니다.</p>
 <div class="rich-table-wrap"><table><thead><tr><th>지금 쓰는 모델</th><th>추천</th><th>이유</th></tr></thead><tbody><tr><td>Opus 5.5</td><td>Opus 5.6 Medium으로 변경</td><td>Medium끼리 비교하면 종합 점수가 14점 높고 비용은 44% 낮습니다.</td></tr><tr><td>Fable 5.2</td><td>Opus 5.6부터 사용</td><td>Medium끼리 비교하면 종합 점수가 5점 높고 비용은 약 3분의 1입니다.</td></tr><tr><td>GPT-6.3 Astra</td><td>긴 PDF 검토는 유지</td><td>PDF 검토는 Astra가, 코딩과 업무 자동화는 Opus 5.6이 앞섭니다.</td></tr></tbody></table></div>
 </section>
@@ -498,7 +498,7 @@
 <h2 id="같은-정원을-맡겼을-때-달라진-결과물">같은 정원을 맡겼을 때 달라진 결과물</h2>
 <p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">앤트로픽은</a> 5.6에서 그림을 읽고 공간을 이해하는 능력이 특히 좋아졌다고 설명합니다. 도면을 보고 부품을 설계하는 BenchCAD 2.1 점수는 65.3%에서 91.4%로 올랐습니다. 화면을 보며 마우스로 144조각 퍼즐을 맞추는 시험에서는 Opus 5.6이 다섯 번 모두 13~17분 만에 끝냈고, 5.5는 제한 시간 안에 한 번도 완성하지 못했습니다.</p>
 <p>아래는 두 모델에 같은 정원의 재배 계획을 Claude Sheets로 만들게 한 결과입니다. 몇 주 차인지 입력하면 그때 심고 거둘 작물이 그림에 나타납니다.</p>
-<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="garden-compare" style="--rich-media-width:900px;--rich-mobile-scroll-width:760px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">@@MEDIA:garden-compare@@</div></div><p class="devlog-rich__caption">왼쪽이 Opus 5.5, 오른쪽이 Opus 5.6입니다. 모바일에서는 좌우로 밀어 보세요.</p></div>
+<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="garden-compare" style="--rich-media-width:900px;--rich-mobile-scroll-width:760px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">[##_Image|kage@dhCib4/dJMcahtG5vm/AAAAAAAAAAAAAAAAAAAAAL18nqi47GjhdXFfm5-0-_8hCrc7wfj1w1hfUPNU4fi5/img.png|CDM|1.3|{"originWidth":1552,"originHeight":500,"style":"alignCenter","filename":"02-garden-compare.png","alt":"28주 차 정원 계획표. 왼쪽 Opus 5.5는 호박밭만 작물로 채웠고, 오른쪽 Opus 5.6은 밭마다 작물을 그리고 단풍 든 나무와 온실을 더함"}_##]</div></div><p class="devlog-rich__caption">왼쪽이 Opus 5.5, 오른쪽이 Opus 5.6입니다. 모바일에서는 좌우로 밀어 보세요.</p></div>
 <p>28주 차 화면을 보면 두 모델 모두 호박을 거둘 때라고 안내합니다. 5.5에도 나무와 연못이 있지만 호박밭을 뺀 나머지 밭은 노란 무늬로만 채웠습니다. 5.6은 밭마다 작물을 그리고 단풍 든 나무와 온실을 더했습니다. 웹페이지나 대시보드처럼 보이는 결과물이 중요한 일이라면 이런 차이가 도움이 됩니다. 앤트로픽이 직접 고른 시연입니다.</p>
 </section>
 <section class="devlog-rich__section" aria-labelledby="claude-code에서-초기화되는-강도-설정">
