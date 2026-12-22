@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "result": "pass",
+  "checked_at": "2026-12-22T04:40:03.809125Z",
+  "checked_by": "Claude 독립 원고 검토자 (Opus 글)",
+  "article_content_sha256": "b77872de162713088965e2399a6c97c9c682ef9302591d5c783d739acdb29835",
+  "brief_sha256": "2d80c84024f9bc1dfb2741b6a136f69a4668a49f3f9a7d6e676e825d100d5be8",
+  "evidence_sha256": "0dc2a516f52b4f1b9bf43eb50526929110bcd098c97645151920792b33094aae",
+  "note": ""
+}
