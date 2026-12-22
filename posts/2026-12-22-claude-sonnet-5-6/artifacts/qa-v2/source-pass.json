@@ -1,10 +1,10 @@
 {
   "version": 2,
   "result": "pass",
-  "checked_at": "2026-12-22T04:40:10.522048Z",
+  "checked_at": "2026-12-22T05:12:20.955521Z",
   "checked_by": "Claude 독립 원고 검토자 (Sonnet 글)",
-  "article_content_sha256": "fb43c0a60d4eb142656f170bd659e4930ab967b6b894baea2388679dd9b2a4e6",
+  "article_content_sha256": "9e5641f029ce073406502be9cc7defdef123ca72ae1a0ac2b590e3bf5afe4472",
   "brief_sha256": "30b9b14e58cacc8bd00593cca1198d8e52ca0f70b2b65f2c8484c7b124966d80",
-  "evidence_sha256": "acd82ccf6653aaafa4e01e86d0c9c70e7abda557ac2c1bb606deabaddbbc2938",
-  "note": ""
+  "evidence_sha256": "1bab98decb0c006bacfeca96e5250323a0cce9c637d4f950b8ceb33ade879914",
+  "note": "발행된 Opus 글 링크 추가분 재확인"
 }

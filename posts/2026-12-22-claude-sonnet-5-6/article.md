@@ -146,7 +146,7 @@ Sonnet 5.5를 쓰던 프로그램을 5.6으로 옮길 때는 비용도 확인해
 
 API에서 강도를 따로 지정하지 않았다면 모델만 바꿔도 기본값이 [5.5의 High에서 5.6의 Medium으로](https://platform.claude.com/docs/en/build-with-claude/effort) 바뀝니다. 같은 코딩 평가에서 5.5 High는 22.9%에 0.78달러, 5.6 Medium은 46.6%에 0.59달러로, 이 경우에는 점수가 오르고 비용은 줄었습니다. 5.5를 Medium으로 지정해 쓰고 있었다면 앞에서처럼 비용이 늘 수 있으니, 옮기기 전에 지금 쓰는 강도부터 확인하세요.
 
-Opus 5.6의 추론 강도별 결과와 Fable 5.2, GPT-6.3 Astra와의 비교는 Claude Opus 5.6 비교 글에서 다룹니다.
+Opus 5.6의 추론 강도별 결과와 Fable 5.2, GPT-6.3 Astra와의 비교는 [Claude Opus 5.6 비교 글](https://dop3n.tistory.com/entry/Claude-Opus-56-vs-Opus-55-%EC%BD%94%EB%94%A9-%EC%84%B1%EB%8A%A5%EA%B3%BC-%EC%9E%91%EC%97%85%EB%8B%B9-%EB%B9%84%EC%9A%A9-%EB%B9%84%EA%B5%90)에서 다룹니다.
 
 ### 참고 자료
 
