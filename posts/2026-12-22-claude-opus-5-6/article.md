@@ -157,7 +157,7 @@ Claude Code 2.1.354부터 대부분의 요금제에서 Opus의 기본 모델이 
 
 무료 계정과 API, 별도로 산 사용 크레딧, 사용량제 Enterprise는 대상이 아닙니다. HIPAA 설정을 켠 조직과 정부 기관, 공립학교, 공립대학의 Enterprise도 제외됩니다.
 
-함께 나온 Sonnet 5.6은 토큰 단가가 Opus의 절반이고 무료 계정에서도 쓸 수 있습니다. 무료로 충분한 일과 Opus가 필요한 일은 Claude Sonnet 5.6 비교 글에서 따로 다룹니다.
+함께 나온 Sonnet 5.6은 토큰 단가가 Opus의 절반이고 무료 계정에서도 쓸 수 있습니다. 무료로 충분한 일과 Opus가 필요한 일은 [Claude Sonnet 5.6 비교 글](https://dop3n.tistory.com/entry/Claude-Sonnet-56-vs-Sonnet-55-vs-Opus-56-%EB%AC%B4%EB%A3%8C-%ED%81%B4%EB%A1%9C%EB%93%9C%EB%A1%9C-%EC%B6%A9%EB%B6%84%ED%95%9C-%EC%9D%BC)에서 따로 다룹니다.
 
 ### 참고 자료
 

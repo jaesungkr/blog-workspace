@@ -1,0 +1,523 @@
+<style>
+.devlog-rich,
+.devlog-rich * {
+  box-sizing: border-box;
+}
+
+/* v2: source-frozen article surface validated by one final light/dark gate. */
+.devlog-rich {
+  --rich-canvas: 980px;
+  --rich-reading: 760px;
+  --rich-surface: #ffffff;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #1d1d1f;
+  --rich-body: #333333;
+  --rich-muted: #636366;
+  --rich-link: #0066cc;
+  --rich-border: #e0e0e0;
+  --rich-alt: #f5f5f7;
+  --rich-code-bg: #f0f0f0;
+  --rich-code-text: #333333;
+  --rich-pre-bg: #f6f6f6;
+  width: min(100%, var(--rich-canvas));
+  margin: 0 auto;
+  background: var(--rich-surface);
+  color: var(--rich-text);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  line-height: 1.47;
+}
+
+/* hELLO 스킨의 다크모드(html.dark) 대응 */
+.dark .devlog-rich {
+  --rich-surface: #1e1f21;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #f5f5f7;
+  --rich-body: #d1d1d6;
+  --rich-muted: #a1a1aa;
+  --rich-link: #66b3ff;
+  --rich-border: #3a3a3c;
+  --rich-alt: #2a2b2e;
+  --rich-code-bg: #333438;
+  --rich-code-text: #f5f5f7;
+  --rich-pre-bg: #252629;
+}
+
+.devlog-rich a {
+  color: var(--rich-link);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.devlog-rich a:hover {
+  text-decoration: underline;
+}
+
+/* Native benchmark figures retain readable labels in both publication themes. */
+.devlog-rich__benchmark {
+  width: min(100%, var(--rich-reading));
+  margin: 32px auto;
+  padding: 24px 20px;
+  border: 1px solid var(--rich-border);
+  border-radius: 14px;
+  background: var(--rich-surface);
+  color: var(--rich-body);
+}
+.devlog-rich__benchmark-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--rich-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.devlog-rich__benchmark-axis,
+.devlog-rich__benchmark-cost {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--rich-muted);
+}
+.devlog-rich__benchmark-group { margin: 24px 0; }
+.devlog-rich__benchmark-group-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.devlog-rich__benchmark-row { margin: 0 0 16px; }
+.devlog-rich__benchmark-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.devlog-rich__benchmark-label strong { flex-shrink: 0; }
+.devlog-rich__benchmark-track {
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--rich-border);
+}
+.devlog-rich__benchmark-track > span { display: block; height: 100%; }
+.devlog-rich__benchmark-track .is-sol { background: #c18a20; }
+.devlog-rich__benchmark-track .is-opus { background: #426be0; }
+.devlog-rich__benchmark-track .is-astra { background: #9365cf; }
+.devlog-rich__benchmark-track .is-neutral { background: #85858e; }
+.devlog-rich__benchmark > .devlog-rich__caption { margin-bottom: 0; }
+
+.devlog-rich__section {
+  padding: 56px 32px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__section.is-alt {
+  background: var(--rich-alt);
+}
+
+.devlog-rich__section.is-intro {
+  padding-top: 72px;
+  padding-bottom: 48px;
+}
+
+.devlog-rich__section.is-toc {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.devlog-rich__section > p,
+.devlog-rich__section > h2,
+.devlog-rich__section > h3,
+.devlog-rich__section > h4,
+.devlog-rich__section > ul,
+.devlog-rich__section > ol,
+.devlog-rich__section > blockquote,
+.devlog-rich__section > .rich-table-wrap,
+.devlog-rich__toc {
+  width: min(100%, var(--rich-reading));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Markdown conversion puts a margin directly on <pre>. Override only code
+   blocks so their left and right edges follow the reading column in Tistory. */
+.devlog-rich__section > pre {
+  width: min(100%, var(--rich-reading)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.devlog-rich__section > h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--rich-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  word-break: keep-all;
+  scroll-margin-top: 24px;
+}
+
+.devlog-rich__section > h3,
+.devlog-rich__section > h4 {
+  color: var(--rich-text);
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.devlog-rich__section > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+  color: var(--rich-body);
+  font-size: 17px;
+  letter-spacing: -0.018em;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.devlog-rich__section > ul,
+.devlog-rich__section > ol {
+  color: var(--rich-body);
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+/* Tistory skins often reset list markers globally. Restore them inside the
+   rich fragment so Markdown bullets remain visible after HTML paste. */
+.devlog-rich__section > ul {
+  list-style: disc outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ol,
+.devlog-rich__toc ol {
+  list-style: decimal outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ul > li,
+.devlog-rich__section > ol > li,
+.devlog-rich__toc li {
+  display: list-item !important;
+}
+
+.devlog-rich__section > ul > li + li,
+.devlog-rich__section > ol > li + li {
+  margin-top: 0.4em !important;
+}
+
+.devlog-rich__section > ul + p,
+.devlog-rich__section > ol + p {
+  margin-top: 1.15em !important;
+}
+
+.devlog-rich :not(pre) > code {
+  background: var(--rich-code-bg);
+  color: var(--rich-code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Markdown blockquotes are neutral quote/input boxes. No prompt labels are added. */
+.devlog-rich .devlog-rich__section > blockquote {
+  box-sizing: border-box !important;
+  width: min(100%, var(--rich-reading)) !important;
+  max-width: 100% !important;
+  margin: 24px auto !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--rich-border) !important;
+  border-left: 3px solid var(--rich-link) !important;
+  border-radius: 12px !important;
+  background: var(--rich-pre-bg) !important;
+  color: var(--rich-body) !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 735px) {
+  .devlog-rich .devlog-rich__section > blockquote {
+    padding: 16px !important;
+  }
+}
+
+.devlog-rich__toc {
+  padding: 24px 26px;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__toc-title {
+  margin: 0 0 12px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.devlog-rich__toc ol {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.devlog-rich__figure {
+  width: min(100%, var(--rich-media-width, 916px));
+  margin: 36px auto;
+}
+
+.devlog-rich__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: clip;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__media-scroll {
+  width: 100%;
+}
+.devlog-rich__native-image.devlog-rich__image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.devlog-rich__native-image figure.imageblock {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  transform: none !important;
+}
+.devlog-rich__native-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__poster {
+  display: none;
+}
+
+.devlog-rich__caption {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.devlog-rich__credit {
+  white-space: normal;
+}
+
+.devlog-rich .rich-table-wrap {
+  margin-top: 28px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.devlog-rich .rich-table-wrap table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: var(--rich-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.devlog-rich .rich-table-wrap th,
+.devlog-rich .rich-table-wrap td {
+  padding: 11px 13px;
+  border: 1px solid var(--rich-border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+}
+
+.devlog-rich .rich-table-wrap th {
+  background: var(--rich-alt);
+  color: var(--rich-text);
+  font-weight: 700;
+}
+
+.devlog-rich pre {
+  max-width: var(--rich-reading);
+  overflow-x: auto;
+  background: var(--rich-pre-bg);
+  color: var(--rich-body);
+}
+
+/* Tistory/Markdown inline styles must not pin the article to light colors. */
+.dark .devlog-rich a[style] {
+  color: var(--rich-link) !important;
+}
+
+.dark .devlog-rich :not(pre) > code[style] {
+  background: var(--rich-code-bg) !important;
+  color: var(--rich-code-text) !important;
+}
+
+.dark .devlog-rich pre[style] {
+  background: var(--rich-pre-bg) !important;
+  border-color: var(--rich-border) !important;
+  color: var(--rich-body) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devlog-rich__motion {
+    display: none;
+  }
+
+  .devlog-rich__poster {
+    display: block;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .devlog-rich__section,
+  .devlog-rich__section.is-intro {
+    padding: 48px 20px;
+  }
+
+  .devlog-rich__section.is-toc {
+    padding: 28px 20px 40px;
+  }
+
+  .devlog-rich__section > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .devlog-rich__toc {
+    padding: 20px;
+  }
+
+  .devlog-rich__figure {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__media-scroll {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__image {
+    width: var(--rich-mobile-scroll-width, 720px);
+    max-width: none;
+  }
+}
+
+</style>
+<article class="devlog-rich">
+<section class="devlog-rich__section is-intro">
+<p>Claude Opus 5.6은 앤트로픽이 2026년 12월 21일 공개한 AI 모델입니다. 이전 모델인 Opus 5.5와 API 단가는 같은데, 기본 설정의 코딩 점수는 31%에서 56%로 올랐습니다.</p>
+<div class="devlog-rich__figure" data-media-id="opus-launch" style="--rich-media-width:618px"><div class="devlog-rich__native-image devlog-rich__image">@@MEDIA:opus-launch@@</div><p class="devlog-rich__caption">앤트로픽이 12월 21일 공개한 Claude Opus 5.6입니다.</p></div>
+<p><strong>Opus 5.5를 쓰고 있었다면 5.6으로 바꾸고, 추론 강도는 기본값인 Medium으로 두는 것을 추천합니다.</strong> 추론 강도는 AI가 답하기 전에 얼마나 깊이 생각할지 정하는 설정입니다. 5.6은 강도를 높여도 코딩 점수가 거의 그대로였고 비용만 크게 늘었습니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>지금 쓰는 모델</th><th>추천</th><th>이유</th></tr></thead><tbody><tr><td>Opus 5.5</td><td>Opus 5.6 Medium으로 변경</td><td>Medium끼리 비교하면 종합 점수가 14점 높고 비용은 44% 낮습니다.</td></tr><tr><td>Fable 5.2</td><td>Opus 5.6부터 사용</td><td>Medium끼리 비교하면 종합 점수가 5점 높고 비용은 약 3분의 1입니다.</td></tr><tr><td>GPT-6.3 Astra</td><td>긴 PDF 검토는 유지</td><td>PDF 검토는 Astra가, 코딩과 업무 자동화는 Opus 5.6이 앞섭니다.</td></tr></tbody></table></div>
+</section>
+<section class="devlog-rich__section is-toc">
+<nav class="devlog-rich__toc" aria-label="글 목차"><p class="devlog-rich__toc-title">목차</p><ol>
+<li><a href="#강도를-낮춰도-유지된-코딩-점수">강도를 낮춰도 유지된 코딩 점수</a></li>
+<li><a href="#fable-52를-넘어선-종합-점수">Fable 5.2를 넘어선 종합 점수</a></li>
+<li><a href="#크게-오른-업무-자동화와-지식-문제-astra가-앞선-pdf">크게 오른 업무 자동화와 지식 문제, Astra가 앞선 PDF</a></li>
+<li><a href="#같은-정원을-맡겼을-때-달라진-결과물">같은 정원을 맡겼을 때 달라진 결과물</a></li>
+<li><a href="#claude-code에서-초기화되는-강도-설정">Claude Code에서 초기화되는 강도 설정</a></li>
+<li><a href="#1월-4일까지-늘어난-사용량과-한도-초기화-1회">1월 4일까지 늘어난 사용량과 한도 초기화 1회</a></li>
+<li><a href="#참고-자료">참고 자료</a></li>
+</ol></nav></section>
+<section class="devlog-rich__section" aria-labelledby="강도를-낮춰도-유지된-코딩-점수">
+<h2 id="강도를-낮춰도-유지된-코딩-점수">강도를 낮춰도 유지된 코딩 점수</h2>
+<p><a href="https://cognition.com/blog/frontier-code-2.0" style="color:#1a73e8;text-decoration:none;" target="_blank">FrontierCode 2.0</a>은 공개 소프트웨어의 코드를 고치게 한 뒤 결과를 채점하는 평가입니다. 고친 코드가 제대로 작동하는지, 기존 기능을 망가뜨리지 않았는지, 요청한 범위를 지켰는지 등을 봅니다. 필수 조건을 하나라도 어기면 그 과제는 0점입니다.</p>
+<p>아래는 앤트로픽 발표문에 실린 추론 강도별 점수와 비용입니다.</p>
+<figure class="devlog-rich__benchmark">
+<p class="devlog-rich__benchmark-title">추론 강도별 코딩 점수와 비용</p>
+<p class="devlog-rich__benchmark-axis">점수 (%) · 0–100 · 높을수록 좋음</p>
+<div class="devlog-rich__benchmark-group">
+<p class="devlog-rich__benchmark-group-title">Low</p>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Opus 5.6</span><strong>56.2%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-opus" style="width:56.2%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $1.28</p></div>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Opus 5.5</span><strong>14.8%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-neutral" style="width:14.8%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $0.75</p></div>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Fable 5.2</span><strong>35.3%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-neutral" style="width:35.3%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $2.10</p></div>
+</div>
+<div class="devlog-rich__benchmark-group">
+<p class="devlog-rich__benchmark-group-title">Medium (Claude Code 기본값)</p>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Opus 5.6</span><strong>56.0%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-opus" style="width:56%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $1.35</p></div>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Opus 5.5</span><strong>31.4%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-neutral" style="width:31.4%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $1.70</p></div>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Fable 5.2</span><strong>38.8%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-neutral" style="width:38.8%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $2.48</p></div>
+</div>
+<div class="devlog-rich__benchmark-group">
+<p class="devlog-rich__benchmark-group-title">Max</p>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Opus 5.6</span><strong>56.0%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-opus" style="width:56%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $12.68</p></div>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Opus 5.5</span><strong>47.3%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-neutral" style="width:47.3%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $12.87</p></div>
+<div class="devlog-rich__benchmark-row"><div class="devlog-rich__benchmark-label"><span>Fable 5.2</span><strong>48.2%</strong></div><div class="devlog-rich__benchmark-track" aria-hidden="true"><span class="is-neutral" style="width:48.2%"></span></div><p class="devlog-rich__benchmark-cost">과제당 $44.70</p></div>
+</div>
+<figcaption class="devlog-rich__caption">출처: 앤트로픽 발표문의 FrontierCode 2.0 그래프. 공개된 값을 막대그래프로 다시 구성했습니다. 비용은 과제를 한 번 시도할 때 든 API 요금입니다.</figcaption></figure>
+<p>Opus 5.5는 강도를 Medium에서 Max로 올리면 31.4%에서 47.3%가 됐습니다. 어려운 코드를 맡길 때 비용을 더 쓸 이유가 있었습니다. <strong>Opus 5.6은 Medium과 Max가 똑같이 56.0%인데 비용은 9배가 넘습니다.</strong> 가장 높은 점수는 Xhigh의 57.6%였고, 이때 비용은 3.12달러로 Medium의 두 배가 조금 넘습니다.</p>
+<p>독립 평가 기관 Artificial Analysis(AA)가 <a href="https://artificialanalysis.ai/evaluations/frontiercode-2-0" style="color:#1a73e8;text-decoration:none;" target="_blank">같은 평가를 따로 돌린 결과</a>도 비슷합니다. Low 54.3%, High와 Xhigh 53.2%였고, <a href="https://artificialanalysis.ai/models/claude-opus-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">Max가 50.9%</a>로 가장 낮았습니다. 5.5를 쓰며 습관처럼 강도를 올려 두었다면 5.6에서는 기본값인 Medium부터 써 보세요. 코딩 비용을 더 줄이고 싶다면 Low로 낮춰도 됩니다. 단계별 차이와 설정 방법은 <a href="https://dop3n.tistory.com/entry/Claude-모델-비교-및-Effort" style="color:#1a73e8;text-decoration:none;" target="_blank">Claude 모델 비교와 Effort</a>에 정리해 두었습니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="fable-52를-넘어선-종합-점수">
+<h2 id="fable-52를-넘어선-종합-점수">Fable 5.2를 넘어선 종합 점수</h2>
+<p>AA는 코딩, 업무, 과학 등 9개 평가를 묶어 종합 점수를 매기고 과제 하나에 든 평균 비용도 공개합니다. Opus 5.6은 앤트로픽의 최상위 모델인 Fable 5.2보다도 높은 점수를 받았습니다. 12월 22일에 확인한 결과입니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>추론 강도</th><th>Opus 5.6</th><th>Opus 5.5</th><th>Fable 5.2</th></tr></thead><tbody><tr><td>Medium</td><td><strong>59점 · $1.62</strong></td><td>45점 · $2.91</td><td>54점 · $4.61</td></tr><tr><td>Xhigh</td><td><strong>62점 · $3.48</strong></td><td>54점 · $7.40</td><td>59점 · $18.26</td></tr><tr><td>Max</td><td><strong>65점 · $11.56</strong></td><td>55점 · $12.22</td><td>62점 · $32.63</td></tr></tbody></table></div>
+<p><a href="https://artificialanalysis.ai/models/comparisons" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.6</a> · <a href="https://artificialanalysis.ai/providers/anthropic" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.5와 Fable 5.2</a></p>
+<p>같은 59점을 받는 데 든 비용을 비교하면 차이가 더 잘 보입니다. Opus 5.6은 Low에서 1.44달러, Medium에서 1.62달러였고, GPT-6.3 Astra는 Xhigh에서 3.37달러, Fable 5.2는 Xhigh에서 18.26달러였습니다. 비용을 더 줄여야 한다면 54점에 1.20달러인 Astra Medium이 있습니다.</p>
+<p>코딩과 달리 종합 점수는 강도를 Medium보다 높이면 함께 올랐습니다. 자료 조사나 과학 문제처럼 코딩 밖의 어려운 일을 맡긴다면 62점에 3.48달러인 Xhigh까지 올려 볼 만합니다.</p>
+<p><a href="https://dop3n.tistory.com/entry/2026%EB%85%84-AI-%EB%AA%A8%EB%8D%B8-%EC%B4%9D%EC%A0%95%EB%A6%AC-GPT%C2%B7Claude%C2%B7Gemini-%EC%88%9C%EC%9C%84%EC%99%80-%EC%9E%91%EC%97%85%EB%B3%84-%EC%B6%94%EC%B2%9C" style="color:#1a73e8;text-decoration:none;" target="_blank">12월 20일에 올린 AI 모델 총정리</a>에서는 여러 파일에 걸친 코드 수정에 Fable 5.2를 추천했습니다. 새 점수와 비용을 보면 이 작업도 Opus 5.6에 먼저 맡기는 편이 낫습니다. Pro 요금제에서 Fable을 쓰려면 구독료와 별도로 <a href="https://claude.com/pricing" style="color:#1a73e8;text-decoration:none;" target="_blank">사용 크레딧</a>을 사야 하지만, Opus 5.6은 구독에 포함됩니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="크게-오른-업무-자동화와-지식-문제-astra가-앞선-pdf">
+<h2 id="크게-오른-업무-자동화와-지식-문제-astra가-앞선-pdf">크게 오른 업무 자동화와 지식 문제, Astra가 앞선 PDF</h2>
+<p>작업별로 나누면 5.5와의 차이가 가장 큰 항목은 업무 자동화입니다. 아래는 AA의 평가 결과입니다. Opus 두 모델은 강도를 Max로 두고 쟀고, Astra는 AA 페이지에 Persistent로 표시된 결과입니다. Medium의 작업별 점수는 공개되지 않아, 기본 설정으로 쓰면 결과가 이 표와 다를 수 있습니다. 마지막 줄은 AA가 공개한 정답률과 환각률로 계산한 값이고, 이 줄만 낮을수록 좋습니다.</p>
+<div class="rich-table-wrap"><table><thead><tr><th>평가한 작업</th><th>Opus 5.6</th><th>Opus 5.5</th><th>GPT-6.3 Astra</th></tr></thead><tbody><tr><td>기존 코드 수정 (FrontierCode-AA 2.0)</td><td><strong>50.9%</strong></td><td>46.9%</td><td>48.1%</td></tr><tr><td>터미널 작업 (Terminal-Bench 4.1)</td><td><strong>73.2%</strong></td><td>59.1%</td><td>63.6%</td></tr><tr><td>업무 자동화 (AutomationBench-AA)</td><td><strong>91.8%</strong></td><td>64.7%</td><td>84.5%</td></tr><tr><td>긴 업무용 PDF 검토 (GDP.pdf)</td><td>42.0%</td><td>39.4%</td><td><strong>47.8%</strong></td></tr><tr><td>지식 문제 정답 (AA-Omniscience)</td><td><strong>76.2%</strong></td><td>65.5%</td><td>66.2%</td></tr><tr><td>지식 문제 오답</td><td><strong>7.4%</strong></td><td>17.4%</td><td>22.4%</td></tr></tbody></table></div>
+<p><a href="https://artificialanalysis.ai/models/claude-opus-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.6</a> · <a href="https://artificialanalysis.ai/models/claude-opus-5-5" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.5</a> · <a href="https://artificialanalysis.ai/models/gpt-6-3-astra" style="color:#1a73e8;text-decoration:none;" target="_blank">GPT-6.3 Astra</a></p>
+<p>업무 자동화는 메일과 스프레드시트, 업무 관리 앱을 오가며 맡긴 일을 끝내는지 보는 평가입니다. 바꾸면 안 되는 기록을 건드린 과제는 0점으로 처리합니다. 이 조건에서 Opus 5.6은 5.5보다 27%포인트 높았습니다.</p>
+<p>지식 문제에서는 <strong>정답이 늘면서 오답은 절반 아래로 줄었습니다.</strong> 총정리에서 사실 조사용으로 추천한 Gemini 4 Carbon은 오답이 5%로 더 적지만 정답률이 58%입니다. 모르면 모른다고 하는 쪽이 중요하면 Carbon을, 답도 많이 얻고 싶다면 Opus 5.6을 고르면 됩니다.</p>
+<p>터미널 작업의 차이는 평가 환경에 따라 달랐습니다. AA에서는 14%포인트였지만, 앤트로픽이 잰 결과는 73.0%와 69.2%로 4%포인트가 채 되지 않습니다.</p>
+<p>PDF 검토는 채점 기준을 모두 충족해야 통과로 치는 평가입니다. 가장 높은 Astra도 절반을 넘지 못했습니다. 계약서나 보고서에서 숫자를 뽑는다면 어느 모델을 쓰든 쪽수를 함께 받아 <a href="https://dop3n.tistory.com/entry/ai-pdf-summary-verification" style="color:#1a73e8;text-decoration:none;" target="_blank">원문과 대조</a>해야 합니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="같은-정원을-맡겼을-때-달라진-결과물">
+<h2 id="같은-정원을-맡겼을-때-달라진-결과물">같은 정원을 맡겼을 때 달라진 결과물</h2>
+<p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">앤트로픽은</a> 5.6에서 그림을 읽고 공간을 이해하는 능력이 특히 좋아졌다고 설명합니다. 도면을 보고 부품을 설계하는 BenchCAD 2.1 점수는 65.3%에서 91.4%로 올랐습니다. 화면을 보며 마우스로 144조각 퍼즐을 맞추는 시험에서는 Opus 5.6이 다섯 번 모두 13~17분 만에 끝냈고, 5.5는 제한 시간 안에 한 번도 완성하지 못했습니다.</p>
+<p>아래는 두 모델에 같은 정원의 재배 계획을 Claude Sheets로 만들게 한 결과입니다. 몇 주 차인지 입력하면 그때 심고 거둘 작물이 그림에 나타납니다.</p>
+<div class="devlog-rich__figure devlog-rich__figure--scroll-mobile" data-media-id="garden-compare" style="--rich-media-width:900px;--rich-mobile-scroll-width:760px"><div class="devlog-rich__media-scroll" tabindex="0" role="region" aria-label="스크린샷 가로 스크롤"><div class="devlog-rich__native-image devlog-rich__image">@@MEDIA:garden-compare@@</div></div><p class="devlog-rich__caption">왼쪽이 Opus 5.5, 오른쪽이 Opus 5.6입니다. 모바일에서는 좌우로 밀어 보세요.</p></div>
+<p>28주 차 화면을 보면 두 모델 모두 호박을 거둘 때라고 안내합니다. 5.5에도 나무와 연못이 있지만 호박밭을 뺀 나머지 밭은 노란 무늬로만 채웠습니다. 5.6은 밭마다 작물을 그리고 단풍 든 나무와 온실을 더했습니다. 웹페이지나 대시보드처럼 보이는 결과물이 중요한 일이라면 이런 차이가 도움이 됩니다. 앤트로픽이 직접 고른 시연입니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="claude-code에서-초기화되는-강도-설정">
+<h2 id="claude-code에서-초기화되는-강도-설정">Claude Code에서 초기화되는 강도 설정</h2>
+<p>Claude Code 2.1.354부터 대부분의 요금제에서 Opus의 기본 모델이 5.6으로 바뀌었습니다. 업데이트한 뒤 확인할 내용은 세 가지입니다. <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" style="color:#1a73e8;text-decoration:none;" target="_blank">변경 기록</a></p>
+<ul><li><strong>추론 강도:</strong> 5.5에서 저장한 강도는 넘어오지 않고 Medium으로 시작합니다. 바꾸려면 <code style="background:#f0f0f0;border-radius:3px;padding:2px 5px;font-family:Menlo,Consolas,monospace;font-size:0.92em;">/effort</code>를 입력합니다.</li><li><strong>모델 지정:</strong> 계정에 저장한 5.5 선택은 5.6으로 옮겨집니다. 설정 파일에 모델 ID를 적어 두었다면 그대로 유지됩니다. 5.5로 돌아가려면 <code style="background:#f0f0f0;border-radius:3px;padding:2px 5px;font-family:Menlo,Consolas,monospace;font-size:0.92em;">/model claude-opus-5-5</code>를 입력합니다.</li><li><strong>회사 계정:</strong> Enterprise에서는 관리자가 새 모델을 허용해야 쓸 수 있습니다.</li></ul>
+<p>클로드 앱에서는 Pro부터 Opus 5.6을 고를 수 있습니다. 한국에서 본 Pro의 월 결제 가격은 부가세를 포함해 22달러입니다. API 단가는 100만 토큰당 입력 4달러, 출력 20달러로 5.5와 같습니다. 토큰은 AI가 글을 나눠 처리하는 단위입니다.</p>
+<p>생물학, 보안, 암호 해독, LLM 사전학습 연구와 관련된 일부 요청은 안전장치 때문에 이전 모델이 대신 답할 수 있습니다. <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">앤트로픽은</a> 관련 없는 작업이 함께 걸리는 경우도 있다고 밝혔습니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="1월-4일까지-늘어난-사용량과-한도-초기화-1회">
+<h2 id="1월-4일까지-늘어난-사용량과-한도-초기화-1회">1월 4일까지 늘어난 사용량과 한도 초기화 1회</h2>
+<p>유료 요금제에서는 한국 시간으로 <strong>12월 22일 오전 4시부터 2027년 1월 4일 오전 9시까지</strong> 사용량이 절반만 차감됩니다. 5시간 한도와 주간 한도에 모두 적용되고 따로 신청할 필요는 없습니다. 이미 쓴 양은 그대로 남습니다. <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" style="color:#1a73e8;text-decoration:none;" target="_blank">행사 안내</a></p>
+<div class="rich-table-wrap"><table><thead><tr><th>혜택</th><th>대상</th><th>기한 (한국 시간)</th></tr></thead><tbody><tr><td>사용량 절반 차감</td><td>12월 22일 오전 3시 전에 만든 Pro·Max·Ultra 계정, Team과 좌석제 Enterprise 조직</td><td>1월 4일 오전 9시</td></tr><tr><td>한도 초기화 1회</td><td>12월 22일 오전 3시 전에 시작한 요금제</td><td>12월 25일 오후 4시 59분</td></tr></tbody></table></div>
+<p>계정이 그 전에 있었다면 행사 중에 유료로 가입해도 사용량 혜택을 받습니다. 앤트로픽이 신규 가입자 대상 혜택을 먼저 마감할 수 있으니 결제하기 전에 행사 안내를 확인하세요. 한도 초기화는 설정의 사용량 메뉴에서 직접 눌러야 하고, 기한 안에 쓰지 않으면 사라집니다. <strong>한도를 거의 채웠을 때 쓰는 편이 유리합니다.</strong></p>
+<p>무료 계정과 API, 별도로 산 사용 크레딧, 사용량제 Enterprise는 대상이 아닙니다. HIPAA 설정을 켠 조직과 정부 기관, 공립학교, 공립대학의 Enterprise도 제외됩니다.</p>
+<p>함께 나온 Sonnet 5.6은 토큰 단가가 Opus의 절반이고 무료 계정에서도 쓸 수 있습니다. 무료로 충분한 일과 Opus가 필요한 일은 <a href="https://dop3n.tistory.com/entry/Claude-Sonnet-56-vs-Sonnet-55-vs-Opus-56-%EB%AC%B4%EB%A3%8C-%ED%81%B4%EB%A1%9C%EB%93%9C%EB%A1%9C-%EC%B6%A9%EB%B6%84%ED%95%9C-%EC%9D%BC" style="color:#1a73e8;text-decoration:none;" target="_blank">Claude Sonnet 5.6 비교 글</a>에서 따로 다룹니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="참고-자료">
+<h2 id="참고-자료">참고 자료</h2>
+<ul><li>앤트로픽 <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.6과 Sonnet 5.6 발표</a> · <a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">클로드 앱 변경 기록</a> · <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" style="color:#1a73e8;text-decoration:none;" target="_blank">Claude Code 변경 기록</a> · <a href="https://claude.com/pricing" style="color:#1a73e8;text-decoration:none;" target="_blank">요금제</a> · <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" style="color:#1a73e8;text-decoration:none;" target="_blank">연말 행사 안내</a></li><li>Artificial Analysis <a href="https://artificialanalysis.ai/models/comparisons" style="color:#1a73e8;text-decoration:none;" target="_blank">모델 비교</a> · <a href="https://artificialanalysis.ai/models/claude-opus-5-6" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.6</a> · <a href="https://artificialanalysis.ai/models/claude-opus-5-5" style="color:#1a73e8;text-decoration:none;" target="_blank">Opus 5.5</a> · <a href="https://artificialanalysis.ai/models/gpt-6-3-astra" style="color:#1a73e8;text-decoration:none;" target="_blank">GPT-6.3 Astra</a> · <a href="https://artificialanalysis.ai/evaluations/frontiercode-2-0" style="color:#1a73e8;text-decoration:none;" target="_blank">코드 수정 평가</a> · <a href="https://artificialanalysis.ai/methodology/intelligence-benchmarking" style="color:#1a73e8;text-decoration:none;" target="_blank">평가 방법</a></li><li>Cognition <a href="https://cognition.com/blog/frontier-code-2.0" style="color:#1a73e8;text-decoration:none;" target="_blank">FrontierCode 2.0 채점 방식</a></li></ul>
+</section>
+</article>
