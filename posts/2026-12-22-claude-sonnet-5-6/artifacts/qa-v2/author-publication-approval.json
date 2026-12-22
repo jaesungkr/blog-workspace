@@ -1,0 +1,14 @@
+{
+  "instruction": "게시해줘 (첫 게시 지시) / 이 계정으로 로그인 후 발행 (계정 확인 질문에 대한 답) / 응 (수정본, 발행 순서, 상호 링크를 제시한 뒤)",
+  "source_pass_sha256": "fb43c0a60d4eb142656f170bd659e4930ab967b6b894baea2388679dd9b2a4e6",
+  "media_sha256": {
+    "sonnet-launch": "10931fc27b6f2999626186e95ad26de21fb15408d255ea5850e84b6db8f5d4ba",
+    "claude-plans": "376cf69b1dd9d3a2cd22ff6c6f45a039d49888b5b40df2313dfbdb768e4b319a"
+  },
+  "approved_draft_commit": "208582903b4ebee3e7b18a3714a39203450c38bb",
+  "target_blog": "https://dop3n.tistory.com",
+  "recorded_at": "2026-12-22T13:53:00+09:00",
+  "authorized_scope": "attach_assemble_preview_publish, 두 글의 상호 링크 추가 포함. Sonnet 글을 먼저 발행",
+  "final_publish_authorized": true,
+  "runtime_browser": "Claude in Chrome"
+}
