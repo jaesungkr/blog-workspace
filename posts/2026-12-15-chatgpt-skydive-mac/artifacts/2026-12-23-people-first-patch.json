@@ -1,0 +1,93 @@
+{
+  "post_id": 196,
+  "url": "https://dop3n.tistory.com/196",
+  "base_editor_sha256": "57822d77c43ea32893c366a89deea4e2d3da5a5a319da6d8247f2ec8dcb6ddca",
+  "article_sha256": "7a60b3818e87e27cb73b84ff2289fb2c267e9a950055bc27db5388503f077d18",
+  "base_master": "07bdf677890afdc95a745e67c23d5a0406cb344a",
+  "changes": [
+    {
+      "before": "<p data-ke-size=\"size16\">예를 들어 원형 차트를 선택하고 &ldquo;이거 막대그래프로 바꿔 줘&rdquo;라고 말하면 챗GPT가 차트 메뉴를 엽니다. 이때 &ldquo;가로 막대로 해 줘&rdquo;라고 덧붙이거나 마우스를 움직여 직접 고를 수 있습니다.</p>",
+      "after": "<p data-ke-size=\"size16\">원형 차트를 선택하고 “차트 종류를 바꾸는 버튼만 알려 줘”라고 하면 스카이다이브가 화면에서 해당 버튼을 짚어 줍니다. “이거 막대그래프로 바꿔 줘”라고 하면 차트 메뉴를 엽니다. 이때 “가로 막대로 해 줘”라고 덧붙이거나 마우스를 움직여 직접 고를 수 있습니다.</p>",
+      "before_sha256": "744e3c8ba56ae8bb728e0bf04928d9b84855e84f5af97c4fb22a1def868d2b45",
+      "after_sha256": "ac4f91215664e53689221ef6d99193b71d859437cd73219860d2a103ee779d3a"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://openai.com/index/meet-skydive/\" target=\"_blank\" rel=\"noopener\">OpenAI의 설명</a>에 따르면 기존 챗GPT는 버튼을 누른 뒤 어떤 메뉴가 열렸는지 확인하려면 화면을 다시 캡처해야 했습니다. 스카이다이브는 맥 화면 전체를 실시간 영상으로 봅니다. 음성 대화를 켜 두면 작업 도중에도 말로 요청을 바꿀 수 있습니다.</p>",
+      "after": "<p data-ke-size=\"size16\">어떤 그래프가 어울릴지 의논할 때는 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/8400625-voice-mode-faq\" target=\"_blank\" rel=\"noopener\">챗GPT 음성 대화</a>로도 충분합니다. 휴대폰에서 화면 공유를 쓸 수 있다면 차트를 보여 주면서 설명을 들을 수 있습니다. 웹에서 발표에 쓸 통계 자료를 찾아 정리하는 일은 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/11752874-chatgpt-agent\" target=\"_blank\" rel=\"noopener\">챗GPT의 에이전트 기능</a>에 맡길 수 있습니다.</p>\n<p data-ke-size=\"size16\"><b>지금 맥에 열어 둔 슬라이드</b>에서 차트 모양을 보며 바로 고치고 싶을 때는 스카이다이브가 편리합니다. <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://openai.com/index/meet-skydive/\" target=\"_blank\" rel=\"noopener\">OpenAI의 설명</a>에 따르면 기존 챗GPT의 컴퓨터 조작 기능은 클릭한 뒤 화면을 다시 캡처해 결과를 확인했습니다. 스카이다이브는 메뉴가 열리는 동안에도 화면을 실시간 영상으로 봅니다. 음성 대화를 켜 두면 작업 도중에도 말로 요청을 바꿀 수 있습니다.</p>",
+      "before_sha256": "ff452f4d0bce94a67670d7082665283baa0d6e66d73bfffa9efc7ddb23d2099b",
+      "after_sha256": "c43c04c8f3dc4825da35bfddbae5932b2a84832ec9205fab817dad1783266558"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\">맥에서 Skydive를 쓰려면 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\" target=\"_blank\" rel=\"noopener\">macOS 26 이상</a>이 필요합니다. 2026년 12월 18일부터는 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://openai.com/index/meet-skydive/\" target=\"_blank\" rel=\"noopener\">Windows용 ChatGPT 앱</a>에서도 Skydive를 쓸 수 있습니다. 아래 설정과 단축키는 맥 기준입니다.</p>",
+      "after": "<p data-ke-size=\"size16\">맥에서는 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\" target=\"_blank\" rel=\"noopener\">macOS 26 이상</a>이 필요합니다. 2026년 12월 18일부터는 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://openai.com/index/meet-skydive/\" target=\"_blank\" rel=\"noopener\">Windows용 ChatGPT 앱</a>에서도 Skydive를 쓸 수 있습니다. <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://learn.chatgpt.com/docs/features/skydive\" target=\"_blank\" rel=\"noopener\">지원 버전</a>은 Windows 10 버전 2004(빌드 19041) 이상이며 Windows 11도 포함됩니다.</p>",
+      "before_sha256": "c680ed147cd637907800148c1a4f34a053c7802d28674db62a6501a867d85418",
+      "after_sha256": "ecd95e581409a85c4f38c7512aeb2ac648bea5673206cf2ef05d2da1b6fa87de"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\"><b>Plus</b> 계정과 <b>Business Standard</b> 좌석에는 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001753-skydive-holiday-promo\" target=\"_blank\" rel=\"noopener\">기간 한정 무료 체험</a>이 순차적으로 적용됩니다. 기본 속도(Default)로 <b>주당 최대 60분</b>까지 쓸 수 있습니다. 체험 시간이 남아 있어도 한국 시간으로 <b>2027년 1월 3일 오전 3시</b>에 체험이 끝납니다.</p>",
+      "after": "<p data-ke-size=\"size16\"><b>Plus</b> 계정과 <b>Business Standard</b> 좌석에는 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001753-skydive-holiday-promo\" target=\"_blank\" rel=\"noopener\">기간 한정 무료 체험</a>이 순차적으로 적용됩니다. 별도로 신청할 필요 없이 기본 속도(Default)로 <b>주당 최대 60분</b>까지 쓸 수 있습니다. 체험 시간은 처음 사용한 날부터 7일마다 갱신되며, 남은 시간과 관계없이 한국 시간으로 <b>2027년 1월 3일 오전 3시</b>에 체험이 끝납니다.</p>\n<p data-ke-size=\"size16\">예를 들어 2026년 12월 25일에 처음 쓰면 2027년 1월 1일에 다시 60분을 쓸 수 있습니다. 12월 28일에 시작하면 다음 갱신일인 1월 4일보다 체험이 먼저 끝납니다.</p>",
+      "before_sha256": "d33c6b68df23e070aabb574078699769fc835e784454e8a3c661d080ed8b01b7",
+      "after_sha256": "4ef5ced9d20d167a628ff762e4929a9c3071f1dc7a71c7eec42bf82dab7508ff"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\">먼저 Skydive를 쓸 수 있는 계정이나 워크스페이스를 선택했는지 확인합니다. 앱 메뉴에서 <b>Check for Updates</b>를 눌러 새 버전이 있으면 설치합니다. 이미 최신 버전이라면 앱을 완전히 종료했다가 다시 엽니다.</p>",
+      "after": "<p data-ke-size=\"size16\">먼저 이용 대상인 계정이나 워크스페이스를 선택합니다. 맥에서는 앱 메뉴의 <b>Check for Updates</b>를 누릅니다. Windows에서 Microsoft Store로 앱을 설치했다면 스토어에서 업데이트를 확인합니다. 최신 버전이어도 앱을 완전히 종료했다가 다시 열어 보세요. Windows에서는 계정에 따라 버튼이 늦게 나타날 수 있습니다.</p>",
+      "before_sha256": "ca826ad4c6ae7f77c75c31c040254eafa6477fcac6f9818c12aa8fd5a6cd990d",
+      "after_sha256": "33063f60cbc1e2a72ad0b13238e47902f9f35d183a76c347f1a18211c80775e5"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://learn.chatgpt.com/docs/features/skydive#get-started\" target=\"_blank\" rel=\"noopener\">ChatGPT Learn의 미리보기</a>에서 프로필 옆 버튼을 누르고 마이크를 켜는 순서를 볼 수 있습니다.</p>",
+      "after": "<p data-ke-size=\"size16\">Windows에서는 사이드바 아래의 Skydive를 누르고 화면 기록 권한을 요청하는 창이 뜨면 <b>Allow</b>를 선택합니다. 설정을 바꾸려면 작업 표시줄에서 Skydive 아이콘을 마우스 오른쪽 버튼으로 클릭한 뒤 <b>Settings</b>를 엽니다.</p>\n<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://learn.chatgpt.com/docs/features/skydive#get-started\" target=\"_blank\" rel=\"noopener\">ChatGPT Learn</a>에서 맥과 Windows의 설정 순서를 확인할 수 있습니다. 미리보기는 내 화면이나 마이크에 접근하지 않습니다.</p>",
+      "before_sha256": "68998b5250077ffb079cacdaeb753a1cdad7c8508d6c006d2f44c56b211dd7f0",
+      "after_sha256": "24ba2495d1c88ecf2e17bd0c85e5474003ba094071f0d329471e33b465672423"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\">Skydive에 화면 접근을 허용하면 다른 창에 열어 둔 문서나 메신저 알림까지 맥 화면 전체가 공유됩니다.</p>",
+      "after": "<p data-ke-size=\"size16\">Skydive에 화면 접근을 허용하면 맥 화면에 보이는 문서와 메신저 알림도 함께 공유됩니다. 먼저 다른 사람에게 보여 주기 어려운 창을 닫고 알림을 잠시 꺼 둡니다.</p>",
+      "before_sha256": "a0394d647dc0a68ed3355947d06943851932e01a2cf6dc5fbacb8f8a305ae4b3",
+      "after_sha256": "a840d953ad6b4fb29d9723104cedb1b2c4664b8c1731740f46fc19afbf9072fe"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac\" target=\"_blank\" rel=\"noopener\">맥에서 필요한 권한</a>은 Skydive에 맡길 작업에 따라 다릅니다.</p>",
+      "after": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\" target=\"_blank\" rel=\"noopener\">맥에서 필요한 권한</a>은 Skydive에 맡길 작업에 따라 다릅니다.</p>",
+      "before_sha256": "361531e1ae7a3a464d73e6aa16be00e951e36387baa14a54fca66738ad6abc4e",
+      "after_sha256": "08010045c5644a206888e1d58716e964b329503dd298b2fab8ea9982e53b5f52"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac\" target=\"_blank\" rel=\"noopener\">OpenAI 도움말의 차트 예시</a>를 응용해 슬라이드 두 장 중 한 장만 수정하는 방법입니다. 첫 장에 원형 차트를 넣고 슬라이드를 복제합니다. 두 번째 슬라이드에서 차트를 선택한 뒤 화면 위쪽 Skydive 입력란에 다음과 같이 입력합니다.</p>",
+      "after": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\" target=\"_blank\" rel=\"noopener\">OpenAI 도움말의 차트 예시</a>를 응용해 슬라이드 두 장 중 한 장만 수정하는 연습입니다. 첫 장에 <b>데이터를 편집할 수 있는 원형 차트</b>를 넣고 슬라이드를 복제합니다. 차트를 캡처한 사진을 붙여 넣으면 차트 편집 메뉴가 나오지 않습니다. 두 번째 슬라이드에서 차트를 선택한 뒤 화면 위쪽 Skydive 입력란에 다음과 같이 입력합니다.</p>",
+      "before_sha256": "92c61e2f07f5f9120085af15f4e961c3eb17dd32689a6005d0ce0155af61bca4",
+      "after_sha256": "7fc5a1e50afe235bfde45963c51993d18d451f8f42bcfe298f522cd40f5ad167"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\">두 슬라이드를 비교하면 어느 차트가 바뀌었는지 알 수 있습니다. 항목 이름과 값은 각 차트의 데이터 표에서 비교합니다.</p>",
+      "after": "<p data-ke-size=\"size16\">첫 번째 슬라이드에는 원형 차트가 그대로 있고 두 번째에만 가로 막대그래프가 보이는지 확인합니다. 두 차트의 데이터 표를 열어 항목 이름과 값도 같은지 비교합니다.</p>",
+      "before_sha256": "174e46bc78c58ae907a38ce1b22816bc72479b42d8da7ae5af23870648411954",
+      "after_sha256": "3a0658b6ac3ed883bbbb940b8d17a09caaf65096750f6c34332eb4087f6697eb"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac\" target=\"_blank\" rel=\"noopener\">Mac 도움말</a>에 따르면 마우스를 움직이거나 다른 앱에 글을 입력해도 일부 동작은 계속될 수 있습니다. 잠시 멈췄다가 마우스에서 손을 떼면 다시 움직이기도 합니다. 작업을 중단하려면 <b>Stop</b>을 누릅니다. 1초 안에 Esc를 두 번 눌러도 되지만 입력란에 커서가 있으면 작성 중인 글이 지워질 수 있습니다.</p>",
+      "after": "<p data-ke-size=\"size16\"><a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\" target=\"_blank\" rel=\"noopener\">Mac 도움말</a>에 따르면 마우스를 움직이거나 다른 앱에 글을 입력해도 일부 동작은 계속될 수 있습니다. 잠시 멈췄다가 마우스에서 손을 떼면 다시 움직이기도 합니다. 작업을 중단하려면 <b>Stop</b>을 누릅니다. 맥에서는 1초 안에 Esc를 두 번 눌러도 되지만 입력란에 커서가 있으면 작성 중인 글이 지워질 수 있습니다.</p>",
+      "before_sha256": "9f72336bed16c68fe53ceb634ddbff1ddbfad583ec3d9c5764770966037cd838",
+      "after_sha256": "7c65507028ef6d652e9726562f61ab20bf77e1a367162fb6e5f01041251330c7"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\">Stop을 눌러도 Skydive는 열려 있습니다. <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://learn.chatgpt.com/docs/features/skydive#interrupt-and-steer\" target=\"_blank\" rel=\"noopener\">음성 연결을 끊으려면 파형 버튼</a>을 누릅니다. 앱까지 닫으려면 Dock에서 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://openai.com/index/meet-skydive/\" target=\"_blank\" rel=\"noopener\">Skydive 아이콘</a>을 마우스 오른쪽 버튼으로 클릭하고 <b>Quit</b>을 선택합니다.</p>",
+      "after": "<p data-ke-size=\"size16\">맥에서 Stop을 눌러도 Skydive는 열려 있습니다. <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://learn.chatgpt.com/docs/features/skydive#get-started\" target=\"_blank\" rel=\"noopener\">음성 연결을 끊을 때</a>는 맥에서 파형 버튼을, Windows에서 Stop을 누릅니다. 맥에서 앱까지 닫으려면 Dock에서 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://openai.com/index/meet-skydive/\" target=\"_blank\" rel=\"noopener\">Skydive 아이콘</a>을 마우스 오른쪽 버튼으로 클릭하고 <b>Quit</b>을 선택합니다.</p>",
+      "before_sha256": "41bb5481f338fefdc603e793854b095da87e718a3142daf587584d854f11470b",
+      "after_sha256": "7519346cf38069b851597ef7010de1f08acd6eb84acc12eb1cbb332ee5849cc6"
+    },
+    {
+      "before": "<p data-ke-size=\"size16\">글을 입력하거나 Skydive가 듣기 시작하면 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/ko-kr/articles/20001745-using-skydive-on-your-mac\" target=\"_blank\" rel=\"noopener\">사용량이 집계됩니다</a>. 듣기 모드에서는 말을 하지 않는 동안에도 사용 시간이 차감됩니다.</p>",
+      "after": "<p data-ke-size=\"size16\">글을 입력하거나 Skydive가 듣기 시작하면 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\" target=\"_blank\" rel=\"noopener\">사용량이 집계됩니다</a>. 듣기 모드에서는 말을 하지 않는 동안에도 시간이 차감됩니다. 차트를 고친 뒤 혼자 발표 연습을 할 때는 음성 연결을 먼저 끊어 두는 편이 좋습니다.</p>\n<p data-ke-size=\"size16\">Pro나 Business Premium의 남은 한도와 갱신 시각은 <a style=\"color: #1a73e8; text-decoration: none;\" href=\"https://help.openai.com/en/articles/11752874-chatgpt-agent\" target=\"_blank\" rel=\"noopener\">ChatGPT의 Settings → Usage</a>에서 확인할 수 있습니다. 기본 한도를 다 쓴 뒤에도 사용할 수 있는 크레딧이 있으면 작업이 계속되면서 크레딧이 차감될 수 있습니다.</p>",
+      "before_sha256": "81b79c5d956d0655006935d8e01be63769b9fc3bc4aec45621ec0580f6d310a4",
+      "after_sha256": "e1333a3b7ee0c965de7d7fc251f244be7c8d529b3ef49bc5b4688d96c85d90db"
+    },
+    {
+      "before": "<h2 data-ke-size=\"size26\">스카이다이브로 이 글도 수정해 봤습니다</h2>",
+      "after": "<h2 data-ke-size=\"size26\">스카이다이브로 이 글을 고칠 때 맡긴 일</h2>",
+      "before_sha256": "09f2600df5219c7876d4341d3e9264ee5ef78ea9c3b15788b4138c0f5b3b04bf",
+      "after_sha256": "3e7b624ae0c7bfce808ddebd47b0cd8b30af7babab27f9503874a4fc8c7106cd"
+    }
+  ]
+}

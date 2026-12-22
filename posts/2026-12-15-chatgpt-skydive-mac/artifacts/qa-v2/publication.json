@@ -95,5 +95,64 @@
         }
       ]
     }
+  },
+  "people_first_revision": {
+    "verified_at": "2026-12-23T01:31:00+09:00",
+    "published_url": "https://dop3n.tistory.com/196",
+    "original_published_at": "2026-12-15T19:28:03+09:00",
+    "public_title": "챗GPT 스카이다이브(Skydive), 맥 화면을 보고 클릭과 입력을 대신하는 기능",
+    "scope": "승인된 14개 HTML 변경. 기존 사용 경험, 사진, 제목, 대표 이미지, 발행 시각, 목차·표 보존.",
+    "base_master": "07bdf677890afdc95a745e67c23d5a0406cb344a",
+    "approved_reviewing_article_sha256": "7a60b3818e87e27cb73b84ff2289fb2c267e9a950055bc27db5388503f077d18",
+    "published_archive_article_sha256": "66425007ea4ec36187d493982968cf66b75139003c8d81768e7adf13bec996b6",
+    "candidate_public_normalized_text_equal": true,
+    "public_normalized_text_sha256": "069016091e831f7d3297b7338ac919ab51ea29e53b038c9d5b9a419606463d46",
+    "public_fragment_archive_sha256": "6e2e82539acee09b88d3329c858902dae87d2c2f855db5f57fd0a22e5535d1c8",
+    "public_fragment_archive": "artifacts/2026-12-23-public-fragment.html",
+    "public_fragment_note": "공개 본문의 보관용 사본. 첨부 서명·CDN 참조 및 이벤트 속성을 제거하고 공개 사진 5장의 Git 보관 경로를 사용했습니다.",
+    "body_images": [
+      {
+        "position": 1,
+        "archive_path": "assets/openai-skydive-sidebar.webp",
+        "sha256": "e73c03a79450585d94f4aab0bdcb7a22562e6aef7b1c18bc52c5d0f1e0cfd802",
+        "bytes": 87256,
+        "identical_to_pre_revision_public": true
+      },
+      {
+        "position": 2,
+        "archive_path": "assets/openai-skydive-dock.webp",
+        "sha256": "5bbbf3d3bc378ad7987ee6b000e8813838701b61971471bfed19171bcdf72af3",
+        "bytes": 74518,
+        "identical_to_pre_revision_public": true
+      },
+      {
+        "position": 3,
+        "archive_path": "assets/skydive-experience-chat.png",
+        "sha256": "c496bc938182e8ca8c686ce59e6a44473de739a57046af10f75238e75d2c4826",
+        "bytes": 351042,
+        "identical_to_pre_revision_public": true
+      },
+      {
+        "position": 4,
+        "archive_path": "assets/skydive-experience-accessibility.png",
+        "sha256": "d90926430d406fa63911a465e1b2c7b5682d257f405cdccca617f5680425ede6",
+        "bytes": 749852,
+        "identical_to_pre_revision_public": true
+      },
+      {
+        "position": 5,
+        "archive_path": "assets/skydive-experience-editor.png",
+        "sha256": "3599fc958888791bcd0d7e6ae6cabe47d17fd255873c1183e937b8623e323482",
+        "bytes": 606664,
+        "identical_to_pre_revision_public": true
+      }
+    ],
+    "table_count": 1,
+    "toc_links": 5,
+    "headings": 6,
+    "preview_qa": "artifacts/qa-v2/people-first-preview.json (360/390/768/1280 light/dark, original Codex QA; legacy link-card contrast and two missing alt attributes retained)",
+    "independent_source_pass": "artifacts/qa-v2/source-pass.json",
+    "remote_media_v2": "formal v2 receipt not generated; public media downloads verified byte-for-byte before/after, not a formal v2 pass",
+    "publication_verification": "Dot completed existing Kakao challenge, public page loaded and original metadata plus revised content and images checked. Codex archival session interrupted by permission review; approved archive preserved from its local prepared files."
   }
 }

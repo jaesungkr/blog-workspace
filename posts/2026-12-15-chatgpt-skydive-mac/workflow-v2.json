@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "standard-rich",
+  "scope": "complete",
+  "primary_reader": "음성 대화와 화면 조작을 구별해 내 컴퓨터에서 스카이다이브를 처음 써 보려는 국내 독자",
+  "direct_capture": false,
+  "gif": false,
+  "generated_lead": false,
+  "infographic": false,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": true,
+  "include_768": true,
+  "second_remote_fetch": false,
+  "decision_note": "기존 196번의 안내 문구를 개선합니다. 기존 공식 이미지 두 장과 작성자 체험 사진 세 장, 표와 발행 정보를 유지합니다. 새 이미지나 표를 만들지 않습니다.",
+  "publication_mode": "codex-browser"
+}
