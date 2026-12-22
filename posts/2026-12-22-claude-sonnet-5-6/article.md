@@ -4,12 +4,12 @@ slug: claude-sonnet-5-6
 date: 2026-12-22
 category: "Log"
 subcategory: "AI 모델 · 비교"
-status: reviewing
+status: published
 format: rich-post-v2
 tags: [Claude Sonnet 5.6, Claude Sonnet 5.5, Claude Opus 5.6, 무료 클로드, AI 모델 비교, 클로드, Claude Pro]
 summary: "무료 클로드의 새 기본 모델 Sonnet 5.6을 Sonnet 5.5, 유료 모델 Opus 5.6과 점수·작업별 성능·요금제로 비교하고, 무료로 충분한 일과 Pro가 필요한 일을 나눴습니다."
 hero_image: assets/01-sonnet-5-6.png
-published_url: ""
+published_url: "https://dop3n.tistory.com/entry/Claude-Sonnet-56-vs-Sonnet-55-vs-Opus-56-%EB%AC%B4%EB%A3%8C-%ED%81%B4%EB%A1%9C%EB%93%9C%EB%A1%9C-%EC%B6%A9%EB%B6%84%ED%95%9C-%EC%9D%BC"
 sources:
   - https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
   - https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6

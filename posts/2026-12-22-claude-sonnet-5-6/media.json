@@ -16,7 +16,7 @@
       "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "raw_path": "artifacts/captures/01-sonnet-5-6.png",
       "publish_path": "assets/01-sonnet-5-6.png",
-      "tistory_url": "",
+      "tistory_url": "https://blog.kakaocdn.net/dna/lp0qK/dJMcagBoW8B/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1W9mK1e_FXBUYIQNZZ0djR0ogM_E8GVo7Xd8JMFuxHBAspfTmYOUBj92CRKVPyD15nvn6XowuuXRO1n8h6VHbM6/img.png",
       "width": 616,
       "height": 420,
       "display_width": 616,
@@ -29,7 +29,8 @@
       ],
       "redactions": [],
       "sha256": "10931fc27b6f2999626186e95ad26de21fb15408d255ea5850e84b6db8f5d4ba",
-      "status": "validated"
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@lp0qK/dJMcagBoW8B/AAAAAAAAAAAAAAAAAAAAANmhZrlgGSeIYv6jXfZRyi0PislKQDDCcPY6KKy66UNW/img.png|CDM|1.3|{\"originWidth\":616,\"originHeight\":420,\"style\":\"alignCenter\",\"filename\":\"01-sonnet-5-6.png\",\"alt\":\"흰 곡선 무늬가 있는 푸른 바탕에 Claude Sonnet 5.6이라고 적힌 앤트로픽 발표 화면\"}_##]"
     },
     {
       "id": "claude-plans",
@@ -45,7 +46,7 @@
       "source_url": "https://claude.com/pricing",
       "raw_path": "artifacts/captures/02-claude-plans.png",
       "publish_path": "assets/02-claude-plans.png",
-      "tistory_url": "",
+      "tistory_url": "https://blog.kakaocdn.net/dna/x1f5a/dJMcaausWUm/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1UNukcBS9kLPaHgiWtGgBvY3gI3UHx8UOYa0AjyrS6hjfPrVf9S5dWfzx9lXym7jzzFeYLoSXGoODhokmkQ9cLv/img.png",
       "width": 1600,
       "height": 1200,
       "display_width": 900,
@@ -59,7 +60,8 @@
       "redactions": [],
       "sha256": "376cf69b1dd9d3a2cd22ff6c6f45a039d49888b5b40df2313dfbdb768e4b319a",
       "status": "validated",
-      "mobile_scroll_width": 760
+      "mobile_scroll_width": 760,
+      "tistory_embed": "[##_Image|kage@x1f5a/dJMcaausWUm/AAAAAAAAAAAAAAAAAAAAAKNpRD9mLm6m_W9v7rt5NKk_aB6LN1G5tY5A1VjOuxab/img.png|CDM|1.3|{\"originWidth\":1600,\"originHeight\":1200,\"style\":\"alignCenter\",\"filename\":\"02-claude-plans.png\",\"alt\":\"한국에서 접속한 클로드 요금표. Free 0달러, Pro 18.34달러, Max 110달러, Ultra 220달러\"}_##]"
     }
   ]
 }
