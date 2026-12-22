@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "post_id": 183,
+  "url": "https://dop3n.tistory.com/entry/GPT-62-Sol-vs-GPT-61-Sol-vs-GPT-62-Astra-%EC%BD%94%EB%94%A9-%EC%84%B1%EB%8A%A5%C2%B7API-%EA%B0%80%EA%B2%A9-%EB%B9%84%EA%B5%90",
+  "title": "GPT-6.2 Sol vs GPT-6.1 Sol vs GPT-6.2 Astra - 코딩 성능·API 가격 비교",
+  "visibility": "public",
+  "category": "AI·개발/AI 모델·비교",
+  "observed_publication_time": "2026-11-18T12:42+09:00",
+  "archive_recovered_on": "2026-12-23",
+  "archive_type": "public-rendered-markdown-and-media-recovery",
+  "latest_revision": {
+    "approved_at": "2026-12-23T00:03+09:00",
+    "revision": "Add dated GPT-6.3 Astra comparison and internal links before first image.",
+    "original_publication_preserved": true,
+    "public_verified": true,
+    "images": 5,
+    "tables": 2,
+    "og_image_present": true
+  },
+  "source_content_sha256": "279a0d62d255a2687b0e821e73fb5dbbd7c6043f0eaf8829609ac16d40482262",
+  "archive_sha256": {
+    "article.md": "ae45e125d106ece717554659836bab37757d421989a6fa08a78c2a71719b5347",
+    "assets/01-official-hero.jpg": "78e63aa5e53acfbe6287cfc75e0410c9315e6081f3c3fe8b2875ccb80cfdec45",
+    "assets/02-sol-intro.jpg": "739ff6f24e76dc2c43fb9953d8f3323e3b5587f36ec57dac3351a0478e98ab96",
+    "assets/03-frontiercode.jpg": "c2054331062718e15b9bc8fbeac967593538efdea06687f994a3b4969bfc5414",
+    "assets/04-lifeval.jpg": "eb80661fae52c1d3a16a1e970005f68b9b12d04810f6d6752941802f53af530c",
+    "assets/05-availability.jpg": "352ee5d312f19701b8613cba2a842babdc2f23146f89ed2ee0187d81197b0f84"
+  },
+  "limits": [
+    "Markdown reconstructed from publicly rendered content, not byte-identical original authoring file.",
+    "Images are actual public downloads; original production files not established.",
+    "No exact native submitted HTML archived; temporary signed URLs omitted.",
+    "Earlier v2 source and independent QA records not recreated.",
+    "Repository tags are descriptive archive labels, not confirmed Tistory tags."
+  ]
+}
