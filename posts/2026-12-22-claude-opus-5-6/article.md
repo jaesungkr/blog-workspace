@@ -1,129 +1,164 @@
-# Claude Opus 5.6 vs Opus 5.5, 코딩 성능과 작업당 비용 비교
+---
+title: "Claude Opus 5.6 vs Opus 5.5, 코딩 성능과 작업당 비용 비교"
+slug: claude-opus-5-6
+date: 2026-12-22
+category: "Log"
+subcategory: "AI 모델 · 비교"
+status: reviewing
+format: rich-post-v2
+tags: [Claude Opus 5.6, Claude Opus 5.5, Claude Fable 5.2, GPT-6.3 Astra, AI 모델 비교, Claude Code, 클로드]
+summary: "Claude Opus 5.6을 Opus 5.5, Fable 5.2, GPT-6.3 Astra와 추론 강도별 코딩 점수·작업당 비용·작업별 성능으로 비교하고, 어떤 설정으로 쓰면 좋은지 정리했습니다."
+hero_image: assets/01-opus-5-6.png
+published_url: ""
+sources:
+  - https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+  - https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6
+  - https://github.com/anthropics/claude-code/releases/tag/v2.1.354
+  - https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion
+  - https://claude.com/pricing
+  - https://artificialanalysis.ai/models/comparisons
+  - https://artificialanalysis.ai/models/claude-opus-5-6
+  - https://artificialanalysis.ai/models/claude-opus-5-5
+  - https://artificialanalysis.ai/models/gpt-6-3-astra
+  - https://artificialanalysis.ai/providers/anthropic
+  - https://artificialanalysis.ai/evaluations/frontiercode-2-0
+  - https://artificialanalysis.ai/methodology/intelligence-benchmarking
+  - https://cognition.com/blog/frontier-code-2.0
+---
 
+Claude Opus 5.6은 앤트로픽이 2026년 12월 21일 공개한 AI 모델입니다. 이전 모델인 Opus 5.5와 API 단가는 같은데, 기본 설정의 코딩 점수는 31%에서 56%로 올랐습니다.
 
-Claude Opus 5.6은 여러 파일에서 오류를 찾아 코드를 고치고 설계도를 읽는 AI 모델입니다. 앤트로픽의 코딩 평가에서 기본 설정 점수가 5.5의 31%에서 56%로 올랐고 API 단가는 그대로입니다.
+{{media:opus-launch}}
 
-**여러 파일에 걸친 버그를 고친다면 Opus 5.6을 기본 설정으로 쓰는 걸 추천합니다.** 같은 날 나온 Sonnet 5.6은 입력과 출력 단가가 각각 절반이라 짧은 수정을 자주 맡길 때 유리합니다.
+**Opus 5.5를 쓰고 있었다면 5.6으로 바꾸고, 추론 강도는 기본값인 Medium으로 두는 것을 추천합니다.** 추론 강도는 AI가 답하기 전에 얼마나 깊이 생각할지 정하는 설정입니다. 5.6은 강도를 높여도 코딩 점수가 거의 그대로였고 비용만 크게 늘었습니다.
 
-[앤트로픽이 12월 21일 발표한 결과](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)입니다. 코딩은 공개 프로젝트의 코드를 얼마나 잘 고쳤는지, 도면은 그림을 보고 부품 모양과 배치 등을 얼마나 정확히 구현했는지 평가했습니다. 두 점수 모두 높을수록 좋습니다. API는 프로그램에서 AI를 불러 쓰는 방식입니다. 요금은 AI가 읽고 쓰는 단위인 토큰 100만 개당 미국 달러로 표시했습니다.
-
-| 평가 항목 | Opus 5.6 | Opus 5.5 | Sonnet 5.6 |
-|---|---:|---:|---:|
-| 코딩 기본 설정 | **56%** | 31% | 47% |
-| 도면과 3D 설계 | **91.4%** | 65.3% | 82.0% |
-| API 입력 | $4 | $4 | $2 |
-| API 출력 | $20 | $20 | $10 |
-
-코딩은 FrontierCode 2.0의 Medium, 도면은 도구를 쓴 BenchCAD 2.1의 Max 결과입니다.
-
-### Claude Code의 기본값 Medium과 Xhigh의 차이
-
-[Claude Code 2.1.354 변경 기록](https://github.com/anthropics/claude-code/blob/5871ec6ea95113fc2d9de352db98b91eb6a48862/CHANGELOG.md#L3-L8)에 따르면 대부분의 요금제에서 Opus를 선택하면 5.6이 열립니다. 계정에서 5.5를 골라 뒀다면 5.6으로 바뀝니다. 설정 파일에 모델 ID를 직접 지정했다면 그 값이 유지됩니다. Enterprise에서는 관리자가 먼저 허용해야 합니다.
-
-![Claude Code 변경 기록에서 Opus 5.6과 Sonnet 5.6의 가격과 Medium 설정을 안내하는 네 항목](assets/release.png)
-
-Claude Code 2.1.354에서 새 모델과 기본 추론 강도를 안내합니다. 모바일에서는 좌우로 밀어 읽을 수 있습니다.
-
-답을 내기 전에 얼마나 깊이 검토할지 정하는 옵션을 [추론 강도](https://dop3n.tistory.com/entry/AI-%EC%B6%94%EB%A1%A0-%EB%A0%88%EB%B2%A8-%EB%B9%84%EA%B5%90)라고 합니다. 5.5에서 저장한 강도는 새 모델로 넘어오지 않습니다. Claude Code에서 5.6은 Medium으로 시작하며 `/effort`로 바꿀 수 있습니다.
-
-첫 표의 [FrontierCode 2.0](https://cognition.com/blog/frontier-code-2.0)은 코드가 작동하는지, 테스트가 충분한지, 요청한 범위만 고쳤는지에 각각 비중을 두고 채점합니다. 필수 조건을 하나라도 어기면 0점입니다. **25%포인트 차이**에는 이렇게 매긴 부분 점수도 포함됩니다.
-
-앤트로픽이 추론 강도를 Xhigh로 높였을 때 Opus 5.6은 57.6%, Sonnet 5.6은 52.1%를 받았습니다. 두 모델의 점수 차이는 Medium에서 9%포인트, Xhigh에서 5.5%포인트입니다. [같은 강도라도](https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6) 모델마다 실제 추론량은 달라집니다.
-
-### Opus 5.5로 만든 운동 기록 앱, Low와 Max의 차이
-
-[앤트로픽의 운동 기록 앱 시연](https://claude.dev/blog/spending-your-effort/)에서는 모델을 **Opus 5.5로 고정**하고 추론 강도만 바꿨습니다. 기능을 일일이 지정하지 않고 같은 앱을 만들어 달라고 했습니다.
-
-![Low에서 1분 30초 만에 만든 운동 기록 입력란과 녹색 막대그래프](assets/low.png)
-
-Opus 5.5의 Low 결과입니다. 모바일에서는 옆으로 밀어 주간 운동량을 볼 수 있습니다.
-
-Low에서는 운동 이름과 무게, 횟수를 입력하는 칸 옆에 주간 운동량을 막대그래프로 보여 줍니다. 1분 30초가 걸렸습니다.
-
-![Max에서 67분 만에 만든 운동별 기록과 날짜별 변화 그래프](assets/max.png)
-
-같은 Opus 5.5의 Max 결과입니다. 모바일에서는 옆으로 밀어 기록 변화를 볼 수 있습니다.
-
-67분이 걸린 Max 결과에는 운동 종목과 기간을 고르는 메뉴가 있습니다. 벤치프레스 기록이 몇 달 동안 어떻게 변했는지 따로 볼 수 있습니다. 필요한 기능이 이미 정해져 있다면 처음부터 ‘종목별로 지난 3개월 기록을 보여 주세요’라고 적을 수 있습니다.
-
-### 도면을 보고 부품을 만드는 BenchCAD 평가
-
-[BenchCAD 2.1](https://benchcad.com/)은 도면이나 여러 각도에서 본 그림으로 부품을 만들고 조립하는 일 등을 평가합니다. 예를 들어 아래 그림에서 너트의 윗면만 보면 가운데 구멍이 반대편까지 이어지는지 알기 어렵습니다. 아래쪽에서 본 그림까지 맞춰 봐야 합니다.
-
-![육각 너트의 윗면과 아랫면을 네 방향에서 본 모습](assets/nut.png)
-
-BenchCAD가 공개한 연습용 육각 너트입니다. 가운데 구멍이 반대쪽까지 뚫려 있습니다.
-
-이 그림은 [BenchCAD 제작진이 공개한 예시](https://github.com/BenchCAD/BenchCAD-main/blob/83883c84424389e3f83bdb6c422286335f813088/Vision2Code/test_data/steps/hex_nut_000006_s20260505.png)입니다. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)으로 제공됩니다. 첫 표의 점수는 별도로 마련한 여섯 종류의 과제 100개를 Claude Code에서 평가한 결과입니다.
-
-[앤트로픽의 Opus 5.6 시연](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)에는 클로드가 화이트보드 그림처럼 그린 공동 텃밭 스케치가 나옵니다. Opus 5.6은 이 그림을 보고 물 주는 일정을 관리하는 앱 시제품을 만들었습니다. 앤트로픽은 5.6이 이전보다 자료를 더 꼼꼼히 읽고 작업 결과를 더 자주 확인한다고 설명합니다.
-
-쇼핑몰 개발이라면 주문 흐름도와 [서로 연결된 파일](https://dop3n.tistory.com/193)을 함께 주고 배송비를 대조해 달라고 요청할 수 있습니다. 흐름도에는 3만 원 이상 무료 배송이라고 적혀 있는데 서버는 3만 원을 초과해야 배송비를 뺀다면 30,001원짜리 주문은 정상으로 보입니다. 이때는 **정확히 30,000원인 주문**에서 화면에 표시된 배송비와 서버가 청구한 배송비가 모두 0원인지 확인해야 합니다.
-
-### Opus 5.6과 GPT-6.3 Astra의 작업별 점수
-
-독립 평가 기관 [Artificial Analysis의 비교표](https://artificialanalysis.ai/models/comparisons)에서 두 모델의 추론 강도를 Xhigh로 맞춘 결과입니다. 터미널 작업은 명령어로 프로그램을 설치하거나 오류를 고치는 일이고, PDF 검토는 긴 업무 문서에서 요구 사항을 모두 충족한 비율입니다.
-
-| Xhigh에서 평가한 작업 | Opus 5.6 | GPT-6.3 Astra |
-|---|---:|---:|
-| 코드 수정 | **53.2%** | 44.6% |
-| 터미널 작업 | **68.7%** | 66.7% |
-| 업무용 PDF 검토 | 41.8% | **47.0%** |
-
-여기서 쓴 [FrontierCode-AA 2.0](https://artificialanalysis.ai/evaluations/frontiercode-2-0)은 Artificial Analysis가 자체 환경에서 실행한 평가입니다. 앞에서 본 앤트로픽의 57.6%와는 실행 환경이 다릅니다.
-
-터미널 작업은 Terminal-Bench 4.1, PDF는 [GDP.pdf 1.1](https://artificialanalysis.ai/evaluations/gdp-pdf)로 측정했습니다. PDF에서는 Astra도 절반 넘게 실패했습니다. 보고서에서 금액을 뽑을 때는 원문 쪽수를 함께 받아 대조하는 편이 좋습니다.
-
-### Opus 기본 설정의 건당 비용, 2.91달러에서 1.62달러로
-
-[Artificial Analysis](https://artificialanalysis.ai/models/comparisons)는 코딩과 문서 검토 등 아홉 가지 평가를 종합해 점수를 냅니다. 아래 금액은 각 평가에서 실제로 쓴 토큰에 요금을 적용한 뒤, 평가별 비중을 반영해 계산한 과제 한 건의 평균 비용입니다. [Opus 5.5](https://artificialanalysis.ai/providers/anthropic)도 같은 종합 지수 5.1을 기준으로 비교했습니다.
-
-| 추론 강도 | Opus 5.6 | Opus 5.5 | GPT-6.3 Astra |
-|---|---:|---:|---:|
-| Medium | **59점 · $1.62** | 45점 · $2.91 | 54점 · $1.20 |
-| Xhigh | **62점 · $3.48** | 54점 · $7.40 | 59점 · $3.37 |
-| Max | **65점 · $11.56** | 55점 · $12.22 | 61점 · $8.06 |
-
-두 Opus는 일부 요청을 다른 모델이 대신 처리할 수 있는 기본 설정으로 평가했습니다.
-
-Medium에서 5.6은 5.5보다 14점 높고 한 건에 1.29달러 덜 들었습니다. 평가와 같은 비율로 업무 100건을 처리한다고 가정하면 291달러에서 162달러로 줄어듭니다.
-
-5.6에서 Xhigh를 Max로 올리면 종합 점수는 3점 오르고 건당 비용은 8.08달러 늘어납니다. 이때 코드 수정 점수는 오히려 53.2%에서 50.9%로 내려갔습니다. Medium에서도 코드 수정 점수는 52.9%로 Xhigh와 0.3%포인트 차이였습니다.
-
-### 한국에서 Opus 5.6을 쓰는 요금제
-
-[클로드 앱](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)의 무료 계정은 Sonnet 5.6으로 시작합니다. 개인 계정에서 Opus 5.6은 Pro부터 고를 수 있습니다. 아래는 12월 20일 한국에서 확인한 [웹 결제 가격](https://claude.com/pricing)입니다.
-
-![한국 요금표에 표시된 Free, Pro, Max, Ultra 가격과 Pro 월 결제 22달러 안내](assets/plans.png)
-
-12월 20일 한국에서 본 클로드 웹 요금표입니다. 모바일에서는 옆으로 밀어 Pro 아래의 월 결제액을 확인할 수 있습니다.
-
-Pro에 크게 적힌 18.34달러는 1년 치 220달러를 한꺼번에 낼 때의 월 환산액입니다. **한 달씩 결제하면 22달러**입니다. Max는 월 110달러, Ultra는 월 220달러입니다.
-
-### 연말 사용량 최대 2배 적용 대상
-
-아이폰에서 안내한 [연말 행사](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)는 한국 시간 2026년 12월 22일 오전 4시부터 **2027년 1월 4일 오전 9시**까지입니다. 미국 태평양 시간으로는 1월 3일 오후 4시에 끝납니다.
-
-행사 중에는 새로 쓴 양의 절반만 5시간 한도와 주간 한도에 반영합니다. 인증된 Ultra는 주간 한도만 적용됩니다. 웹과 앱, 구독으로 쓰는 Claude Code에 자동으로 적용되며 API와 별도 크레딧은 제외됩니다.
-
-- Pro·Max·Ultra는 한국 시간 12월 22일 오전 3시 전에 만든 개인 계정이 대상입니다. 행사 중 유료로 가입해도 됩니다.
-- Team과 좌석제 Enterprise는 같은 시각 전에 만든 조직이 대상입니다. 행사 중 추가된 좌석도 포함됩니다.
-- 무료 계정, 사용량제 Enterprise, HIPAA 설정을 켠 조직과 정부·공립학교·공립대용 Enterprise는 제외됩니다. 약관에 따라 조기 종료될 수 있습니다.
-
-### 작업별로 먼저 고를 모델
-
-코드 수정은 기본 설정의 점수와 비용을, 문서 검토는 같은 추론 강도에서의 통과율을 기준으로 골랐습니다.
-
-| 맡길 일 | 먼저 쓸 모델 | 선택 이유 |
+| 지금 쓰는 모델 | 추천 | 이유 |
 |---|---|---|
-| 여러 파일의 오류 수정 | Opus 5.6 Medium | 5.5보다 기본 설정의 코딩 점수가 높고 시도당 비용도 낮았습니다. |
-| 짧은 수정 반복 | Sonnet 5.6 | 같은 토큰 수로 처리하면 비용이 Opus의 절반입니다. |
-| 긴 업무 문서 대조 | GPT-6.3 Astra | Xhigh에서 PDF 통과율이 5.2%포인트 높았습니다. |
+| Opus 5.5 | Opus 5.6 Medium으로 변경 | 종합 점수가 14점 높고 과제당 비용은 44% 낮습니다. |
+| Fable 5.2 | Opus 5.6부터 사용 | 종합 점수가 3점 높고 비용은 약 3분의 1입니다. |
+| GPT-6.3 Astra | 긴 PDF 검토는 유지 | PDF 검토는 Astra가, 코딩과 업무 자동화는 Opus 5.6이 앞섭니다. |
 
-수정 요청을 반복하는 API 작업이라면 재시도 비용까지 더해야 합니다. 할인 없이 한 번에 쓰는 입력과 출력 토큰 수가 각각 같다면, Sonnet으로 두 번 만에 고치는 비용은 Opus로 한 번에 고치는 비용과 같습니다.
+### 강도를 낮춰도 유지된 코딩 점수
+
+[FrontierCode 2.0](https://cognition.com/blog/frontier-code-2.0)은 공개 소프트웨어의 코드를 고치게 한 뒤 결과를 채점하는 평가입니다. 고친 코드가 제대로 작동하는지, 기존 기능을 망가뜨리지 않았는지, 요청한 범위를 지켰는지 등을 봅니다. 필수 조건을 하나라도 어기면 그 과제는 0점입니다.
+
+아래는 앤트로픽이 추론 강도를 바꿔 가며 잰 점수와 비용입니다.
+
+```benchmark-chart
+{
+  "title": "추론 강도별 코딩 점수와 비용",
+  "caption": "출처: 앤트로픽 발표문의 FrontierCode 2.0 그래프. 공개된 값을 막대그래프로 다시 구성했습니다. 비용은 과제를 한 번 시도할 때 든 API 요금입니다.",
+  "groups": [
+    {
+      "label": "Low",
+      "rows": [
+        {"model": "Opus 5.6", "score": 56.2, "cost": 1.28, "tone": "opus"},
+        {"model": "Opus 5.5", "score": 14.8, "cost": 0.75, "tone": "neutral"},
+        {"model": "Fable 5.2", "score": 35.3, "cost": 2.10, "tone": "neutral"}
+      ]
+    },
+    {
+      "label": "Medium (기본값)",
+      "rows": [
+        {"model": "Opus 5.6", "score": 56.0, "cost": 1.35, "tone": "opus"},
+        {"model": "Opus 5.5", "score": 31.4, "cost": 1.70, "tone": "neutral"},
+        {"model": "Fable 5.2", "score": 38.8, "cost": 2.48, "tone": "neutral"}
+      ]
+    },
+    {
+      "label": "Max",
+      "rows": [
+        {"model": "Opus 5.6", "score": 56.0, "cost": 12.68, "tone": "opus"},
+        {"model": "Opus 5.5", "score": 47.3, "cost": 12.87, "tone": "neutral"},
+        {"model": "Fable 5.2", "score": 48.2, "cost": 44.70, "tone": "neutral"}
+      ]
+    }
+  ]
+}
+```
+
+Opus 5.5는 강도를 Medium에서 Max로 올리면 31.4%에서 47.3%가 됐습니다. 어려운 코드를 맡길 때 비용을 더 쓸 이유가 있었습니다. **Opus 5.6은 Medium과 Max가 똑같이 56.0%인데 비용은 9배가 넘습니다.** 가장 높은 점수는 Xhigh의 57.6%였고, 이때 비용은 3.12달러로 Medium의 두 배가 조금 넘습니다.
+
+독립 평가 기관 Artificial Analysis(AA)가 [같은 평가를 따로 돌린 결과](https://artificialanalysis.ai/evaluations/frontiercode-2-0)도 비슷합니다. Low 54.3%, Xhigh 53.2%, Max 50.9%로 강도를 높일수록 점수가 조금씩 내려갔습니다. 5.5를 쓰며 습관처럼 강도를 올려 두었다면 5.6에서는 Medium으로 되돌려 보세요. 단계별 차이와 설정 방법은 [Claude 모델 비교와 Effort](https://dop3n.tistory.com/entry/Claude-모델-비교-및-Effort)에 정리해 두었습니다.
+
+### Fable 5.2를 넘어선 종합 점수
+
+AA는 코딩, 업무, 과학 등 9개 평가를 묶어 종합 점수를 매기고 과제 하나에 든 평균 비용도 공개합니다. Opus 5.6은 앤트로픽의 최상위 모델인 Fable 5.2보다도 높은 점수를 받았습니다. 12월 22일에 확인한 결과입니다.
+
+| 추론 강도 | Opus 5.6 | Opus 5.5 | Fable 5.2 |
+|---|---:|---:|---:|
+| Medium | **59점 · $1.62** | 45점 · $2.91 | 54점 · $4.61 |
+| Xhigh | **62점 · $3.48** | 54점 · $7.40 | 59점 · $18.26 |
+| Max | **65점 · $11.56** | 55점 · $12.22 | 62점 · $32.63 |
+
+[Opus 5.6](https://artificialanalysis.ai/models/comparisons) · [Opus 5.5](https://artificialanalysis.ai/providers/anthropic) · [Fable 5.2](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+같은 59점을 받는 데 든 비용을 비교하면 차이가 더 잘 보입니다. Opus 5.6은 Medium에서 1.62달러, GPT-6.3 Astra는 Xhigh에서 3.37달러, Fable 5.2는 Xhigh에서 18.26달러였습니다. 비용을 더 줄여야 한다면 Astra Medium도 있습니다. 54점으로 5점 낮은 대신 1.20달러입니다.
+
+[12월 20일에 올린 AI 모델 총정리](https://dop3n.tistory.com/entry/2026%EB%85%84-AI-%EB%AA%A8%EB%8D%B8-%EC%B4%9D%EC%A0%95%EB%A6%AC-GPT%C2%B7Claude%C2%B7Gemini-%EC%88%9C%EC%9C%84%EC%99%80-%EC%9E%91%EC%97%85%EB%B3%84-%EC%B6%94%EC%B2%9C)에서는 여러 파일에 걸친 코드 수정에 Fable 5.2를 추천했습니다. 새 점수와 비용을 보면 이 작업도 Opus 5.6에 먼저 맡기는 편이 낫습니다. Pro 요금제에서 Fable을 쓰려면 구독료와 별도로 [사용 크레딧](https://claude.com/pricing)을 사야 하지만, Opus 5.6은 구독에 포함됩니다.
+
+### 크게 오른 업무 자동화와 사실 확인, Astra가 앞선 PDF
+
+작업별로 나누면 5.5와의 차이가 가장 큰 항목은 업무 자동화입니다. 아래는 AA가 가장 높은 추론 강도로 잰 결과입니다. 마지막 줄은 AA가 공개한 정답률과 환각률로 계산한 값이고, 이 줄만 낮을수록 좋습니다.
+
+| 평가한 작업 | Opus 5.6 | Opus 5.5 | GPT-6.3 Astra |
+|---|---:|---:|---:|
+| 기존 코드 수정 (FrontierCode-AA 2.0) | **50.9%** | 46.9% | 48.1% |
+| 터미널 작업 (Terminal-Bench 4.1) | **73.2%** | 59.1% | 63.6% |
+| 업무 자동화 (AutomationBench-AA) | **91.8%** | 64.7% | 84.5% |
+| 긴 업무용 PDF 검토 (GDP.pdf) | 42.0% | 39.4% | **47.8%** |
+| 지식 문제 정답 (AA-Omniscience) | **76.2%** | 65.5% | 66.2% |
+| 지식 문제 오답 | **7.4%** | 17.4% | 22.4% |
+
+[Opus 5.6](https://artificialanalysis.ai/models/claude-opus-5-6) · [Opus 5.5](https://artificialanalysis.ai/models/claude-opus-5-5) · [GPT-6.3 Astra](https://artificialanalysis.ai/models/gpt-6-3-astra)
+
+업무 자동화는 메일과 스프레드시트, 업무 관리 앱을 오가며 맡긴 일을 끝내는지 보는 평가입니다. 바꾸면 안 되는 기록을 건드린 과제는 0점으로 처리합니다. 이 조건에서 Opus 5.6은 5.5보다 27%포인트 높았습니다.
+
+지식 문제에서는 **정답이 늘면서 오답은 절반 아래로 줄었습니다.** 총정리에서 사실 조사용으로 추천한 Gemini 4 Carbon은 오답이 5%로 더 적지만 정답률이 58%입니다. 모르면 모른다고 하는 쪽이 중요하면 Carbon을, 답도 많이 얻고 싶다면 Opus 5.6을 고르면 됩니다.
+
+터미널 작업의 차이는 평가 환경에 따라 달랐습니다. AA에서는 14%포인트였지만, 앤트로픽이 잰 결과는 73.0%와 69.2%로 4%포인트가 채 되지 않습니다.
+
+PDF 검토는 채점 기준을 모두 충족해야 통과로 치는 평가입니다. 가장 높은 Astra도 절반을 넘지 못했습니다. 계약서나 보고서에서 숫자를 뽑는다면 어느 모델을 쓰든 쪽수를 함께 받아 [원문과 대조](https://dop3n.tistory.com/entry/ai-pdf-summary-verification)해야 합니다.
+
+### 같은 정원을 맡겼을 때 달라진 결과물
+
+[앤트로픽은](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) 5.6에서 그림을 읽고 공간을 이해하는 능력이 특히 좋아졌다고 설명합니다. 도면을 보고 부품을 설계하는 BenchCAD 2.1 점수는 65.3%에서 91.4%로 올랐습니다. 화면을 보며 마우스로 144조각 퍼즐을 맞추는 시험에서는 Opus 5.6이 다섯 번 모두 13~17분 만에 끝냈고, 5.5는 제한 시간 안에 한 번도 완성하지 못했습니다.
+
+아래는 두 모델에 같은 정원의 재배 계획을 Claude Sheets로 만들게 한 결과입니다. 몇 주 차인지 입력하면 그때 심고 거둘 작물이 그림에 나타납니다.
+
+{{media:garden-compare}}
+
+28주 차 화면을 보면 두 모델 모두 호박을 거둘 때라고 안내합니다. 5.5는 밭의 위치를 간단히 그렸고, 5.6은 계절에 맞춰 나무 색을 바꾸고 온실과 연못까지 넣었습니다. 웹페이지나 대시보드처럼 보이는 결과물이 중요한 일이라면 이런 차이가 도움이 됩니다. 앤트로픽이 직접 고른 시연입니다.
+
+### Claude Code에서 초기화되는 강도 설정
+
+Claude Code 2.1.354부터 대부분의 요금제에서 Opus의 기본 모델이 5.6으로 바뀌었습니다. 업데이트한 뒤 확인할 내용은 세 가지입니다. [변경 기록](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
+
+- **추론 강도:** 5.5에서 저장한 강도는 넘어오지 않고 Medium으로 시작합니다. 바꾸려면 `/effort`를 입력합니다.
+- **모델 지정:** 계정에 저장한 5.5 선택은 5.6으로 옮겨집니다. 설정 파일에 모델 ID를 적어 두었다면 그대로 유지됩니다. 5.5로 돌아가려면 `/model claude-opus-5-5`를 입력합니다.
+- **회사 계정:** Enterprise에서는 관리자가 새 모델을 허용해야 쓸 수 있습니다.
+
+클로드 앱에서는 Pro부터 Opus 5.6을 고를 수 있습니다. 한국에서 본 Pro의 월 결제 가격은 부가세를 포함해 22달러입니다. API 단가는 100만 토큰당 입력 4달러, 출력 20달러로 5.5와 같습니다. 토큰은 AI가 글을 나눠 처리하는 단위입니다.
+
+생물학이나 보안, 암호와 관련된 요청은 안전장치 때문에 이전 모델이 대신 답할 수 있습니다. 앤트로픽은 관련 없는 작업이 함께 걸리는 경우도 있다고 밝혔습니다.
+
+### 연말까지 늘어난 사용량과 한도 초기화
+
+유료 요금제에서는 한국 시간으로 **12월 22일 오전 4시부터 2027년 1월 4일 오전 9시까지** 사용량이 절반만 차감됩니다. 5시간 한도와 주간 한도에 모두 적용되고 따로 신청할 필요는 없습니다. 이미 쓴 양은 그대로 남습니다. [행사 안내](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)
+
+| 혜택 | 대상 | 기한 (한국 시간) |
+|---|---|---|
+| 사용량 절반 차감 | 12월 22일 오전 3시 전에 만든 Pro·Max·Ultra 계정, Team과 좌석제 Enterprise 조직 | 1월 4일 오전 9시 |
+| 한도 초기화 1회 | 12월 22일 오전 3시 전에 시작한 요금제 | 12월 25일 오후 4시 59분 |
+
+계정이 그 전에 있었다면 행사 중에 유료로 가입해도 사용량 혜택을 받습니다. 한도 초기화는 설정의 사용량 메뉴에서 직접 눌러야 하고, 기한 안에 쓰지 않으면 사라집니다. **한도를 거의 채웠을 때 쓰는 편이 유리합니다.**
+
+무료 계정과 API, 별도로 산 사용 크레딧, 사용량제 Enterprise는 대상이 아닙니다. HIPAA 설정을 켠 조직과 정부 기관, 공립학교, 공립대학의 Enterprise도 제외됩니다.
+
+함께 나온 Sonnet 5.6은 토큰 단가가 Opus의 절반이고 무료 계정에서도 쓸 수 있습니다. 무료로 충분한 일과 Opus가 필요한 일은 Claude Sonnet 5.6 비교 글에서 따로 다룹니다.
 
 ### 참고 자료
 
-- 앤트로픽 [Opus 5.6과 Sonnet 5.6 발표](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [개발자 문서](https://platform.claude.com/docs/en/models/opus-5-6/overview) · [Claude Code 변경 기록](https://github.com/anthropics/claude-code/blob/5871ec6ea95113fc2d9de352db98b91eb6a48862/CHANGELOG.md#L3-L8)
-- 클로드 [요금제](https://claude.com/pricing) · [연말 행사 약관](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)
-- 독립 평가 [Artificial Analysis 비교표](https://artificialanalysis.ai/models/comparisons) · [FrontierCode 채점 방식](https://cognition.com/blog/frontier-code-2.0) · [BenchCAD](https://benchcad.com/)
+- 앤트로픽 [Opus 5.6과 Sonnet 5.6 발표](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [클로드 앱 변경 기록](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6) · [Claude Code 변경 기록](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [요금제](https://claude.com/pricing) · [연말 행사 안내](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)
+- Artificial Analysis [모델 비교](https://artificialanalysis.ai/models/comparisons) · [Opus 5.6](https://artificialanalysis.ai/models/claude-opus-5-6) · [Opus 5.5](https://artificialanalysis.ai/models/claude-opus-5-5) · [GPT-6.3 Astra](https://artificialanalysis.ai/models/gpt-6-3-astra) · [코드 수정 평가](https://artificialanalysis.ai/evaluations/frontiercode-2-0) · [평가 방법](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
+- Cognition [FrontierCode 2.0 채점 방식](https://cognition.com/blog/frontier-code-2.0)
