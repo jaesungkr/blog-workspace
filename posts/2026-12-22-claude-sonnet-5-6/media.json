@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "lead_id": "sonnet-launch",
+  "items": [
+    {
+      "id": "sonnet-launch",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "lead",
+      "claim_ids": [
+        "C01"
+      ],
+      "actor": "Anthropic",
+      "captured_at": "2026-12-22",
+      "environment": "클라우드 브라우저(Chrome), 로그인 없음",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "raw_path": "artifacts/captures/01-sonnet-5-6.png",
+      "publish_path": "assets/01-sonnet-5-6.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/lp0qK/dJMcagBoW8B/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1W9mK1e_FXBUYIQNZZ0djR0ogM_E8GVo7Xd8JMFuxHBAspfTmYOUBj92CRKVPyD15nvn6XowuuXRO1n8h6VHbM6/img.png",
+      "width": 616,
+      "height": 420,
+      "display_width": 616,
+      "placement": "after:opening",
+      "rights": "앤트로픽이 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 앤트로픽에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "흰 곡선 무늬가 있는 푸른 바탕에 Claude Sonnet 5.6이라고 적힌 앤트로픽 발표 화면",
+      "caption": "앤트로픽이 12월 21일 공개한 Claude Sonnet 5.6입니다.",
+      "processing": [
+        "두 모델이 나란히 나온 발표 화면에서 Sonnet 5.6 쪽만 자름"
+      ],
+      "redactions": [],
+      "sha256": "10931fc27b6f2999626186e95ad26de21fb15408d255ea5850e84b6db8f5d4ba",
+      "status": "validated",
+      "tistory_embed": "[##_Image|kage@lp0qK/dJMcagBoW8B/AAAAAAAAAAAAAAAAAAAAANmhZrlgGSeIYv6jXfZRyi0PislKQDDCcPY6KKy66UNW/img.png|CDM|1.3|{\"originWidth\":616,\"originHeight\":420,\"style\":\"alignCenter\",\"filename\":\"01-sonnet-5-6.png\",\"alt\":\"흰 곡선 무늬가 있는 푸른 바탕에 Claude Sonnet 5.6이라고 적힌 앤트로픽 발표 화면\"}_##]"
+    },
+    {
+      "id": "claude-plans",
+      "kind": "screenshot",
+      "origin": "official",
+      "role": "comparison",
+      "claim_ids": [
+        "C09"
+      ],
+      "actor": "Anthropic",
+      "captured_at": "2026-12-20",
+      "environment": "Chrome 헤드리스, 한국 접속, 로그인 없음",
+      "source_url": "https://claude.com/pricing",
+      "raw_path": "artifacts/captures/02-claude-plans.png",
+      "publish_path": "assets/02-claude-plans.png",
+      "tistory_url": "https://blog.kakaocdn.net/dna/x1f5a/dJMcaausWUm/AAAAAAAAAAAAAAAAAAAAAH0jbLXtr-KI2v6FaKE2S1UNukcBS9kLPaHgiWtGgBvY3gI3UHx8UOYa0AjyrS6hjfPrVf9S5dWfzx9lXym7jzzFeYLoSXGoODhokmkQ9cLv/img.png",
+      "width": 1600,
+      "height": 1200,
+      "display_width": 900,
+      "placement": "after:무료와 Pro에서 쓸 수 있는 모델",
+      "rights": "앤트로픽이 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 앤트로픽에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
+      "alt": "한국에서 접속한 클로드 요금표. Free 0달러, Pro 18.34달러, Max 110달러, Ultra 220달러",
+      "caption": "Pro 아래 작은 글씨에 월 결제 가격 22달러가 나옵니다. 모바일에서는 좌우로 밀어 보세요.",
+      "processing": [
+        "공개 페이지에서 해당 영역만 캡처"
+      ],
+      "redactions": [],
+      "sha256": "376cf69b1dd9d3a2cd22ff6c6f45a039d49888b5b40df2313dfbdb768e4b319a",
+      "status": "validated",
+      "mobile_scroll_width": 760,
+      "tistory_embed": "[##_Image|kage@x1f5a/dJMcaausWUm/AAAAAAAAAAAAAAAAAAAAAKNpRD9mLm6m_W9v7rt5NKk_aB6LN1G5tY5A1VjOuxab/img.png|CDM|1.3|{\"originWidth\":1600,\"originHeight\":1200,\"style\":\"alignCenter\",\"filename\":\"02-claude-plans.png\",\"alt\":\"한국에서 접속한 클로드 요금표. Free 0달러, Pro 18.34달러, Max 110달러, Ultra 220달러\"}_##]"
+    }
+  ]
+}

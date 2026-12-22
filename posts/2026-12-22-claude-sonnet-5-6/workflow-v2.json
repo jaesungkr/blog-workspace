@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "standard-rich",
+  "scope": "complete",
+  "primary_reader": "무료 클로드를 쓰면서 새 모델로 충분한지, Pro로 올려야 하는지 정하려는 독자",
+  "direct_capture": false,
+  "gif": false,
+  "generated_lead": false,
+  "infographic": false,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": false,
+  "include_768": false,
+  "second_remote_fetch": false,
+  "decision_note": "공식 발표와 독립 평가로 비교한다. 직접 시험은 없고 그렇게 쓰지 않는다. 추론 강도별 점수는 본문 막대그래프, 작업별 차이는 표로 보여 준다. 요금표 화면은 월 결제 가격 확인에 필요해 넣는다. 코드 캡처와 실적표 캡처는 독자의 선택에 영향을 주지 않아 뺐다.",
+  "publication_mode": "claude-in-chrome"
+}

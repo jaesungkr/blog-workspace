@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "status": "published",
+  "post_id": 204,
+  "published_url": "https://dop3n.tistory.com/entry/Claude-Sonnet-56-vs-Sonnet-55-vs-Opus-56-%EB%AC%B4%EB%A3%8C-%ED%81%B4%EB%A1%9C%EB%93%9C%EB%A1%9C-%EC%B6%A9%EB%B6%84%ED%95%9C-%EC%9D%BC",
+  "title": "Claude Sonnet 5.6 vs Sonnet 5.5 vs Opus 5.6, 무료 클로드로 충분한 일",
+  "published_at": "2026-12-22T14:06:00+09:00",
+  "time_precision": "minute",
+  "live_category": "AI·개발/AI 모델·비교",
+  "visibility": "public",
+  "tags": [
+    "Claude Sonnet 5.6",
+    "Claude Sonnet 5.5",
+    "Claude Opus 5.6",
+    "무료 클로드",
+    "AI 모델 비교",
+    "클로드",
+    "Claude Pro"
+  ],
+  "operator": "Claude (Claude in Chrome). 보안 확인은 저자가 매번 앱 카드로 허락한 뒤 진행함",
+  "confirmation": "티스토리 글 관리 목록에서 제목, 주소, 분류, 시각을 확인했고 공개 페이지에서 이미지 2장, 그래프 막대, 상호 링크를 확인함.",
+  "approval_record_sha256": "7f3550e48caeb8fe50ca43709431c7e394dd44b8f65e00273affef809425fcae",
+  "source_pass_sha256": "29d10a01050fbcc1362a91e73a3bfad7817d30cbd2eb547e7779ca9b8f80e864",
+  "article_content_sha256": "9e5641f029ce073406502be9cc7defdef123ca72ae1a0ac2b590e3bf5afe4472",
+  "pre_publication_article_sha256": "ac5487c5dcd59f1e8dba977d3814644bb889f24e6eaba2bce71d1f2d7d8b7b07",
+  "submitted_fragment_sha256": "886e027e2b61ed94c441b65dadfe6e6b48efa0e0de1c880b444357dd4993ff23",
+  "fragment_archive": "delivery/claude-sonnet-5-6-tistory-fragment-sanitized.txt",
+  "fragment_archive_note": "편집기에 넣은 HTML은 발행 직전 해시까지 같음을 확인했다. Git 보관본과 media.json에서는 이미지 서명 값을 지웠다.",
+  "body_media": [
+    {
+      "id": "sonnet-launch",
+      "role": "lead",
+      "sha256": "10931fc27b6f2999626186e95ad26de21fb15408d255ea5850e84b6db8f5d4ba"
+    },
+    {
+      "id": "claude-plans",
+      "role": "comparison",
+      "sha256": "376cf69b1dd9d3a2cd22ff6c6f45a039d49888b5b40df2313dfbdb768e4b319a"
+    }
+  ],
+  "gates_not_completed": {
+    "items": [
+      "remote_media_v2.py record",
+      "render --require-publish-urls",
+      "final-page.json, finalize_rich_post_v2.py",
+      "최종 페이지 독립 반응형 검수"
+    ],
+    "reason": "작업 환경에서 blog.kakaocdn.net 접속이 막혀 원격 대조가 실행되지 않음.",
+    "author_decision": "2026-12-22 저자가 '생략하고 발행'을 선택함.",
+    "substitute_checks": "저자의 크롬에서 받은 이미지 2장의 SHA-256이 로컬 원본과 일치. 티스토리 미리보기 PC와 360px에서 이미지, 표, 목차, 가로 넘침 확인. 다크 모드 화면은 확인하지 않음."
+  },
+  "first_submitted_fragment_sha256": "0b00fc0ac461ba74d6e9f403bad8dac2efed2301408872a41fbfc1843ccce238",
+  "update_note": "발행 직후 Opus 글 링크만 더해 같은 주소와 발행 시각으로 다시 저장함. 수정 화면이 기본모드로 열리며 막대그래프의 빈 span을 지워서, 승인본 HTML 전체를 HTML 모드에 다시 넣고 해시를 확인한 뒤 저장함."
+}
