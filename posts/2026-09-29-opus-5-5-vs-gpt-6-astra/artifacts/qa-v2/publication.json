@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "status": "published",
+  "post_id": 141,
+  "published_url": "https://dop3n.tistory.com/entry/Opus-55-vs-GPT-6-Astra-AI-%EB%AA%A8%EB%8D%B8-%EB%B9%84%EA%B5%90",
+  "title": "Opus 5.5 vs GPT-6 Astra - AI 모델 비교",
+  "published_at": "2026-09-29T23:41:00+09:00",
+  "time_precision": "minute",
+  "visibility": "public",
+  "confirmation": "Dot이 기존 141번 글에 승인된 HTML 두 문단만 삽입하고 공개본에서 원 발행일, 본문 이미지 1개, 표 6개, og:image와 내부 링크 2개를 확인했습니다. 삽입분을 제거한 편집 HTML이 수정 전 원문과 바이트 단위로 일치했다고 보고했습니다.",
+  "revision": {
+    "approved_at": "2026-12-23T00:03:07+09:00",
+    "displayed_date": "2026-12-22",
+    "placement": "도입부 마지막 문단 뒤, 첫 이미지 앞",
+    "insert_file": "approved-insert-2026-12-22.txt",
+    "insert_sha256": "6fc29d23fb42dd856fa00bc1d9b642adbfe5634e606b6bf3577e67852f0e8d7c",
+    "links": [
+      "https://dop3n.tistory.com/205",
+      "https://dop3n.tistory.com/203"
+    ]
+  },
+  "archived_markdown_sha256": "623d371b81f5461e3c8c20ebc05de83ad27464b5d5d3db37b2fe9096f4db5b1c",
+  "archive_note": "수정 전 Git 원고에는 공개본에 없는 “API로 새 작업을 시작한다면” 권고가 있고, 10월 24일 편집본에 없는 Effort 링크도 있습니다. 이 차이는 보존하고 승인된 두 문단과 게시 상태 및 주소만 반영했습니다. 이 원고와 과거 QA의 전체 HTML은 현재 공개본의 복제본이 아닙니다."
+}

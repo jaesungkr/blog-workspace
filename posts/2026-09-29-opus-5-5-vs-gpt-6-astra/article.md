@@ -4,12 +4,12 @@ slug: opus-5-5-vs-gpt-6-astra
 date: 2026-09-29
 category: "Log"
 subcategory: "AI 모델 · 비교"
-status: ready
+status: published
 format: rich-post-v2
 tags: [Claude Opus 5.5, GPT-6 Astra, Claude Fable 5.1, AI 모델 비교, LLM API]
 summary: "Claude Opus 5.5와 GPT-6 Astra의 공개 성능, Arena 평가와 API 비용을 비교하고 Fable 5.1이 필요한 경우까지 정리합니다."
 hero_image: assets/opus-5-5-vs-gpt-6-astra-hero-v1.png
-published_url: ""
+published_url: "https://dop3n.tistory.com/entry/Opus-55-vs-GPT-6-Astra-AI-%EB%AA%A8%EB%8D%B8-%EB%B9%84%EA%B5%90"
 sources:
   - https://www.anthropic.com/claude-opus-5-5
   - https://platform.claude.com/docs/en/models/opus-5-5/overview
@@ -33,6 +33,10 @@ Claude Opus 5.5가 나오면서 GPT-6 Astra를 계속 써야 할지 고민하는
 API로 새 작업을 시작한다면 **Opus 5.5부터 써 보세요.** 공개 평가에서 경쟁력 있는 성능을 보였고, 입력과 출력 단가는 Astra의 40%입니다. 다만 단가가 낮다고 실제 작업 비용까지 항상 저렴한 것은 아닙니다. 독립 평가에서는 Astra가 훨씬 적은 출력 토큰을 사용했고, 과제당 비용도 더 낮았습니다.
 
 OpenAI의 도구 기능이나 과학·업무 자동화가 중요하다면 Astra도 함께 비교해야 합니다. Fable 5.1은 Opus 5.5의 추론 강도를 높여도 원하는 결과를 얻지 못하는 장시간 작업에서 검토할 만합니다.
+
+**2026년 12월 22일 추가** 본문의 성능 비교와 요금표는 9월 29일 기준입니다. Opus 5.6은 5.5와 토큰당 요금이 같습니다. 코딩에 쓰는 모델을 바꿀지 고민된다면 [두 버전의 코딩 성능과 작업당 비용](https://dop3n.tistory.com/205)을 함께 살펴보세요.
+
+GPT-6 Astra로 업무를 자동화해 두었다면 재시도를 포함한 작업당 비용이 줄고 사람이 손볼 일이 늘지 않을 때 GPT-6.3 Astra로 옮길 만합니다. [12월 작업별 모델 비교](https://dop3n.tistory.com/203)에서는 웹 개발과 긴 PDF 검토에서 GPT-6.3 Astra가 어떤 평가를 받았는지 확인할 수 있습니다.
 
 {{media:opus-5-5-vs-gpt-6-astra-hero}}
 
