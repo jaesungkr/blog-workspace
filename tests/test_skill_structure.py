@@ -75,6 +75,11 @@ class SkillStructureTests(unittest.TestCase):
         self.assertIn("cold-read", skill_text)
         self.assertIn("cold-read", source_freeze)
         self.assertIn("new-information", source_freeze)
+        self.assertIn(f"{skill_dir.relative_to(ROOT)}/SKILL.md", (ROOT / "AGENTS.md").read_text())
+        for instructions in (skill_text, source_freeze):
+            command = instructions.split("scripts/record_source_pass_v2.py", 1)[1].split("```", 1)[0]
+            for option in ("--by", "--passage", "--basis", "--finding"):
+                self.assertIn(option, command)
         self.assertIn("diagnostic evidence, not a voice template", editorial_voice)
         self.assertIn("A가 아니라 B", editorial_voice)
         self.assertIn("one owner section", editorial_voice)

@@ -15,8 +15,10 @@ from rich_post_v2_common import (
     DIRECTIVE_RE,
     article_content_sha256,
     atomic_write_json,
+    review_text,
     sha256_file,
     split_frontmatter,
+    validate_reader_review,
 )
 
 
@@ -46,11 +48,14 @@ def main() -> int:
         default="",
         help="Optional concise boundary or remaining-risk note.",
     )
+    parser.add_argument("--passage", required=True, help="Exact excerpt from the article body.")
+    parser.add_argument("--basis", required=True, help="Exact supporting excerpt from evidence.md.")
+    parser.add_argument("--finding", required=True, help="Independent account of reader outcome and added insight.")
     args = parser.parse_args()
 
     post_dir = Path(args.post_dir).expanduser().resolve()
     reviewer = args.reviewer.strip()
-    if not reviewer:
+    if not review_text(reviewer):
         print("ERROR: --by must name the actual source reviewer", file=sys.stderr)
         return 1
 
@@ -81,6 +86,7 @@ def main() -> int:
     ):
         errors.append("every media directive must be standalone and kebab-case")
 
+    evidence = ""
     for path in (article_path, evidence_path):
         if not path.is_file():
             continue
@@ -89,16 +95,22 @@ def main() -> int:
         except (OSError, UnicodeError) as exc:
             errors.append(f"cannot read {path.name}: {exc}")
             continue
+        if path == evidence_path:
+            evidence = text
         if UNRESOLVED_RE.search(text):
             errors.append(f"{path.name} contains an unresolved marker")
 
+    review = {"passage": args.passage.strip(), "basis": args.basis.strip(),
+              "finding": args.finding.strip()}
+    validate_reader_review(review, article_body, evidence, errors)
     if errors:
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
         return 1
 
     record = {
-        "version": 2,
+        "version": 3,
+        "reader_review": review,
         "result": "pass",
         "checked_at": utc_now(),
         "checked_by": reviewer,

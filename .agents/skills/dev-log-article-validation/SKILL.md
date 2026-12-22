@@ -13,7 +13,12 @@ Act as an independent gate for the written post and its rendered HTML.
    skill directory.
 2. Read `standards/editorial-standard.md` and
    `standards/category-guides.md` completely.
-3. Read every file in the target post bundle that affects publication.
+3. Cold-read `article.md` alone first. Describe what the intended reader can
+   now explain, decide or do and point to the passage that enables it. Then
+   read every file in the target post bundle that affects publication.
+   For `format: rich-post-v2`, follow
+   `../dev-log-rich-post-workspace-v2/references/source-freeze-v2.md` and
+   return the source decision while still `reviewing`.
 4. Read applicable category-specific guides.
 5. If `article.md` uses `format: rich-post`, also read
    `../dev-log-rich-post-workspace/references/rich-post-format.md`,
@@ -48,7 +53,13 @@ Read the article from the first sentence to closing and verify:
 - recommendations state their scope, evidence, exceptions, and limitations;
 - claims map to `evidence.md` and primary sources where needed;
 - agent-run (Codex or Claude) work is not presented as the user's personal experience;
-- the first-party contribution is verifiable;
+- apply “Reader outcome and provenance” in the standard. Reconstruct the
+  added insight from the underlying source or raw result and check the
+  credited actor, method, AI disclosure decision and limits against it.
+  Return `revision_required` for a summary alone, overstated experience,
+  or a promised answer that depends on the brief or another search. Report
+  the specific gap. On pass, supply the body passage, matching evidence
+  excerpt and reasoning in the review handoff;
 - headings pass the subject-substitution test unless a conventional label
   genuinely improves navigation;
 - each paragraph seam carries a concrete cause, consequence, contrast, time,

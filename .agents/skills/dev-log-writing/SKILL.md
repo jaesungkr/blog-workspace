@@ -50,7 +50,8 @@ the article validator owns that transition.
    pattern from the applicable guide. Keep series labels and episode order out
    of the title when that guide requires a modifier-led title.
 3. Establish in `brief.md`:
-   - one reader and search intent;
+   - one reader, their intent and the outcome they can reach from this
+     article alone (see “Reader outcome and provenance” in the standard);
    - one sentence the reader should retain;
    - a familiar anchor and every prerequisite;
    - for a Bible-character article, the opening's canonical passage, the short
@@ -67,7 +68,10 @@ the article validator owns that transition.
    drafting. Prefer primary and official sources.
 5. If appropriate and no first-party result exists, run a reproducible
    experiment the running agent (Codex or Claude) can actually perform. Record
-   that agent as the actor.
+   that agent as the actor. In `evidence.md`, trace the added insight to
+   the source or artifact, the operation or inference and its limit. Record
+   who actually made, used or checked what, including material AI work.
+   If only documentation is available, frame the result accordingly.
 6. Draft Tistory-compatible Markdown. Keep metadata in frontmatter and the
    publishable article below it. For a new or materially revised
    Bible-character opening, follow the applicable guide's sequence: no

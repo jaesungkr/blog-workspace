@@ -124,13 +124,25 @@ escalation boundary.
 
 ## Record the pass
 
+Use the independent article validator's “Reader outcome and provenance”
+findings. Quote a distinctive passage that delivers the title's promise and
+a non-sensitive excerpt identifying its basis. Explain what the reader can
+now do or understand, what dev.log added and where the evidence stops.
+A pass label or generic assurance fails. Verify this article's actual links,
+figures and transitions along that path. Flag layout issues for page QA.
+The command checks excerpt membership, not the reasoning or reviewer identity.
+
 Keep `status: reviewing`, then run:
 
 ```bash
 python3 .agents/skills/dev-log-rich-post-workspace-v2/scripts/record_source_pass_v2.py \
-  posts/YYYY-MM-DD-slug --by "<actual independent source reviewer>"
+  posts/YYYY-MM-DD-slug --by "<actual independent source reviewer>" \
+  --passage "<exact body excerpt>" --basis "<exact evidence.md excerpt>" \
+  --finding "<reader outcome and how the evidence supports the added insight>"
 ```
 
+New source-pass records use schema 3 with `reader_review`. Existing schema 2
+records remain readable. The bundle format stays `rich-post-v2`.
 The record binds the lifecycle-normalized article, `brief.md`, and
 `evidence.md`. It intentionally does not bind `audit.md` or the final media
 bytes. A material source edit makes the record stale automatically.

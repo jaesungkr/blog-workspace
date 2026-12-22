@@ -51,6 +51,13 @@ def png_bytes(width=760, height=480):
     )
 
 
+REVIEW_ARGS = (
+    "--passage", "공식 페이지에서 시작합니다.",
+    "--basis", "공식 페이지 | 시점 제한",
+    "--finding", "독자는 공개 화면에서 시작 위치를 찾을 수 있습니다. 실제 가입 성공은 확인하지 않았습니다.",
+)
+
+
 class RichPostV2Tests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -165,7 +172,7 @@ summary: "v2 게이트를 검증합니다."
         checks = (
             ("skill_session_v2.py", "check", self.post, "draft"),
             ("skill_session_v2.py", "handoff", self.post),
-            ("record_source_pass_v2.py", self.post, "--by", "reviewer"),
+            ("record_source_pass_v2.py", self.post, "--by", "reviewer", *REVIEW_ARGS),
             ("render_rich_post_v2.py", self.post, "--output-dir", out),
             ("prepare_final_qa_v2.py", self.post),
             ("tistory_media_map_v2.py", "plan", self.post),
@@ -402,7 +409,7 @@ summary: "v2 게이트를 검증합니다."
         captured.parent.mkdir(parents=True)
         captured.write_text(native, encoding="utf-8")
         commands = [
-            ["record_source_pass_v2.py", str(self.post), "--by", "source reviewer"],
+            ["record_source_pass_v2.py", str(self.post), "--by", "source reviewer", *REVIEW_ARGS],
             ["tistory_media_map_v2.py", "set-embed", str(self.post), "lead",
              "--embed-file", str(captured), "--url", url],
             ["render_rich_post_v2.py", str(self.post), "--output-dir",
@@ -521,7 +528,7 @@ summary: "v2 게이트를 검증합니다."
         captured.write_text(item["tistory_embed"], encoding="utf-8")
         source = subprocess.run(
             [sys.executable, str(SCRIPTS / "record_source_pass_v2.py"),
-             str(self.post), "--by", "source reviewer"],
+             str(self.post), "--by", "source reviewer", *REVIEW_ARGS],
             capture_output=True, text=True,
         )
         self.assertEqual(0, source.returncode, source.stderr)
@@ -616,6 +623,60 @@ summary: "v2 게이트를 검증합니다."
             any("only supported for screenshots" in error for error in result["errors"])
         )
 
+    def test_required_editorial_reads_block_their_own_stage(self):
+        self.article_session("handoff")
+        for name, stage in (
+            (Path("standards/editorial-standard.md"), "draft"),
+            (session.skill("dev-log-writing"), "draft"),
+            (session.skill("dev-log-article-validation"), "handoff"),
+            (session.REF / "source-freeze-v2.md", "handoff"),
+        ):
+            with self.subTest(name=name):
+                session.receipt(session.session_dir(self.post), name).unlink()
+                check = self.session_cli("skill_session_v2.py", "check", self.post, stage)
+                self.assertIn(str(name), check.stderr)
+                freeze = self.session_cli("record_source_pass_v2.py", self.post,
+                                          "--by", "reviewer", *REVIEW_ARGS)
+                self.assertNotEqual(0, freeze.returncode)
+                self.assertIn(str(name), freeze.stderr)
+                read = self.session_cli("skill_session_v2.py", "read", self.post, name)
+                self.assertEqual((ROOT / name).read_text(), read.stdout)
+        self.assertEqual([], session.check_session(self.post, "handoff"))
+
+    def test_freeze_requires_review_and_rechecks_excerpts(self):
+        self.article_session("handoff")
+        command = ("record_source_pass_v2.py", self.post, "--by", "reviewer")
+        target = self.post / "artifacts/qa-v2/source-pass.json"
+        self.assertNotEqual(0, self.session_cli(*command).returncode)
+        for option, invalid in (
+            ("--by", "<actual independent source reviewer>"),
+            ("--passage", "status: reviewing"), ("--passage", "{{media:lead}}"),
+            ("--basis", "없는 근거"), ("--basis", "|"),
+            ("--finding", " "), ("--finding", "pass"), ("--finding", "revision_required"),
+            ("--finding", "<reader outcome and how the evidence supports the added insight>"),
+        ):
+            with self.subTest(option=option, invalid=invalid):
+                args = [*command, *REVIEW_ARGS]
+                args[args.index(option) + 1] = invalid
+                result = self.session_cli(*args)
+                self.assertNotEqual(0, result.returncode)
+                self.assertIn(option, result.stderr)
+                self.assertFalse(target.exists())
+        result = self.session_cli(*command, *REVIEW_ARGS)
+        self.assertEqual(0, result.returncode, result.stderr)
+        record = json.loads(target.read_text())
+        self.assertEqual(REVIEW_ARGS[-1], record["reader_review"]["finding"])
+        record["reader_review"]["basis"] = "없는 근거"
+        for state in ("altered", "missing", "legacy"):
+            if state == "missing":
+                del record["reader_review"]
+            if state == "legacy":
+                record["version"] = 2
+            target.write_text(json.dumps(record))
+            errors = []
+            validate_source_pass(self.post, self.post / "article.md", errors)
+            self.assertEqual(state != "legacy", bool(errors), errors)
+
     def test_source_pass_is_bound_and_article_edit_invalidates_it(self):
         self.article_session("handoff")
         completed = subprocess.run(
@@ -625,6 +686,7 @@ summary: "v2 게이트를 검증합니다."
                 str(self.post),
                 "--by",
                 "independent source reviewer",
+                *REVIEW_ARGS,
             ],
             capture_output=True,
             text=True,

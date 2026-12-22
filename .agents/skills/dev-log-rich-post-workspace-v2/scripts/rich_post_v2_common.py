@@ -397,6 +397,33 @@ def article_content_sha256(path: Path) -> str:
     return hashlib.sha256(filtered.encode("utf-8")).hexdigest()
 
 
+def review_text(value: Any) -> bool:
+    """Reject empty entries, copied CLI placeholders and bare verdicts."""
+    if not isinstance(value, str):
+        return False
+    text = value.strip()
+    return (
+        any(char.isalnum() for char in text)
+        and not re.fullmatch(r"<[^<>]+>", text)
+        and text.casefold().rstrip(".!") not in {
+            "pass", "ok", "통과", "todo", "tbd", "fail", "revision_required", "반려",
+        }
+    )
+
+
+def validate_reader_review(review: Any, body: str, evidence: str, errors: list[str]) -> None:
+    """Check anchors only. The independent reviewer evaluates the argument."""
+    if not isinstance(review, dict):
+        errors.append("source pass requires reader_review")
+        return
+    for field, source in (("passage", body), ("basis", evidence), ("finding", None)):
+        value = review.get(field)
+        if not review_text(value):
+            errors.append(f"reader_review requires a substantive --{field}")
+        elif source is not None and (value.strip() not in source or ANY_DIRECTIVE_RE.search(value)):
+            errors.append(f"reader_review --{field} must quote the current source")
+
+
 def validate_source_pass(
     post_dir: Path,
     article_path: Path,
@@ -415,14 +442,17 @@ def validate_source_pass(
     if not isinstance(loaded, dict):
         errors.append("artifacts/qa-v2/source-pass.json root must be an object")
         return pass_path, {}
-    if loaded.get("version") != 2:
-        errors.append("source pass `version` must be 2")
+    # Existing v2 receipts predate the independent review excerpts.
+    if loaded.get("version") not in (2, 3):
+        errors.append("source pass `version` must be 2 or 3")
     if loaded.get("result") != "pass":
         errors.append("source pass `result` must be `pass`")
     if not is_iso_timestamp(loaded.get("checked_at")):
         errors.append("source pass `checked_at` must be an ISO-8601 timestamp")
     reviewer = loaded.get("checked_by")
-    if not isinstance(reviewer, str) or not reviewer.strip():
+    if not isinstance(reviewer, str) or not reviewer.strip() or (
+        loaded.get("version") == 3 and not review_text(reviewer)
+    ):
         errors.append("source pass `checked_by` must name the reviewer")
     brief_path = post_dir / "brief.md"
     evidence_path = post_dir / "evidence.md"
@@ -432,6 +462,13 @@ def validate_source_pass(
     if missing:
         errors.append("source pass requires " + ", ".join(missing))
         return pass_path, loaded
+    if loaded.get("version") == 3 or "reader_review" in loaded:
+        try:
+            _, body = split_frontmatter(article_path.read_text(encoding="utf-8"))
+            evidence = evidence_path.read_text(encoding="utf-8")
+            validate_reader_review(loaded.get("reader_review"), body, evidence, errors)
+        except (OSError, ValueError) as exc:
+            errors.append(f"cannot verify reader_review: {exc}")
     expected_files = {
         "article_content_sha256": article_content_sha256(article_path),
         "brief_sha256": sha256_file(brief_path),

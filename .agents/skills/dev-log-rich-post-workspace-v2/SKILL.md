@@ -317,11 +317,14 @@ as evidence.
    opening scene could introduce an unrelated subject without changing the
    action. Return substantive defects to writing and surface defects to prose
    polish until it passes.
-7. Record the freeze:
+7. Record the freeze with the independent reviewer's own findings from
+   `references/source-freeze-v2.md`. Return an incomplete review before recording:
 
 ```bash
 python3 .agents/skills/dev-log-rich-post-workspace-v2/scripts/record_source_pass_v2.py \
-  posts/YYYY-MM-DD-slug --by "<actual independent source reviewer>"
+  posts/YYYY-MM-DD-slug --by "<actual independent source reviewer>" \
+  --passage "<exact body excerpt>" --basis "<exact evidence.md excerpt>" \
+  --finding "<reader outcome and how the evidence supports the added insight>"
 ```
 
 Keep lifecycle `reviewing`. Treat the record as the internal source freeze.

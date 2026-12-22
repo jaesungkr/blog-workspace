@@ -4,10 +4,8 @@
 
 - Write for the Korean Tistory blog dev.log, whose identity is
   `추측 대신 검증(Tested, not guessed)`.
-- Optimize monetized posts for useful search traffic without sacrificing
-  accuracy.
-- Treat source synthesis as a foundation, not the post's differentiator. A
-  monetized post should add at least one verifiable first-party contribution
+- Start with a question worth answering for a regular dev.log reader even
+  without search traffic. Every post needs a verifiable contribution
   such as an original test, exact environment, dataset, log, screenshot,
   observation, or evidence-based decision framework.
 - Use consistent 존대어 in all body prose, including introductions,
@@ -29,7 +27,9 @@
 
 ## Titles and headings
 
-- Put the likely search keyword near the front, then add a differentiating hook.
+- Name the subject in the reader's words. Match the title to the result
+  and its scope. A document comparison cannot promise a hands-on verdict.
+  Drop sensational hooks, keyword stuffing and unsupported dates.
 - When search traffic is the stated top priority, inspect current search intent
   before choosing the public title. Distinguish a qualitative result-page
   review from actual query-volume data and do not promise ranking or traffic.
@@ -225,6 +225,30 @@
   of the official documents, independent evaluations, and hands-on tests at the
   bottom so readers can open the original material in one place.
 
+## Reader outcome and provenance
+
+Apply [Google's people-first guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ko)
+as editorial questions. E-E-A-T is not a single ranking factor. Prioritize
+trust. Avoid ranking manipulation, word targets and date changes made only
+to look current.
+
+- Why would this reader finish here? Identify what they can now explain,
+  decide or do. Supply the missing step if they would need another search
+  for the promised answer. Keep further reading optional.
+- What did this post add? Make the reasoning traceable. For example, apply
+  two official plans' limits to the same workload and show where the choice
+  changes. For a reflection, connect a specific textual detail to the reading.
+  Rephrasing sources or adding links alone fails.
+- Who did the work? Use accurate byline or profile information where expected.
+  Flag missing attribution rather than inventing credentials or review.
+  Separate actual use or construction from inspecting documentation, a vendor
+  demo or a simulation. Tie hands-on claims to the actor, conditions and
+  observed result. Narrow unsupported claims in titles and captions too.
+- How was the result produced? When substantial AI assistance or automation
+  would reasonably raise questions, explain its role, purpose and actual
+  verification beside the affected work. Routine copy edits need no stock
+  disclosure. Never imply a human checked work they did not check.
+
 ## Human signal and anti-template check
 
 - Do not mistake sentence variation for originality. A polished rewrite of
@@ -239,8 +263,6 @@
 - Read every paragraph ending beside the next paragraph opening. Carry a
   concrete noun, action, result, or unanswered question across the seam; adding
   a connector does not repair a missing relationship.
-- Explain material AI assistance when readers would reasonably ask how the work
-  was produced. Keep responsibility for facts, tests, and judgment explicit.
 - Apply the substitution check: if another blog name can replace `dev.log`
   without weakening the post, add stronger first-party evidence or a clearer
   connection to an existing series.
@@ -275,7 +297,7 @@ checks pass:
 
 - Body uses consistent 존대어 from the first sentence through closing and contains no
   accidental 한다체 paragraphs.
-- Title starts from search intent and title/headings do not end in `~다`.
+- Title matches the reader's question and title/headings do not end in `~다`.
 - The post starts with no greeting: a one- or two-sentence search-ready summary,
   then a short conversational setup that explains why the topic matters.
 - The opening 5-6 sentences contain the memorable conclusion or question
