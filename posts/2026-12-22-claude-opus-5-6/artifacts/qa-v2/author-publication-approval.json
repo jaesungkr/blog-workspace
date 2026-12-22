@@ -1,0 +1,14 @@
+{
+  "instruction": "게시해줘 (첫 게시 지시) / 이 계정으로 로그인 후 발행 (계정 확인 질문에 대한 답) / 응 (수정본, 발행 순서, 상호 링크를 제시한 뒤)",
+  "source_pass_sha256": "b77872de162713088965e2399a6c97c9c682ef9302591d5c783d739acdb29835",
+  "media_sha256": {
+    "opus-launch": "8b510d8bda96afffec5f54a436ea11c72bd857eb46fc8d606d403c50534a7754",
+    "garden-compare": "87650b4b399b6114f67b9b99036001d29eca5aec5c554c6a47dd979cfe16e661"
+  },
+  "approved_draft_commit": "2e8817179921a06045f0b102e5d881ad930ae9d9",
+  "target_blog": "https://dop3n.tistory.com",
+  "recorded_at": "2026-12-22T13:53:00+09:00",
+  "authorized_scope": "attach_assemble_preview_publish, 두 글의 상호 링크 추가 포함. Sonnet 글을 먼저 발행",
+  "final_publish_authorized": true,
+  "runtime_browser": "Claude in Chrome"
+}
