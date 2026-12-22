@@ -12,11 +12,25 @@
   "source_content_sha256": "a96944375d230151b69aafa2f6737908030478d282b1fd655f2a152aa0198f7e",
   "submitted_or_revised_fragment_sha256": "4e8d89f75b1a98826e13942952c54fd5cf29f85c1b44ae165ac190943749182c",
   "public_sanitized_fragment_sha256": "38c22cae68fa314148c7f6c846c164a010235e3b08daa304622e573d9fcd9d5f",
-  "latest_revision": {
+  "postpublication_visual_qa": "Not repeated for archive recovery.",
+  "previous_revision": {
     "revision": "출력 단가가 두 배인 → 출력 단가가 2배인",
     "saved_native_html_sha256": "84e98b70d9dc5830687ceead0adddf3a49b5a01c5a2a6e57d741245c149ca5ab",
     "original_publication_preserved": true,
     "recorded_at": "2026-11-10T03:31:11.533578+00:00"
   },
-  "postpublication_visual_qa": "Not repeated for archive recovery."
+  "latest_revision": {
+    "revision": "첫 이미지 앞에 12월 22일자 Opus 5.6 비교와 Fable 5.2 이용 조건 추가",
+    "original_publication_preserved": true,
+    "approved_at": "2026-12-23T00:03+09:00",
+    "status": "published",
+    "approved_insert_html_sha256": "d3c7033f1e6e9a4b9d6f1e9a9e7ff7bf19a24af4a125de3dc51ca7cd3f177fe6",
+    "verification": "Dot confirmed the insertion-only editor diff, desktop and 375px previews, then the public title, original publication time, dated update, 57.6% and 50.2%, offer and #205 links, seven images, four tables and og:image presence.",
+    "archive_note": "Top-level hashes describe the November recovery. Both sanitized HTML copies retain their original redactions and include the approved insertion. No authenticated editor payload is archived.",
+    "archive_sha256": {
+      "article.md": "2cf3f5e15aae7bd13c6bb63db3bee27856948aeee7e8517255a9d14507ca3750",
+      "delivery/claude-fable-5-2-tistory-fragment-sanitized.txt": "5bfa4d5ab409d9e7c115c4ed530c6dae0b2fced658dbfb455f9898d829365e7e",
+      "delivery/saved-editor-sanitized.txt": "a012ed639dbac0d1f57c58cc4215e8e368c5766e9aa5fd68bd4a136b15647a5c"
+    }
+  }
 }

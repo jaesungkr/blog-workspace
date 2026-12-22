@@ -33,6 +33,14 @@ sources:
 
 Fable 5.1을 쓰던 분이라면 반가운 변화입니다. 그런데 Opus 5.5로도 일을 잘 처리하고 있다면, 입력·출력 단가가 2배인 Fable이 필요한지도 궁금해집니다. **평소 문서·코드 작업은 Opus 5.5에서 시작하고, 추론을 더 시켜도 해결하지 못하는 오래 걸리는 작업에 Fable 5.2를 쓰는 편이 합리적입니다.** Anthropic의 선택 지침도 이 방향이며, 공개 평가에서 어디까지 뒷받침되는지 살펴봤습니다. 자료는 11월 10일 확인 기준입니다. [모델 선택 지침](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)
 
+**2026년 12월 22일 추가 · Opus 5.6이 나온 지금, Fable은 언제 쓸까요?**
+
+여러 파일에 걸친 코드 수정도 이제는 **Opus 5.6에 먼저 맡기는 편이 좋습니다.** 앤트로픽은 [12월 21일 발표](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)에서 기존 코드를 고치는 능력을 평가한 FrontierCode 2.0 결과를 공개했습니다. 추론 강도를 둘 다 Xhigh로 설정했을 때 Opus 5.6은 57.6%, Fable 5.2는 50.2%를 기록했습니다. 아래 표의 Fable 5.2 점수 49.1%는 [11월 9일 발표](https://www.anthropic.com/claude-fable-and-mythos-5-2)에 나온 수치입니다.
+
+[앤트로픽의 모델 선택 지침](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)은 Opus의 추론 강도를 높여도 결과가 요구 사항을 충족하지 못할 때 Fable 5.2를 권합니다. 예를 들어 할인 금액을 바로잡을 때마다 배송비 계산이 틀어진다면, Fable에 같은 수정을 맡기고 두 계산이 모두 맞는지 확인해 볼 만합니다.
+
+Pro와 Team 표준 좌석에서 Fable을 구독 한도 안에서 쓸 수 있었던 [출시 혜택은 11월 16일에 끝났습니다](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan). 지금은 이 두 요금제에서 Fable을 쓰려면 별도의 사용량 크레딧이 필요합니다. 추론 강도별 코딩 점수와 시도 한 번에 든 API 비용은 [Opus 5.6 비교 글](https://dop3n.tistory.com/entry/Claude-Opus-56-vs-Opus-55-%EC%BD%94%EB%94%A9-%EC%84%B1%EB%8A%A5%EA%B3%BC-%EC%9E%91%EC%97%85%EB%8B%B9-%EB%B9%84%EC%9A%A9-%EB%B9%84%EA%B5%90)에 정리했습니다.
+
 {{media:lead}}
 
 ### Fable 5.1에서 달라진 점
