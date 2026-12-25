@@ -1,0 +1,18 @@
+Passed: 11668
+Failed: 0
+Actual native Mac player framebuffer; synthetic isolated QA profile. Not iPhone hardware.
+Insufficient coins disables purchase
+Focus only, no auto-purchase
+Purchase requires confirmation
+Cancel preserves balance and ownership
+Repeated confirmation charges exact price once
+Purchase persists ownership
+Purchased weapon retains actual starting level
+Bag refresh after purchase keeps draft
+Shop from bag charges once
+- 600코인에서 40코인 상품을 선택하고 취소해 잔액을 확인했다. 구매 확정 이벤트를 중복 전달해도 한 번만 차감됐다. 진주 발사기를 장착하고 잠수에서 레벨 4로 시작했다.
+| Mac 창 크기 | 최소 너비 | 최소 높이 | 버튼 측정 수 |
+|---|---:|---:|---:|
+| 844×390 | 66.00px | 60.00px | 237 |
+| 668×376 | 52.24px | 52.24px | 237 |
+| 568×320 | 44.42px | 44.42px | 237 |

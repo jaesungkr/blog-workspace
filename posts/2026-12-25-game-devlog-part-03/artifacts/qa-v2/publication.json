@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "status": "published",
+  "post_id": 207,
+  "published_url": "https://dop3n.tistory.com/entry/AI%EC%99%80-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EA%B2%8C%EC%9E%84-%EB%A7%8C%EB%93%A4%EA%B8%B0-3-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C%EC%99%80-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B3%A0-Codex-Goal%EC%97%90-%EB%A7%A1%EA%B8%B0%EA%B8%B0",
+  "first_published_at": "2026-12-25T21:46+09:00",
+  "timezone": "Asia/Seoul",
+  "live_category": "AI·개발/개발·데이터",
+  "representative_image": {
+    "path": "assets/home-after.png",
+    "sha256": "ad0ab803ff00977b7e57e0cfc8fbe9f8424175e1085e80f9b11ffb435bb8fe85"
+  },
+  "revision_submitted_sha256": "135f54e259575e53b59808d85c4e7cb3f185089ff8905e09e4eb518270deeef3",
+  "approval_record_sha256": "7cd1f06c3c812eaf8cab1e5fe7d98731e1a6579e8a9521524b9ecfd67962fd12",
+  "article_content_sha256": "166fc1109a1dece7aabeea5f0992611007061e6099715cd10bfd6865e992e6c2",
+  "fragment_archive": "delivery/game-devlog-part-03-tistory-fragment-sanitized.txt",
+  "fragment_archive_note": "Signed URL parameters removed from Git archive only. The complete HTML is preserved locally.",
+  "body_media": [
+    {
+      "id": "home-before",
+      "role": "comparison",
+      "sha256": "a502c72cc2dbf8e8f06d7e5de095adb0364491e856be44228a3e99d053eec0f8"
+    },
+    {
+      "id": "home-after",
+      "role": "lead",
+      "sha256": "ad0ab803ff00977b7e57e0cfc8fbe9f8424175e1085e80f9b11ffb435bb8fe85"
+    },
+    {
+      "id": "references",
+      "role": "comparison",
+      "sha256": "96b99e710dd66e352ac42143e488906dc077f58023f183eada5bfcd8eea93be7"
+    },
+    {
+      "id": "codex-goal",
+      "role": "action",
+      "sha256": "a999fb93d46b447b1cea27dc5346c6beec9c8191d8899efb91a8d1dca1fc2fc4"
+    },
+    {
+      "id": "shop-before",
+      "role": "comparison",
+      "sha256": "39ee469d8672deb3265926b37fc8f7504f4f34b141fac6495ff987aef39bbc5c"
+    },
+    {
+      "id": "shop-after",
+      "role": "comparison",
+      "sha256": "4f61bc6df6ab9b57b790a2ec6fac6b33ee35019be7efc3c49af4843697e3eb7d"
+    }
+  ],
+  "confirmation": "Tistory returned to the requested management list for post 207. The public listing showed the same article and revised opening “리틀 타이드는 지금도 개발 중입니다.”",
+  "fragment_archive_sha256": "91839c013559515c8d1c5223d716e746cb049c29baf569d96f1d6a10747bea59",
+  "revision_confirmed_at": "2026-12-26T00:05+09:00",
+  "post_publication_qa": "No separate post-publication article inspection. The list excerpt confirmed the revision after multiple pending editor responses."
+}

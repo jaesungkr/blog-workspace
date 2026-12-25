@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "evidence-rich",
+  "scope": "complete",
+  "primary_reader": "게임 만들기 1·2편을 읽은 블로그 독자",
+  "direct_capture": true,
+  "gif": false,
+  "generated_lead": false,
+  "infographic": false,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": false,
+  "include_768": false,
+  "second_remote_fetch": false,
+  "decision_note": "개발 중인 홈과 상점의 동일 조건 전후 캡처 네 장, 참고 자료와 작업 과정 두 장. 최신 홈을 대표 이미지로 유지한다.",
+  "publication_mode": "codex-browser"
+}

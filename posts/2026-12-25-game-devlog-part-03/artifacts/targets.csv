@@ -1,0 +1,712 @@
+width_px,screen,button,hit_width_px,hit_height_px
+844,01-home,Home help,90,60
+844,01-home,Change departure weapon,344,106
+844,01-home,Start,344,74
+844,01-home,Open shop,110,137
+844,01-home,Open aquarium,110,137
+844,01-home,Open codex,110,137
+844,01-home,Open records,110,137
+668,01-home,Home help,71.23218,52.23694
+668,01-home,Change departure weapon,272.2654,92.28531
+668,01-home,Start,272.2654,64.4256
+668,01-home,Open shop,87.06161,119.2744
+668,01-home,Open aquarium,87.06161,119.2744
+668,01-home,Open codex,87.06161,119.2744
+668,01-home,Open records,87.06161,119.2744
+568,01-home,Home help,60.56873,44.41705
+568,01-home,Change departure weapon,231.5071,78.47015
+568,01-home,Start,231.5071,54.78105
+568,01-home,Open shop,74.02844,101.4189
+568,01-home,Open aquarium,74.02844,101.4189
+568,01-home,Open codex,74.02844,101.419
+568,01-home,Open records,74.02844,101.419
+844,02-shop-no-coins,Collection family back,66,60
+844,02-shop-no-coins,Shop offer pearl-mk1,134,152
+844,02-shop-no-coins,Shop offer harpoon-mk2,134,152
+844,02-shop-no-coins,Shop offer chain-mk3,134,152
+844,02-shop-no-coins,Shop offer burst-mk4,134,152
+844,02-shop-no-coins,Shop offer turret-mk5,134,152
+844,02-shop-no-coins,Shop to bag,134,152
+844,02-shop-no-coins,Shop main action,318,60
+668,02-shop-no-coins,Collection family back,52.23697,52.23694
+668,02-shop-no-coins,Shop offer pearl-mk1,106.0569,132.3337
+668,02-shop-no-coins,Shop offer harpoon-mk2,106.0569,132.3337
+668,02-shop-no-coins,Shop offer chain-mk3,106.0569,132.3337
+668,02-shop-no-coins,Shop offer burst-mk4,106.0569,132.3336
+668,02-shop-no-coins,Shop offer turret-mk5,106.0569,132.3336
+668,02-shop-no-coins,Shop to bag,106.0569,132.3336
+668,02-shop-no-coins,Shop main action,251.6872,52.23697
+568,02-shop-no-coins,Collection family back,44.41706,44.41705
+568,02-shop-no-coins,Shop offer pearl-mk1,90.1801,112.5232
+568,02-shop-no-coins,Shop offer harpoon-mk2,90.18009,112.5232
+568,02-shop-no-coins,Shop offer chain-mk3,90.1801,112.5232
+568,02-shop-no-coins,Shop offer burst-mk4,90.1801,112.5232
+568,02-shop-no-coins,Shop offer turret-mk5,90.18009,112.5232
+568,02-shop-no-coins,Shop to bag,90.1801,112.5232
+568,02-shop-no-coins,Shop main action,214.0095,44.41706
+844,03-shop-qa-600-coins,Collection family back,66,60
+844,03-shop-qa-600-coins,Shop offer pearl-mk1,134,152
+844,03-shop-qa-600-coins,Shop offer harpoon-mk2,134,152
+844,03-shop-qa-600-coins,Shop offer chain-mk3,134,152
+844,03-shop-qa-600-coins,Shop offer burst-mk4,134,152
+844,03-shop-qa-600-coins,Shop offer turret-mk5,134,152
+844,03-shop-qa-600-coins,Shop to bag,134,152
+844,03-shop-qa-600-coins,Shop main action,318,60
+668,03-shop-qa-600-coins,Collection family back,52.23697,52.23694
+668,03-shop-qa-600-coins,Shop offer pearl-mk1,106.0569,132.3337
+668,03-shop-qa-600-coins,Shop offer harpoon-mk2,106.0569,132.3337
+668,03-shop-qa-600-coins,Shop offer chain-mk3,106.0569,132.3337
+668,03-shop-qa-600-coins,Shop offer burst-mk4,106.0569,132.3336
+668,03-shop-qa-600-coins,Shop offer turret-mk5,106.0569,132.3336
+668,03-shop-qa-600-coins,Shop to bag,106.0569,132.3336
+668,03-shop-qa-600-coins,Shop main action,251.6872,52.23697
+568,03-shop-qa-600-coins,Collection family back,44.41706,44.41705
+568,03-shop-qa-600-coins,Shop offer pearl-mk1,90.1801,112.5232
+568,03-shop-qa-600-coins,Shop offer harpoon-mk2,90.18009,112.5232
+568,03-shop-qa-600-coins,Shop offer chain-mk3,90.1801,112.5232
+568,03-shop-qa-600-coins,Shop offer burst-mk4,90.1801,112.5232
+568,03-shop-qa-600-coins,Shop offer turret-mk5,90.18009,112.5232
+568,03-shop-qa-600-coins,Shop to bag,90.1801,112.5232
+568,03-shop-qa-600-coins,Shop main action,214.0095,44.41706
+844,03b-shop-ready,Collection family back,66,60
+844,03b-shop-ready,Shop offer pearl-mk1,134,152
+844,03b-shop-ready,Shop offer harpoon-mk2,134,152
+844,03b-shop-ready,Shop offer chain-mk3,134,152
+844,03b-shop-ready,Shop offer burst-mk4,134,152
+844,03b-shop-ready,Shop offer turret-mk5,134,152
+844,03b-shop-ready,Shop to bag,134,152
+844,03b-shop-ready,Shop main action,318,60
+668,03b-shop-ready,Collection family back,52.23697,52.23694
+668,03b-shop-ready,Shop offer pearl-mk1,106.0569,132.3337
+668,03b-shop-ready,Shop offer harpoon-mk2,106.0569,132.3337
+668,03b-shop-ready,Shop offer chain-mk3,106.0569,132.3337
+668,03b-shop-ready,Shop offer burst-mk4,106.0569,132.3336
+668,03b-shop-ready,Shop offer turret-mk5,106.0569,132.3336
+668,03b-shop-ready,Shop to bag,106.0569,132.3336
+668,03b-shop-ready,Shop main action,251.6872,52.23697
+568,03b-shop-ready,Collection family back,44.41706,44.41705
+568,03b-shop-ready,Shop offer pearl-mk1,90.1801,112.5232
+568,03b-shop-ready,Shop offer harpoon-mk2,90.18009,112.5232
+568,03b-shop-ready,Shop offer chain-mk3,90.1801,112.5232
+568,03b-shop-ready,Shop offer burst-mk4,90.1801,112.5232
+568,03b-shop-ready,Shop offer turret-mk5,90.18009,112.5232
+568,03b-shop-ready,Shop to bag,90.1801,112.5232
+568,03b-shop-ready,Shop main action,214.0095,44.41706
+844,04-shop-confirmation,Collection family back,66,60
+844,04-shop-confirmation,Shop touch cancel,190,62
+844,04-shop-confirmation,Shop touch confirm,290,62
+668,04-shop-confirmation,Collection family back,52.23697,52.23694
+668,04-shop-confirmation,Shop touch cancel,150.3792,53.97821
+668,04-shop-confirmation,Shop touch confirm,229.5261,53.97821
+568,04-shop-confirmation,Collection family back,44.41706,44.41705
+568,04-shop-confirmation,Shop touch cancel,127.8673,45.89763
+568,04-shop-confirmation,Shop touch confirm,195.1659,45.89763
+844,05-shop-owned,Collection family back,66,60
+844,05-shop-owned,Shop offer pearl-mk1,134,152
+844,05-shop-owned,Shop offer harpoon-mk2,134,152
+844,05-shop-owned,Shop offer chain-mk3,134,152
+844,05-shop-owned,Shop offer burst-mk4,134,152
+844,05-shop-owned,Shop offer turret-mk5,134,152
+844,05-shop-owned,Shop to bag,134,152
+844,05-shop-owned,Shop main action,318,60
+668,05-shop-owned,Collection family back,52.23697,52.23694
+668,05-shop-owned,Shop offer pearl-mk1,106.0569,132.3337
+668,05-shop-owned,Shop offer harpoon-mk2,106.0569,132.3337
+668,05-shop-owned,Shop offer chain-mk3,106.0569,132.3337
+668,05-shop-owned,Shop offer burst-mk4,106.0569,132.3336
+668,05-shop-owned,Shop offer turret-mk5,106.0569,132.3336
+668,05-shop-owned,Shop to bag,106.0569,132.3336
+668,05-shop-owned,Shop main action,251.6872,52.23697
+568,05-shop-owned,Collection family back,44.41706,44.41705
+568,05-shop-owned,Shop offer pearl-mk1,90.1801,112.5232
+568,05-shop-owned,Shop offer harpoon-mk2,90.18009,112.5232
+568,05-shop-owned,Shop offer chain-mk3,90.1801,112.5232
+568,05-shop-owned,Shop offer burst-mk4,90.1801,112.5232
+568,05-shop-owned,Shop offer turret-mk5,90.18009,112.5232
+568,05-shop-owned,Shop to bag,90.1801,112.5232
+568,05-shop-owned,Shop main action,214.0095,44.41706
+844,06-home-purchased-weapon,Home help,90,60
+844,06-home-purchased-weapon,Change departure weapon,344,106
+844,06-home-purchased-weapon,Start,344,74
+844,06-home-purchased-weapon,Open shop,110,137
+844,06-home-purchased-weapon,Open aquarium,110,137
+844,06-home-purchased-weapon,Open codex,110,137
+844,06-home-purchased-weapon,Open records,110,137
+668,06-home-purchased-weapon,Home help,71.23218,52.23694
+668,06-home-purchased-weapon,Change departure weapon,272.2654,92.28531
+668,06-home-purchased-weapon,Start,272.2654,64.4256
+668,06-home-purchased-weapon,Open shop,87.06161,119.2744
+668,06-home-purchased-weapon,Open aquarium,87.06161,119.2744
+668,06-home-purchased-weapon,Open codex,87.06161,119.2744
+668,06-home-purchased-weapon,Open records,87.06161,119.2744
+568,06-home-purchased-weapon,Home help,60.56873,44.41705
+568,06-home-purchased-weapon,Change departure weapon,231.5071,78.47015
+568,06-home-purchased-weapon,Start,231.5071,54.78105
+568,06-home-purchased-weapon,Open shop,74.02844,101.4189
+568,06-home-purchased-weapon,Open aquarium,74.02844,101.4189
+568,06-home-purchased-weapon,Open codex,74.02844,101.419
+568,06-home-purchased-weapon,Open records,74.02844,101.419
+844,07-monster-undiscovered,Collection family back,66,60
+844,07-monster-undiscovered,Figma codex tab,96,60
+844,07-monster-undiscovered,Figma aquarium tab,100,60
+844,07-monster-undiscovered,Codex monsters tab,100,60
+844,07-monster-undiscovered,Codex weapons tab,76,60
+844,07-monster-undiscovered,Codex filter 0,88,60
+844,07-monster-undiscovered,Codex filter 1,88,60
+844,07-monster-undiscovered,Codex filter 2,88,60
+844,07-monster-undiscovered,Monster catalog item 0,119,88
+844,07-monster-undiscovered,Monster catalog item 1,119,88
+844,07-monster-undiscovered,Monster catalog item 2,119,88
+844,07-monster-undiscovered,Monster catalog item 3,119,88
+844,07-monster-undiscovered,Monster catalog item 4,119,88
+844,07-monster-undiscovered,Monster catalog item 5,119,88
+844,07-monster-undiscovered,Monster catalog item 6,119,88
+844,07-monster-undiscovered,Monster catalog item 7,119,88
+844,07-monster-undiscovered,Codex first page,66,60
+844,07-monster-undiscovered,Codex previous page,80,60
+844,07-monster-undiscovered,Codex next page,80,60
+844,07-monster-undiscovered,Codex last page,66,60
+844,07-monster-undiscovered,Open aquarium from codex,248,60
+668,07-monster-undiscovered,Collection family back,52.23697,52.23694
+668,07-monster-undiscovered,Figma codex tab,75.98102,52.23694
+668,07-monster-undiscovered,Figma aquarium tab,79.14691,52.23694
+668,07-monster-undiscovered,Codex monsters tab,79.14693,52.23695
+668,07-monster-undiscovered,Codex weapons tab,60.15166,52.23695
+668,07-monster-undiscovered,Codex filter 0,69.64928,52.23695
+668,07-monster-undiscovered,Codex filter 1,69.64929,52.23695
+668,07-monster-undiscovered,Codex filter 2,69.64929,52.23695
+668,07-monster-undiscovered,Monster catalog item 0,94.18483,76.61423
+668,07-monster-undiscovered,Monster catalog item 1,94.18484,76.61423
+668,07-monster-undiscovered,Monster catalog item 2,94.18483,76.61423
+668,07-monster-undiscovered,Monster catalog item 3,94.18481,76.61423
+668,07-monster-undiscovered,Monster catalog item 4,94.18483,76.61423
+668,07-monster-undiscovered,Monster catalog item 5,94.18484,76.61423
+668,07-monster-undiscovered,Monster catalog item 6,94.18483,76.61423
+668,07-monster-undiscovered,Monster catalog item 7,94.18481,76.61423
+668,07-monster-undiscovered,Codex first page,52.23697,52.23697
+668,07-monster-undiscovered,Codex previous page,63.31754,52.23697
+668,07-monster-undiscovered,Codex next page,63.31757,52.23697
+668,07-monster-undiscovered,Codex last page,52.23694,52.23697
+668,07-monster-undiscovered,Open aquarium from codex,196.2844,52.23697
+568,07-monster-undiscovered,Collection family back,44.41706,44.41705
+568,07-monster-undiscovered,Figma codex tab,64.60663,44.41705
+568,07-monster-undiscovered,Figma aquarium tab,67.29858,44.41705
+568,07-monster-undiscovered,Codex monsters tab,67.29858,44.41705
+568,07-monster-undiscovered,Codex weapons tab,51.14692,44.41705
+568,07-monster-undiscovered,Codex filter 0,59.22275,44.41705
+568,07-monster-undiscovered,Codex filter 1,59.22276,44.41705
+568,07-monster-undiscovered,Codex filter 2,59.22278,44.41705
+568,07-monster-undiscovered,Monster catalog item 0,80.08531,65.14502
+568,07-monster-undiscovered,Monster catalog item 1,80.0853,65.14502
+568,07-monster-undiscovered,Monster catalog item 2,80.0853,65.14502
+568,07-monster-undiscovered,Monster catalog item 3,80.08533,65.14502
+568,07-monster-undiscovered,Monster catalog item 4,80.08531,65.14503
+568,07-monster-undiscovered,Monster catalog item 5,80.0853,65.14503
+568,07-monster-undiscovered,Monster catalog item 6,80.0853,65.14503
+568,07-monster-undiscovered,Monster catalog item 7,80.08533,65.14503
+568,07-monster-undiscovered,Codex first page,44.41706,44.41706
+568,07-monster-undiscovered,Codex previous page,53.83887,44.41706
+568,07-monster-undiscovered,Codex next page,53.83887,44.41706
+568,07-monster-undiscovered,Codex last page,44.41705,44.41706
+568,07-monster-undiscovered,Open aquarium from codex,166.9005,44.41706
+844,08-monster-discovered-unplaced,Collection family back,66,60
+844,08-monster-discovered-unplaced,Figma codex tab,96,60
+844,08-monster-discovered-unplaced,Figma aquarium tab,100,60
+844,08-monster-discovered-unplaced,Codex monsters tab,100,60
+844,08-monster-discovered-unplaced,Codex weapons tab,76,60
+844,08-monster-discovered-unplaced,Codex filter 0,88,60
+844,08-monster-discovered-unplaced,Codex filter 1,88,60
+844,08-monster-discovered-unplaced,Codex filter 2,88,60
+844,08-monster-discovered-unplaced,Monster catalog item 88,119,88
+844,08-monster-discovered-unplaced,Monster catalog item 89,119,88
+844,08-monster-discovered-unplaced,Monster catalog item 90,119,88
+844,08-monster-discovered-unplaced,Monster catalog item 91,119,88
+844,08-monster-discovered-unplaced,Monster catalog item 92,119,88
+844,08-monster-discovered-unplaced,Monster catalog item 93,119,88
+844,08-monster-discovered-unplaced,Monster catalog item 94,119,88
+844,08-monster-discovered-unplaced,Monster catalog item 95,119,88
+844,08-monster-discovered-unplaced,Codex first page,66,60
+844,08-monster-discovered-unplaced,Codex previous page,80,60
+844,08-monster-discovered-unplaced,Codex next page,80,60
+844,08-monster-discovered-unplaced,Codex last page,66,60
+844,08-monster-discovered-unplaced,Open aquarium from codex,248,60
+668,08-monster-discovered-unplaced,Collection family back,52.23697,52.23694
+668,08-monster-discovered-unplaced,Figma codex tab,75.98102,52.23694
+668,08-monster-discovered-unplaced,Figma aquarium tab,79.14691,52.23694
+668,08-monster-discovered-unplaced,Codex monsters tab,79.14693,52.23695
+668,08-monster-discovered-unplaced,Codex weapons tab,60.15166,52.23695
+668,08-monster-discovered-unplaced,Codex filter 0,69.64928,52.23695
+668,08-monster-discovered-unplaced,Codex filter 1,69.64929,52.23695
+668,08-monster-discovered-unplaced,Codex filter 2,69.64929,52.23695
+668,08-monster-discovered-unplaced,Monster catalog item 88,94.18483,76.61423
+668,08-monster-discovered-unplaced,Monster catalog item 89,94.18484,76.61423
+668,08-monster-discovered-unplaced,Monster catalog item 90,94.18483,76.61423
+668,08-monster-discovered-unplaced,Monster catalog item 91,94.18481,76.61423
+668,08-monster-discovered-unplaced,Monster catalog item 92,94.18483,76.61423
+668,08-monster-discovered-unplaced,Monster catalog item 93,94.18484,76.61423
+668,08-monster-discovered-unplaced,Monster catalog item 94,94.18483,76.61423
+668,08-monster-discovered-unplaced,Monster catalog item 95,94.18481,76.61423
+668,08-monster-discovered-unplaced,Codex first page,52.23697,52.23697
+668,08-monster-discovered-unplaced,Codex previous page,63.31754,52.23697
+668,08-monster-discovered-unplaced,Codex next page,63.31757,52.23697
+668,08-monster-discovered-unplaced,Codex last page,52.23694,52.23697
+668,08-monster-discovered-unplaced,Open aquarium from codex,196.2844,52.23697
+568,08-monster-discovered-unplaced,Collection family back,44.41706,44.41705
+568,08-monster-discovered-unplaced,Figma codex tab,64.60663,44.41705
+568,08-monster-discovered-unplaced,Figma aquarium tab,67.29858,44.41705
+568,08-monster-discovered-unplaced,Codex monsters tab,67.29858,44.41705
+568,08-monster-discovered-unplaced,Codex weapons tab,51.14692,44.41705
+568,08-monster-discovered-unplaced,Codex filter 0,59.22275,44.41705
+568,08-monster-discovered-unplaced,Codex filter 1,59.22276,44.41705
+568,08-monster-discovered-unplaced,Codex filter 2,59.22278,44.41705
+568,08-monster-discovered-unplaced,Monster catalog item 88,80.08531,65.14502
+568,08-monster-discovered-unplaced,Monster catalog item 89,80.0853,65.14502
+568,08-monster-discovered-unplaced,Monster catalog item 90,80.0853,65.14502
+568,08-monster-discovered-unplaced,Monster catalog item 91,80.08533,65.14502
+568,08-monster-discovered-unplaced,Monster catalog item 92,80.08531,65.14503
+568,08-monster-discovered-unplaced,Monster catalog item 93,80.0853,65.14503
+568,08-monster-discovered-unplaced,Monster catalog item 94,80.0853,65.14503
+568,08-monster-discovered-unplaced,Monster catalog item 95,80.08533,65.14503
+568,08-monster-discovered-unplaced,Codex first page,44.41706,44.41706
+568,08-monster-discovered-unplaced,Codex previous page,53.83887,44.41706
+568,08-monster-discovered-unplaced,Codex next page,53.83887,44.41706
+568,08-monster-discovered-unplaced,Codex last page,44.41705,44.41706
+568,08-monster-discovered-unplaced,Open aquarium from codex,166.9005,44.41706
+844,09-aquarium-one-monster,Collection family back,66,60
+844,09-aquarium-one-monster,Figma codex tab,96,60
+844,09-aquarium-one-monster,Figma aquarium tab,100,60
+844,09-aquarium-one-monster,Aquarium integrated slot 0,92,64
+844,09-aquarium-one-monster,Aquarium integrated slot 1,92,64
+844,09-aquarium-one-monster,Aquarium integrated slot 2,92,64
+844,09-aquarium-one-monster,Aquarium integrated slot 3,92,64
+844,09-aquarium-one-monster,Aquarium integrated slot 4,92,64
+844,09-aquarium-one-monster,Aquarium manage,248,60
+668,09-aquarium-one-monster,Collection family back,52.23697,52.23694
+668,09-aquarium-one-monster,Figma codex tab,75.98102,52.23694
+668,09-aquarium-one-monster,Figma aquarium tab,79.14691,52.23694
+668,09-aquarium-one-monster,Aquarium integrated slot 0,72.81517,55.71944
+668,09-aquarium-one-monster,Aquarium integrated slot 1,72.81516,55.71944
+668,09-aquarium-one-monster,Aquarium integrated slot 2,72.81516,55.71944
+668,09-aquarium-one-monster,Aquarium integrated slot 3,72.81519,55.71944
+668,09-aquarium-one-monster,Aquarium integrated slot 4,72.81519,55.71944
+668,09-aquarium-one-monster,Aquarium manage,196.2844,52.23697
+568,09-aquarium-one-monster,Collection family back,44.41706,44.41705
+568,09-aquarium-one-monster,Figma codex tab,64.60663,44.41705
+568,09-aquarium-one-monster,Figma aquarium tab,67.29858,44.41705
+568,09-aquarium-one-monster,Aquarium integrated slot 0,61.91469,47.3782
+568,09-aquarium-one-monster,Aquarium integrated slot 1,61.9147,47.3782
+568,09-aquarium-one-monster,Aquarium integrated slot 2,61.9147,47.3782
+568,09-aquarium-one-monster,Aquarium integrated slot 3,61.91469,47.3782
+568,09-aquarium-one-monster,Aquarium integrated slot 4,61.91467,47.3782
+568,09-aquarium-one-monster,Aquarium manage,166.9005,44.41706
+844,10-monster-placed,Collection family back,66,60
+844,10-monster-placed,Figma codex tab,96,60
+844,10-monster-placed,Figma aquarium tab,100,60
+844,10-monster-placed,Codex monsters tab,100,60
+844,10-monster-placed,Codex weapons tab,76,60
+844,10-monster-placed,Codex filter 0,88,60
+844,10-monster-placed,Codex filter 1,88,60
+844,10-monster-placed,Codex filter 2,88,60
+844,10-monster-placed,Monster catalog item 88,119,88
+844,10-monster-placed,Monster catalog item 89,119,88
+844,10-monster-placed,Monster catalog item 90,119,88
+844,10-monster-placed,Monster catalog item 91,119,88
+844,10-monster-placed,Monster catalog item 92,119,88
+844,10-monster-placed,Monster catalog item 93,119,88
+844,10-monster-placed,Monster catalog item 94,119,88
+844,10-monster-placed,Monster catalog item 95,119,88
+844,10-monster-placed,Codex first page,66,60
+844,10-monster-placed,Codex previous page,80,60
+844,10-monster-placed,Codex next page,80,60
+844,10-monster-placed,Codex last page,66,60
+844,10-monster-placed,Open aquarium from codex,248,60
+668,10-monster-placed,Collection family back,52.23697,52.23694
+668,10-monster-placed,Figma codex tab,75.98102,52.23694
+668,10-monster-placed,Figma aquarium tab,79.14691,52.23694
+668,10-monster-placed,Codex monsters tab,79.14693,52.23695
+668,10-monster-placed,Codex weapons tab,60.15166,52.23695
+668,10-monster-placed,Codex filter 0,69.64928,52.23695
+668,10-monster-placed,Codex filter 1,69.64929,52.23695
+668,10-monster-placed,Codex filter 2,69.64929,52.23695
+668,10-monster-placed,Monster catalog item 88,94.18483,76.61423
+668,10-monster-placed,Monster catalog item 89,94.18484,76.61423
+668,10-monster-placed,Monster catalog item 90,94.18483,76.61423
+668,10-monster-placed,Monster catalog item 91,94.18481,76.61423
+668,10-monster-placed,Monster catalog item 92,94.18483,76.61423
+668,10-monster-placed,Monster catalog item 93,94.18484,76.61423
+668,10-monster-placed,Monster catalog item 94,94.18483,76.61423
+668,10-monster-placed,Monster catalog item 95,94.18481,76.61423
+668,10-monster-placed,Codex first page,52.23697,52.23697
+668,10-monster-placed,Codex previous page,63.31754,52.23697
+668,10-monster-placed,Codex next page,63.31757,52.23697
+668,10-monster-placed,Codex last page,52.23694,52.23697
+668,10-monster-placed,Open aquarium from codex,196.2844,52.23697
+568,10-monster-placed,Collection family back,44.41706,44.41705
+568,10-monster-placed,Figma codex tab,64.60663,44.41705
+568,10-monster-placed,Figma aquarium tab,67.29858,44.41705
+568,10-monster-placed,Codex monsters tab,67.29858,44.41705
+568,10-monster-placed,Codex weapons tab,51.14692,44.41705
+568,10-monster-placed,Codex filter 0,59.22275,44.41705
+568,10-monster-placed,Codex filter 1,59.22276,44.41705
+568,10-monster-placed,Codex filter 2,59.22278,44.41705
+568,10-monster-placed,Monster catalog item 88,80.08531,65.14502
+568,10-monster-placed,Monster catalog item 89,80.0853,65.14502
+568,10-monster-placed,Monster catalog item 90,80.0853,65.14502
+568,10-monster-placed,Monster catalog item 91,80.08533,65.14502
+568,10-monster-placed,Monster catalog item 92,80.08531,65.14503
+568,10-monster-placed,Monster catalog item 93,80.0853,65.14503
+568,10-monster-placed,Monster catalog item 94,80.0853,65.14503
+568,10-monster-placed,Monster catalog item 95,80.08533,65.14503
+568,10-monster-placed,Codex first page,44.41706,44.41706
+568,10-monster-placed,Codex previous page,53.83887,44.41706
+568,10-monster-placed,Codex next page,53.83887,44.41706
+568,10-monster-placed,Codex last page,44.41705,44.41706
+568,10-monster-placed,Open aquarium from codex,166.9005,44.41706
+844,11-aquarium-removed,Collection family back,66,60
+844,11-aquarium-removed,Figma codex tab,96,60
+844,11-aquarium-removed,Figma aquarium tab,100,60
+844,11-aquarium-removed,Aquarium integrated slot 0,92,64
+844,11-aquarium-removed,Aquarium integrated slot 1,92,64
+844,11-aquarium-removed,Aquarium integrated slot 2,92,64
+844,11-aquarium-removed,Aquarium integrated slot 3,92,64
+844,11-aquarium-removed,Aquarium integrated slot 4,92,64
+844,11-aquarium-removed,Aquarium manage,248,60
+668,11-aquarium-removed,Collection family back,52.23697,52.23694
+668,11-aquarium-removed,Figma codex tab,75.98102,52.23694
+668,11-aquarium-removed,Figma aquarium tab,79.14691,52.23694
+668,11-aquarium-removed,Aquarium integrated slot 0,72.81517,55.71944
+668,11-aquarium-removed,Aquarium integrated slot 1,72.81516,55.71944
+668,11-aquarium-removed,Aquarium integrated slot 2,72.81516,55.71944
+668,11-aquarium-removed,Aquarium integrated slot 3,72.81519,55.71944
+668,11-aquarium-removed,Aquarium integrated slot 4,72.81519,55.71944
+668,11-aquarium-removed,Aquarium manage,196.2844,52.23697
+568,11-aquarium-removed,Collection family back,44.41706,44.41705
+568,11-aquarium-removed,Figma codex tab,64.60663,44.41705
+568,11-aquarium-removed,Figma aquarium tab,67.29858,44.41705
+568,11-aquarium-removed,Aquarium integrated slot 0,61.91469,47.3782
+568,11-aquarium-removed,Aquarium integrated slot 1,61.9147,47.3782
+568,11-aquarium-removed,Aquarium integrated slot 2,61.9147,47.3782
+568,11-aquarium-removed,Aquarium integrated slot 3,61.91469,47.3782
+568,11-aquarium-removed,Aquarium integrated slot 4,61.91467,47.3782
+568,11-aquarium-removed,Aquarium manage,166.9005,44.41706
+844,12-weapon-codex,Collection family back,66,60
+844,12-weapon-codex,Figma codex tab,96,60
+844,12-weapon-codex,Figma aquarium tab,100,60
+844,12-weapon-codex,Codex monsters tab,100,60
+844,12-weapon-codex,Codex weapons tab,76,60
+844,12-weapon-codex,Codex filter 0,88,60
+844,12-weapon-codex,Codex filter 1,88,60
+844,12-weapon-codex,Codex filter 2,88,60
+844,12-weapon-codex,Codex item 0,119,88
+844,12-weapon-codex,Codex item 1,119,88
+844,12-weapon-codex,Codex item 2,119,88
+844,12-weapon-codex,Codex item 3,119,88
+844,12-weapon-codex,Codex item 4,119,88
+844,12-weapon-codex,Codex item 5,119,88
+844,12-weapon-codex,Codex item 6,119,88
+844,12-weapon-codex,Codex item 7,119,88
+844,12-weapon-codex,Codex first page,66,60
+844,12-weapon-codex,Codex previous page,80,60
+844,12-weapon-codex,Codex next page,80,60
+844,12-weapon-codex,Codex last page,66,60
+844,12-weapon-codex,Toggle collection rewards,248,60
+668,12-weapon-codex,Collection family back,52.23697,52.23694
+668,12-weapon-codex,Figma codex tab,75.98102,52.23694
+668,12-weapon-codex,Figma aquarium tab,79.14691,52.23694
+668,12-weapon-codex,Codex monsters tab,79.14693,52.23695
+668,12-weapon-codex,Codex weapons tab,60.15166,52.23695
+668,12-weapon-codex,Codex filter 0,69.64928,52.23695
+668,12-weapon-codex,Codex filter 1,69.64929,52.23695
+668,12-weapon-codex,Codex filter 2,69.64929,52.23695
+668,12-weapon-codex,Codex item 0,94.18483,76.61423
+668,12-weapon-codex,Codex item 1,94.18484,76.61423
+668,12-weapon-codex,Codex item 2,94.18483,76.61423
+668,12-weapon-codex,Codex item 3,94.18481,76.61423
+668,12-weapon-codex,Codex item 4,94.18483,76.61423
+668,12-weapon-codex,Codex item 5,94.18484,76.61423
+668,12-weapon-codex,Codex item 6,94.18483,76.61423
+668,12-weapon-codex,Codex item 7,94.18481,76.61423
+668,12-weapon-codex,Codex first page,52.23697,52.23697
+668,12-weapon-codex,Codex previous page,63.31754,52.23697
+668,12-weapon-codex,Codex next page,63.31757,52.23697
+668,12-weapon-codex,Codex last page,52.23694,52.23697
+668,12-weapon-codex,Toggle collection rewards,196.2844,52.23697
+568,12-weapon-codex,Collection family back,44.41706,44.41705
+568,12-weapon-codex,Figma codex tab,64.60663,44.41705
+568,12-weapon-codex,Figma aquarium tab,67.29858,44.41705
+568,12-weapon-codex,Codex monsters tab,67.29858,44.41705
+568,12-weapon-codex,Codex weapons tab,51.14692,44.41705
+568,12-weapon-codex,Codex filter 0,59.22275,44.41705
+568,12-weapon-codex,Codex filter 1,59.22276,44.41705
+568,12-weapon-codex,Codex filter 2,59.22278,44.41705
+568,12-weapon-codex,Codex item 0,80.08531,65.14502
+568,12-weapon-codex,Codex item 1,80.0853,65.14502
+568,12-weapon-codex,Codex item 2,80.0853,65.14502
+568,12-weapon-codex,Codex item 3,80.08533,65.14502
+568,12-weapon-codex,Codex item 4,80.08531,65.14503
+568,12-weapon-codex,Codex item 5,80.0853,65.14503
+568,12-weapon-codex,Codex item 6,80.0853,65.14503
+568,12-weapon-codex,Codex item 7,80.08533,65.14503
+568,12-weapon-codex,Codex first page,44.41706,44.41706
+568,12-weapon-codex,Codex previous page,53.83887,44.41706
+568,12-weapon-codex,Codex next page,53.83887,44.41706
+568,12-weapon-codex,Codex last page,44.41705,44.41706
+568,12-weapon-codex,Toggle collection rewards,166.9005,44.41706
+844,13-collection-rewards,Collection family back,66,60
+844,13-collection-rewards,Toggle collection rewards,128,60
+844,13-collection-rewards,Collection reward 0,132,60
+844,13-collection-rewards,Collection reward 1,132,60
+844,13-collection-rewards,Collection reward 2,132,60
+844,13-collection-rewards,Collection reward 3,132,60
+844,13-collection-rewards,Collection reward 4,132,60
+668,13-collection-rewards,Collection family back,52.23697,52.23694
+668,13-collection-rewards,Toggle collection rewards,101.3081,52.23694
+668,13-collection-rewards,Collection reward 0,104.4739,52.23697
+668,13-collection-rewards,Collection reward 1,104.4739,52.23697
+668,13-collection-rewards,Collection reward 2,104.4739,52.23697
+668,13-collection-rewards,Collection reward 3,104.4739,52.23697
+668,13-collection-rewards,Collection reward 4,104.4739,52.23697
+568,13-collection-rewards,Collection family back,44.41706,44.41705
+568,13-collection-rewards,Toggle collection rewards,86.14221,44.41705
+568,13-collection-rewards,Collection reward 0,88.83412,44.41706
+568,13-collection-rewards,Collection reward 1,88.83414,44.41706
+568,13-collection-rewards,Collection reward 2,88.83412,44.41706
+568,13-collection-rewards,Collection reward 3,88.83411,44.41706
+568,13-collection-rewards,Collection reward 4,88.83411,44.41706
+844,14-aquarium-five-monsters,Collection family back,66,60
+844,14-aquarium-five-monsters,Figma codex tab,96,60
+844,14-aquarium-five-monsters,Figma aquarium tab,100,60
+844,14-aquarium-five-monsters,Aquarium integrated slot 0,92,64
+844,14-aquarium-five-monsters,Aquarium integrated slot 1,92,64
+844,14-aquarium-five-monsters,Aquarium integrated slot 2,92,64
+844,14-aquarium-five-monsters,Aquarium integrated slot 3,92,64
+844,14-aquarium-five-monsters,Aquarium integrated slot 4,92,64
+844,14-aquarium-five-monsters,Aquarium manage,248,60
+668,14-aquarium-five-monsters,Collection family back,52.23697,52.23694
+668,14-aquarium-five-monsters,Figma codex tab,75.98102,52.23694
+668,14-aquarium-five-monsters,Figma aquarium tab,79.14691,52.23694
+668,14-aquarium-five-monsters,Aquarium integrated slot 0,72.81517,55.71944
+668,14-aquarium-five-monsters,Aquarium integrated slot 1,72.81516,55.71944
+668,14-aquarium-five-monsters,Aquarium integrated slot 2,72.81516,55.71944
+668,14-aquarium-five-monsters,Aquarium integrated slot 3,72.81519,55.71944
+668,14-aquarium-five-monsters,Aquarium integrated slot 4,72.81519,55.71944
+668,14-aquarium-five-monsters,Aquarium manage,196.2844,52.23697
+568,14-aquarium-five-monsters,Collection family back,44.41706,44.41705
+568,14-aquarium-five-monsters,Figma codex tab,64.60663,44.41705
+568,14-aquarium-five-monsters,Figma aquarium tab,67.29858,44.41705
+568,14-aquarium-five-monsters,Aquarium integrated slot 0,61.91469,47.3782
+568,14-aquarium-five-monsters,Aquarium integrated slot 1,61.9147,47.3782
+568,14-aquarium-five-monsters,Aquarium integrated slot 2,61.9147,47.3782
+568,14-aquarium-five-monsters,Aquarium integrated slot 3,61.91469,47.3782
+568,14-aquarium-five-monsters,Aquarium integrated slot 4,61.91467,47.3782
+568,14-aquarium-five-monsters,Aquarium manage,166.9005,44.41706
+844,15-aquarium-editor,Collection family back,66,60
+844,15-aquarium-editor,Aquarium owned filter,194,60
+844,15-aquarium-editor,Close aquarium editor,106,60
+844,15-aquarium-editor,Aquarium slot 0,94,60
+844,15-aquarium-editor,Aquarium slot 1,94,60
+844,15-aquarium-editor,Aquarium slot 2,94,60
+844,15-aquarium-editor,Aquarium slot 3,94,60
+844,15-aquarium-editor,Aquarium slot 4,94,60
+844,15-aquarium-editor,Aquarium species 0,119,88
+844,15-aquarium-editor,Aquarium species 1,119,88
+844,15-aquarium-editor,Aquarium species 2,119,88
+844,15-aquarium-editor,Aquarium species 3,119,88
+844,15-aquarium-editor,Aquarium species 4,119,88
+844,15-aquarium-editor,Aquarium species 89,119,88
+844,15-aquarium-editor,Monster touch previous,102,60
+844,15-aquarium-editor,Monster touch next,102,60
+844,15-aquarium-editor,Remove aquarium occupant,248,60
+844,15-aquarium-editor,Place selected monster,248,60
+668,15-aquarium-editor,Collection family back,52.23697,52.23694
+668,15-aquarium-editor,Aquarium owned filter,153.545,52.23694
+668,15-aquarium-editor,Close aquarium editor,83.89575,52.23694
+668,15-aquarium-editor,Aquarium slot 0,74.3981,52.23695
+668,15-aquarium-editor,Aquarium slot 1,74.3981,52.23695
+668,15-aquarium-editor,Aquarium slot 2,74.3981,52.23695
+668,15-aquarium-editor,Aquarium slot 3,74.39813,52.23695
+668,15-aquarium-editor,Aquarium slot 4,74.39813,52.23695
+668,15-aquarium-editor,Aquarium species 0,94.18483,76.61423
+668,15-aquarium-editor,Aquarium species 1,94.18484,76.61423
+668,15-aquarium-editor,Aquarium species 2,94.18483,76.61423
+668,15-aquarium-editor,Aquarium species 3,94.18481,76.61423
+668,15-aquarium-editor,Aquarium species 4,94.18483,76.61423
+668,15-aquarium-editor,Aquarium species 89,94.18484,76.61423
+668,15-aquarium-editor,Monster touch previous,80.72986,52.23697
+668,15-aquarium-editor,Monster touch next,80.72986,52.23697
+668,15-aquarium-editor,Remove aquarium occupant,196.2844,52.23697
+668,15-aquarium-editor,Place selected monster,196.2844,52.23697
+568,15-aquarium-editor,Collection family back,44.41706,44.41705
+568,15-aquarium-editor,Aquarium owned filter,130.5592,44.41705
+568,15-aquarium-editor,Close aquarium editor,71.33652,44.41705
+568,15-aquarium-editor,Aquarium slot 0,63.26067,44.41705
+568,15-aquarium-editor,Aquarium slot 1,63.26066,44.41705
+568,15-aquarium-editor,Aquarium slot 2,63.26065,44.41705
+568,15-aquarium-editor,Aquarium slot 3,63.26065,44.41705
+568,15-aquarium-editor,Aquarium slot 4,63.26068,44.41705
+568,15-aquarium-editor,Aquarium species 0,80.08531,65.14502
+568,15-aquarium-editor,Aquarium species 1,80.0853,65.14502
+568,15-aquarium-editor,Aquarium species 2,80.0853,65.14502
+568,15-aquarium-editor,Aquarium species 3,80.08533,65.14502
+568,15-aquarium-editor,Aquarium species 4,80.08531,65.14503
+568,15-aquarium-editor,Aquarium species 89,80.0853,65.14503
+568,15-aquarium-editor,Monster touch previous,68.64455,44.41706
+568,15-aquarium-editor,Monster touch next,68.64453,44.41706
+568,15-aquarium-editor,Remove aquarium occupant,166.9005,44.41707
+568,15-aquarium-editor,Place selected monster,166.9005,44.41706
+844,17-records,Collection family back,66,60
+844,17-records,Records legacy tab,180,60
+844,17-records,Records to home,470,64
+668,17-records,Collection family back,52.23697,52.23694
+668,17-records,Records legacy tab,142.4645,52.23694
+668,17-records,Records to home,371.9905,55.71944
+568,17-records,Collection family back,44.41706,44.41705
+568,17-records,Records legacy tab,121.1375,44.41705
+568,17-records,Records to home,316.3033,47.3782
+844,18-starting-weapon-selection,Collection family back,66,60
+844,18-starting-weapon-selection,Bag to shop,110,60
+844,18-starting-weapon-selection,Bag sort,104,60
+844,18-starting-weapon-selection,Recycle duplicates,116,60
+844,18-starting-weapon-selection,Bag filter 0,98,60
+844,18-starting-weapon-selection,Bag filter 1,98,60
+844,18-starting-weapon-selection,Bag filter 2,98,60
+844,18-starting-weapon-selection,Bag free clamp,166,60
+844,18-starting-weapon-selection,Bag item 0,119,88
+844,18-starting-weapon-selection,Bag item 1,119,88
+844,18-starting-weapon-selection,Bag item 2,119,88
+844,18-starting-weapon-selection,Bag item 3,119,88
+844,18-starting-weapon-selection,Bag previous page,102,60
+844,18-starting-weapon-selection,Bag next page,102,60
+844,18-starting-weapon-selection,Bag confirm,248,60
+668,18-starting-weapon-selection,Collection family back,52.23697,52.23694
+668,18-starting-weapon-selection,Bag to shop,87.06158,52.23694
+668,18-starting-weapon-selection,Bag sort,82.31277,52.23694
+668,18-starting-weapon-selection,Recycle duplicates,91.81042,52.23694
+668,18-starting-weapon-selection,Bag filter 0,77.56398,52.23695
+668,18-starting-weapon-selection,Bag filter 1,77.56399,52.23695
+668,18-starting-weapon-selection,Bag filter 2,77.56398,52.23695
+668,18-starting-weapon-selection,Bag free clamp,131.3839,52.23695
+668,18-starting-weapon-selection,Bag item 0,94.18483,76.61423
+668,18-starting-weapon-selection,Bag item 1,94.18484,76.61423
+668,18-starting-weapon-selection,Bag item 2,94.18483,76.61423
+668,18-starting-weapon-selection,Bag item 3,94.18481,76.61423
+668,18-starting-weapon-selection,Bag previous page,80.72986,52.23697
+668,18-starting-weapon-selection,Bag next page,80.72986,52.23697
+668,18-starting-weapon-selection,Bag confirm,196.2844,52.23697
+568,18-starting-weapon-selection,Collection family back,44.41706,44.41705
+568,18-starting-weapon-selection,Bag to shop,74.02844,44.41705
+568,18-starting-weapon-selection,Bag sort,69.99054,44.41705
+568,18-starting-weapon-selection,Recycle duplicates,78.06638,44.41705
+568,18-starting-weapon-selection,Bag filter 0,65.95261,44.41705
+568,18-starting-weapon-selection,Bag filter 1,65.95261,44.41705
+568,18-starting-weapon-selection,Bag filter 2,65.95261,44.41705
+568,18-starting-weapon-selection,Bag free clamp,111.7156,44.41705
+568,18-starting-weapon-selection,Bag item 0,80.08531,65.14502
+568,18-starting-weapon-selection,Bag item 1,80.0853,65.14502
+568,18-starting-weapon-selection,Bag item 2,80.0853,65.14502
+568,18-starting-weapon-selection,Bag item 3,80.08533,65.14502
+568,18-starting-weapon-selection,Bag previous page,68.64455,44.41706
+568,18-starting-weapon-selection,Bag next page,68.64453,44.41706
+568,18-starting-weapon-selection,Bag confirm,166.9005,44.41706
+844,22-home-return,Home help,90,60
+844,22-home-return,Change departure weapon,344,106
+844,22-home-return,Start,344,74
+844,22-home-return,Open shop,110,137
+844,22-home-return,Open aquarium,110,137
+844,22-home-return,Open codex,110,137
+844,22-home-return,Open records,110,137
+668,22-home-return,Home help,71.23218,52.23694
+668,22-home-return,Change departure weapon,272.2654,92.28531
+668,22-home-return,Start,272.2654,64.4256
+668,22-home-return,Open shop,87.06161,119.2744
+668,22-home-return,Open aquarium,87.06161,119.2744
+668,22-home-return,Open codex,87.06161,119.2744
+668,22-home-return,Open records,87.06161,119.2744
+568,22-home-return,Home help,60.56873,44.41705
+568,22-home-return,Change departure weapon,231.5071,78.47015
+568,22-home-return,Start,231.5071,54.78105
+568,22-home-return,Open shop,74.02844,101.4189
+568,22-home-return,Open aquarium,74.02844,101.4189
+568,22-home-return,Open codex,74.02844,101.419
+568,22-home-return,Open records,74.02844,101.419
+844,23-recent-dive,Collection family back,66,60
+844,23-recent-dive,Records legacy tab,180,60
+844,23-recent-dive,Recent record previous,128,60
+844,23-recent-dive,Recent record next,128,60
+668,23-recent-dive,Collection family back,52.23697,52.23694
+668,23-recent-dive,Records legacy tab,142.4645,52.23694
+668,23-recent-dive,Recent record previous,101.308,52.23697
+668,23-recent-dive,Recent record next,101.3081,52.23697
+568,23-recent-dive,Collection family back,44.41706,44.41705
+568,23-recent-dive,Records legacy tab,121.1375,44.41705
+568,23-recent-dive,Recent record previous,86.14217,44.41706
+568,23-recent-dive,Recent record next,86.14215,44.41706
+844,24-equipped-back-in-bag,Collection family back,66,60
+844,24-equipped-back-in-bag,Bag to shop,110,60
+844,24-equipped-back-in-bag,Bag sort,104,60
+844,24-equipped-back-in-bag,Recycle duplicates,116,60
+844,24-equipped-back-in-bag,Bag filter 0,98,60
+844,24-equipped-back-in-bag,Bag filter 1,98,60
+844,24-equipped-back-in-bag,Bag filter 2,98,60
+844,24-equipped-back-in-bag,Bag free clamp,166,60
+844,24-equipped-back-in-bag,Bag item 0,119,88
+844,24-equipped-back-in-bag,Bag item 1,119,88
+844,24-equipped-back-in-bag,Bag item 2,119,88
+844,24-equipped-back-in-bag,Bag item 3,119,88
+844,24-equipped-back-in-bag,Bag item 4,119,88
+844,24-equipped-back-in-bag,Bag previous page,102,60
+844,24-equipped-back-in-bag,Bag next page,102,60
+844,24-equipped-back-in-bag,Bag confirm,248,60
+668,24-equipped-back-in-bag,Collection family back,52.23697,52.23694
+668,24-equipped-back-in-bag,Bag to shop,87.06158,52.23694
+668,24-equipped-back-in-bag,Bag sort,82.31277,52.23694
+668,24-equipped-back-in-bag,Recycle duplicates,91.81042,52.23694
+668,24-equipped-back-in-bag,Bag filter 0,77.56398,52.23695
+668,24-equipped-back-in-bag,Bag filter 1,77.56399,52.23695
+668,24-equipped-back-in-bag,Bag filter 2,77.56398,52.23695
+668,24-equipped-back-in-bag,Bag free clamp,131.3839,52.23695
+668,24-equipped-back-in-bag,Bag item 0,94.18483,76.61423
+668,24-equipped-back-in-bag,Bag item 1,94.18484,76.61423
+668,24-equipped-back-in-bag,Bag item 2,94.18483,76.61423
+668,24-equipped-back-in-bag,Bag item 3,94.18481,76.61423
+668,24-equipped-back-in-bag,Bag item 4,94.18483,76.61423
+668,24-equipped-back-in-bag,Bag previous page,80.72986,52.23697
+668,24-equipped-back-in-bag,Bag next page,80.72986,52.23697
+668,24-equipped-back-in-bag,Bag confirm,196.2844,52.23697
+568,24-equipped-back-in-bag,Collection family back,44.41706,44.41705
+568,24-equipped-back-in-bag,Bag to shop,74.02844,44.41705
+568,24-equipped-back-in-bag,Bag sort,69.99054,44.41705
+568,24-equipped-back-in-bag,Recycle duplicates,78.06638,44.41705
+568,24-equipped-back-in-bag,Bag filter 0,65.95261,44.41705
+568,24-equipped-back-in-bag,Bag filter 1,65.95261,44.41705
+568,24-equipped-back-in-bag,Bag filter 2,65.95261,44.41705
+568,24-equipped-back-in-bag,Bag free clamp,111.7156,44.41705
+568,24-equipped-back-in-bag,Bag item 0,80.08531,65.14502
+568,24-equipped-back-in-bag,Bag item 1,80.0853,65.14502
+568,24-equipped-back-in-bag,Bag item 2,80.0853,65.14502
+568,24-equipped-back-in-bag,Bag item 3,80.08533,65.14502
+568,24-equipped-back-in-bag,Bag item 4,80.08531,65.14503
+568,24-equipped-back-in-bag,Bag previous page,68.64455,44.41706
+568,24-equipped-back-in-bag,Bag next page,68.64453,44.41706
+568,24-equipped-back-in-bag,Bag confirm,166.9005,44.41706
+844,25-home-from-bag,Home help,90,60
+844,25-home-from-bag,Change departure weapon,344,106
+844,25-home-from-bag,Start,344,74
+844,25-home-from-bag,Open shop,110,137
+844,25-home-from-bag,Open aquarium,110,137
+844,25-home-from-bag,Open codex,110,137
+844,25-home-from-bag,Open records,110,137
+668,25-home-from-bag,Home help,71.23218,52.23694
+668,25-home-from-bag,Change departure weapon,272.2654,92.28531
+668,25-home-from-bag,Start,272.2654,64.4256
+668,25-home-from-bag,Open shop,87.06161,119.2744
+668,25-home-from-bag,Open aquarium,87.06161,119.2744
+668,25-home-from-bag,Open codex,87.06161,119.2744
+668,25-home-from-bag,Open records,87.06161,119.2744
+568,25-home-from-bag,Home help,60.56873,44.41705
+568,25-home-from-bag,Change departure weapon,231.5071,78.47015
+568,25-home-from-bag,Start,231.5071,54.78105
+568,25-home-from-bag,Open shop,74.02844,101.4189
+568,25-home-from-bag,Open aquarium,74.02844,101.4189
+568,25-home-from-bag,Open codex,74.02844,101.419
+568,25-home-from-bag,Open records,74.02844,101.419
