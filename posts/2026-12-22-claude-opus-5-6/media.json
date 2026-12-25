@@ -52,7 +52,7 @@
       "display_width": 900,
       "placement": "after:같은 정원을 맡겼을 때 달라진 결과물",
       "rights": "앤트로픽이 공개한 페이지에서 본문 설명에 필요한 화면만 인용했습니다. 저작권은 앤트로픽에 있으며 별도의 공개 라이선스는 확인하지 않았습니다.",
-      "alt": "28주 차 정원 계획표. 왼쪽 Opus 5.5는 호박밭만 작물로 채웠고, 오른쪽 Opus 5.6은 밭마다 작물을 그리고 단풍 든 나무와 온실을 더함",
+      "alt": "28주 차 정원 계획표. 왼쪽 Opus 5.5는 호박밭을 뺀 밭을 노란 무늬로 채웠고, 오른쪽 Opus 5.6은 나머지 밭도 초록 잎과 꽃으로 채우고 단풍 든 나무와 온실을 더함",
       "caption": "왼쪽이 Opus 5.5, 오른쪽이 Opus 5.6입니다. 모바일에서는 좌우로 밀어 보세요.",
       "processing": [
         "시연 영상의 28주 차 장면을 확대 캡처",
@@ -62,7 +62,7 @@
       "sha256": "87650b4b399b6114f67b9b99036001d29eca5aec5c554c6a47dd979cfe16e661",
       "status": "validated",
       "mobile_scroll_width": 760,
-      "tistory_embed": "[##_Image|kage@dhCib4/dJMcahtG5vm/AAAAAAAAAAAAAAAAAAAAAL18nqi47GjhdXFfm5-0-_8hCrc7wfj1w1hfUPNU4fi5/img.png|CDM|1.3|{\"originWidth\":1552,\"originHeight\":500,\"style\":\"alignCenter\",\"filename\":\"02-garden-compare.png\",\"alt\":\"28주 차 정원 계획표. 왼쪽 Opus 5.5는 호박밭만 작물로 채웠고, 오른쪽 Opus 5.6은 밭마다 작물을 그리고 단풍 든 나무와 온실을 더함\"}_##]"
+      "tistory_embed": "[##_Image|kage@dhCib4/dJMcahtG5vm/AAAAAAAAAAAAAAAAAAAAAL18nqi47GjhdXFfm5-0-_8hCrc7wfj1w1hfUPNU4fi5/img.png|CDM|1.3|{\"originWidth\":1552,\"originHeight\":500,\"style\":\"alignCenter\",\"filename\":\"02-garden-compare.png\",\"alt\":\"28주 차 정원 계획표. 왼쪽 Opus 5.5는 호박밭을 뺀 밭을 노란 무늬로 채웠고, 오른쪽 Opus 5.6은 나머지 밭도 초록 잎과 꽃으로 채우고 단풍 든 나무와 온실을 더함\"}_##]"
     }
   ]
 }

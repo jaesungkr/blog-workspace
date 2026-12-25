@@ -1,10 +1,15 @@
 {
-  "version": 2,
+  "version": 3,
+  "reader_review": {
+    "passage": "Medium에서도 떨어지는 수정이 있다면 두 강도의 실패 건수 차이로 보면 됩니다. Low가 5건까지 더 틀리는 동안은 Low가, 6건부터는 Medium이 저렴합니다.",
+    "basis": "두 강도의 재시도 건수 차이가 5건 이하면 Low, 6건 이상이면 Medium이 저렴 | 계산 | 확인 | 128+1.35a < 135+1.35b 이면 a-b < 5.19",
+    "finding": "공개된 시도당 비용 1.28달러와 1.35달러를 100건에 적용해 독자가 직접 셀 수 있는 두 강도의 실패 건수 차이로 바꿔 준다. 부등식을 다시 풀면 경계는 5.19건이고, 독자는 자기 코드에서 실패 건수를 세어 Low로 내릴지 정할 수 있다. 비용 고정과 한 번 재시도로 통과한다는 가정 위의 계산이며 실측 실패율이 아니다."
+  },
   "result": "pass",
-  "checked_at": "2026-12-22T15:36:32.109900Z",
-  "checked_by": "comparison_review",
-  "article_content_sha256": "3a0752f8925798d0f07b63bf1a83a4ea1c0d78645a651597cf7644ae9ace6d5e",
-  "brief_sha256": "50f91c3f0c4c314d1da98636ea31f017399d9650fcfddf505ae41337d093bc4d",
-  "evidence_sha256": "dfd4dfc73029483f1ed156441aff3b91d097c21f1f6f7227dfda3a4d1d765b5b",
-  "note": ""
+  "checked_at": "2026-12-25T04:34:23.008633Z",
+  "checked_by": "independent_article_review (별도 Claude 검토자)",
+  "article_content_sha256": "4fed9b1a226ad53ed4c37857b42d958a578f62a5ad53ec1da50a1a50bc092006",
+  "brief_sha256": "d29bc77f72866f84bc64fc703d16ade5bfa5e435c1025248fac3292e1d88d33c",
+  "evidence_sha256": "dfade58ec99ced1c82147cd29d8883ff79c31effaf148b1737af637c4c9097f3",
+  "note": "AA 수치는 12월 22~23일 기록과만 대조. 발행 승인 아님."
 }
