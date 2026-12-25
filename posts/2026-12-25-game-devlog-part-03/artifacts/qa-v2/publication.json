@@ -10,22 +10,12 @@
     "path": "assets/home-after.png",
     "sha256": "ad0ab803ff00977b7e57e0cfc8fbe9f8424175e1085e80f9b11ffb435bb8fe85"
   },
-  "revision_submitted_sha256": "135f54e259575e53b59808d85c4e7cb3f185089ff8905e09e4eb518270deeef3",
-  "approval_record_sha256": "7cd1f06c3c812eaf8cab1e5fe7d98731e1a6579e8a9521524b9ecfd67962fd12",
-  "article_content_sha256": "166fc1109a1dece7aabeea5f0992611007061e6099715cd10bfd6865e992e6c2",
+  "revision_submitted_sha256": "52ab3401ac379511b34619802df4e6c3fddeb31f3e2728de192f5b4985aedaa3",
+  "approval_record_sha256": "88d8595291aaff00e8d6fef51917330cbca87e28d23ea8fedf759861069907a1",
+  "article_content_sha256": "fe7bf4d4d5d9210fef56b3b6ea69ec5e1ffb1c09abfdec5f0db67466c892dd5c",
   "fragment_archive": "delivery/game-devlog-part-03-tistory-fragment-sanitized.txt",
   "fragment_archive_note": "Signed URL parameters removed from Git archive only. The complete HTML is preserved locally.",
   "body_media": [
-    {
-      "id": "home-before",
-      "role": "comparison",
-      "sha256": "a502c72cc2dbf8e8f06d7e5de095adb0364491e856be44228a3e99d053eec0f8"
-    },
-    {
-      "id": "home-after",
-      "role": "lead",
-      "sha256": "ad0ab803ff00977b7e57e0cfc8fbe9f8424175e1085e80f9b11ffb435bb8fe85"
-    },
     {
       "id": "references",
       "role": "comparison",
@@ -35,6 +25,16 @@
       "id": "codex-goal",
       "role": "action",
       "sha256": "a999fb93d46b447b1cea27dc5346c6beec9c8191d8899efb91a8d1dca1fc2fc4"
+    },
+    {
+      "id": "home-before",
+      "role": "comparison",
+      "sha256": "a502c72cc2dbf8e8f06d7e5de095adb0364491e856be44228a3e99d053eec0f8"
+    },
+    {
+      "id": "home-after",
+      "role": "lead",
+      "sha256": "ad0ab803ff00977b7e57e0cfc8fbe9f8424175e1085e80f9b11ffb435bb8fe85"
     },
     {
       "id": "shop-before",
@@ -47,8 +47,9 @@
       "sha256": "4f61bc6df6ab9b57b790a2ec6fac6b33ee35019be7efc3c49af4843697e3eb7d"
     }
   ],
-  "confirmation": "Tistory returned to the requested management list for post 207. The public listing showed the same article and revised opening “리틀 타이드는 지금도 개발 중입니다.”",
-  "fragment_archive_sha256": "91839c013559515c8d1c5223d716e746cb049c29baf569d96f1d6a10747bea59",
-  "revision_confirmed_at": "2026-12-26T00:05+09:00",
-  "post_publication_qa": "No separate post-publication article inspection. The list excerpt confirmed the revision after multiple pending editor responses."
+  "confirmation": "Tistory returned to Manage Posts for 207. The public list showed the revised opening and all three new section headings.",
+  "fragment_archive_sha256": "02568b0c3a998873259afc7e80b31e00370ca917b1f76a87ab7f4af5c1b44e01",
+  "revision_confirmed_at": "2026-12-26T00:19+09:00",
+  "post_publication_qa": "Publication confirmation only. PC and mobile Tistory preview checks preceded the update.",
+  "previous_revision_sha256": "135f54e259575e53b59808d85c4e7cb3f185089ff8905e09e4eb518270deeef3"
 }
