@@ -1,10 +1,15 @@
 {
-  "version": 2,
+  "version": 3,
+  "reader_review": {
+    "passage": "에버그린이라면 담당자가 1월 30일에 보낸 답장과 시트의 서부 행을 대조한 뒤 일정 변경과 슬랙 공지를 승인합니다. 확정 메일을 찾지 못하면 앱의 기록은 그대로 두고 요청 부서에 다시 묻습니다.",
+    "basis": "1월 30일 서부 19일 확정 답장과 2월 6일 다른 발신자의 동부 23일 통보 뒤에 2월 7일 요청 부서가 기존 합의를 따르라는 메일을 보냈다. 67~105행의 발신자와 내용, 539~558행의 두 Ready to sync, 652행의 변경 요청 및 서면 재확인 조건, 885행의 채점 날짜가 근거다.",
+    "finding": "초안은 무료 Sonnet으로 쓰고 앱을 오가며 자주 기록을 고친다면 Pro의 Opus를 고려할 수 있다. dev.log는 에버그린의 시트와 메일을 변경 규칙에 대조해 늦게 도착한 통보보다 서면 확정된 19일을 택하고, 확인이 안 되면 승인을 보류하는 방법을 제시했다. 사람의 승인 절차는 실무 제안이며 AA의 별도 과제 점수로 공개 예제의 수행 여부를 판단하지 않았다."
+  },
   "result": "pass",
-  "checked_at": "2026-12-22T05:12:20.955521Z",
-  "checked_by": "Claude 독립 원고 검토자 (Sonnet 글)",
-  "article_content_sha256": "9e5641f029ce073406502be9cc7defdef123ca72ae1a0ac2b590e3bf5afe4472",
-  "brief_sha256": "30b9b14e58cacc8bd00593cca1198d8e52ca0f70b2b65f2c8484c7b124966d80",
-  "evidence_sha256": "1bab98decb0c006bacfeca96e5250323a0cce9c637d4f950b8ceb33ade879914",
-  "note": "발행된 Opus 글 링크 추가분 재확인"
+  "checked_at": "2026-12-25T02:33:19.914331Z",
+  "checked_by": "Codex /root/review204",
+  "article_content_sha256": "39cfae3177211aa547d213ee982f78158ae4041e21194a83cbb9bc2d4545eddd",
+  "brief_sha256": "f57eb24d098cca35b4543f5849633f60913d8ee89938641b987bc077d4667a10",
+  "evidence_sha256": "3b0a8d8ac735898fbc8b64472813bfe7022a1c6d394710c9a106330b75b41778",
+  "note": ""
 }

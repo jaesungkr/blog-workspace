@@ -4,8 +4,8 @@
   "post_id": 204,
   "published_url": "https://dop3n.tistory.com/entry/Claude-Sonnet-56-vs-Sonnet-55-vs-Opus-56-%EB%AC%B4%EB%A3%8C-%ED%81%B4%EB%A1%9C%EB%93%9C%EB%A1%9C-%EC%B6%A9%EB%B6%84%ED%95%9C-%EC%9D%BC",
   "title": "Claude Sonnet 5.6 vs Sonnet 5.5 vs Opus 5.6, 무료 클로드로 충분한 일",
-  "published_at": "2026-12-22T14:06:00+09:00",
-  "time_precision": "minute",
+  "published_at": "2026-12-22T14:06:34+09:00",
+  "time_precision": "second",
   "live_category": "AI·개발/AI 모델·비교",
   "visibility": "public",
   "tags": [
@@ -17,15 +17,15 @@
     "클로드",
     "Claude Pro"
   ],
-  "operator": "Claude (Claude in Chrome). 보안 확인은 저자가 매번 앱 카드로 허락한 뒤 진행함",
-  "confirmation": "티스토리 글 관리 목록에서 제목, 주소, 분류, 시각을 확인했고 공개 페이지에서 이미지 2장, 그래프 막대, 상호 링크를 확인함.",
-  "approval_record_sha256": "7f3550e48caeb8fe50ca43709431c7e394dd44b8f65e00273affef809425fcae",
-  "source_pass_sha256": "29d10a01050fbcc1362a91e73a3bfad7817d30cbd2eb547e7779ca9b8f80e864",
-  "article_content_sha256": "9e5641f029ce073406502be9cc7defdef123ca72ae1a0ac2b590e3bf5afe4472",
-  "pre_publication_article_sha256": "ac5487c5dcd59f1e8dba977d3814644bb889f24e6eaba2bce71d1f2d7d8b7b07",
-  "submitted_fragment_sha256": "886e027e2b61ed94c441b65dadfe6e6b48efa0e0de1c880b444357dd4993ff23",
+  "operator": "저자가 기존 글에서 공개 발행을 완료했습니다.",
+  "confirmation": "공개 페이지 HTTP 200. 제목, 정식 URL, 최초 발행 시각, 대표 이미지 주소와 두 첨부가 같습니다. 본문과 링크를 승인본과 대조했습니다.",
+  "approval_record_sha256": "18aceea652e71ee8d5f5e57eceaa0656a68ea905a6026a92221de5056f4a8f74",
+  "source_pass_sha256": "ea9ef99a4d4b1d384b48f0fddad2580a263ea0b0fea663695d2e7a5d7b868e20",
+  "article_content_sha256": "39cfae3177211aa547d213ee982f78158ae4041e21194a83cbb9bc2d4545eddd",
+  "pre_publication_article_sha256": "e20c4233312980cee328cd213b8ab7f2b94cf1a16e6d4705dc9c8256afe02bd0",
+  "submitted_fragment_sha256": "0fd39d36d10522d0996cffa45a56815aaaea7cabe3a0135d5be658afc867a0b4",
   "fragment_archive": "delivery/claude-sonnet-5-6-tistory-fragment-sanitized.txt",
-  "fragment_archive_note": "편집기에 넣은 HTML은 발행 직전 해시까지 같음을 확인했다. Git 보관본과 media.json에서는 이미지 서명 값을 지웠다.",
+  "fragment_archive_note": "티스토리 HTML 편집기에서 재확인한 본문에서 사진 두 장의 임시 서명만 제외한 파일입니다.",
   "body_media": [
     {
       "id": "sonnet-launch",
@@ -38,22 +38,33 @@
       "sha256": "376cf69b1dd9d3a2cd22ff6c6f45a039d49888b5b40df2313dfbdb768e4b319a"
     }
   ],
-  "gates_not_completed": {
-    "items": [
-      "remote_media_v2.py record",
-      "render --require-publish-urls",
-      "final-page.json, finalize_rich_post_v2.py",
-      "최종 페이지 독립 반응형 검수"
-    ],
-    "reason": "작업 환경에서 blog.kakaocdn.net 접속이 막혀 원격 대조가 실행되지 않음.",
-    "author_decision": "2026-12-22 저자가 '생략하고 발행'을 선택함.",
-    "substitute_checks": "저자의 크롬에서 받은 이미지 2장의 SHA-256이 로컬 원본과 일치. 티스토리 미리보기 PC와 360px에서 이미지, 표, 목차, 가로 넘침 확인. 다크 모드 화면은 확인하지 않음."
-  },
-  "first_submitted_fragment_sha256": "0b00fc0ac461ba74d6e9f403bad8dac2efed2301408872a41fbfc1843ccce238",
-  "update_note": "발행 직후 Opus 글 링크만 더해 같은 주소와 발행 시각으로 다시 저장함. 수정 화면이 기본모드로 열리며 막대그래프의 빈 span을 지워서, 승인본 HTML 전체를 HTML 모드에 다시 넣고 해시를 확인한 뒤 저장함.",
   "representative_image": {
     "path": "assets/01-sonnet-5-6.png",
     "sha256": "10931fc27b6f2999626186e95ad26de21fb15408d255ea5850e84b6db8f5d4ba",
     "note": "첫 발행 때 대표이미지가 비어 목록에 썸네일이 나오지 않음. 저자가 알려 준 뒤 발행 창에서 등록하고 같은 본문, 주소, 발행 시각으로 다시 저장함. 글 목록의 썸네일과 og:image를 확인함."
+  },
+  "modified_at": "2026-12-25T12:26:28+09:00",
+  "fragment_archive_sha256": "d8a8da9ae4cb4ce2345b0c85c657f7f2b1d26e5864e1f3ab718eadf7a17b5199",
+  "revision_checks": {
+    "tables": 5,
+    "images": 2,
+    "graph_bars": [
+      "46.6%",
+      "15%",
+      "56%",
+      "52%",
+      "42.2%",
+      "56%"
+    ],
+    "toc": 6,
+    "links_excluding_toc": 29,
+    "existing_links_preserved": true,
+    "normalized_text_match": true,
+    "remote_media_sha256": "564d6f059489f021746dc2e6b31ca6aa66103fea5fea8a4dd766105373bfd489",
+    "final_page_sha256": "d3869a968fb194eb15f79af375bcdf609e3b4be4c9930a6f905bd71f71e25bb0",
+    "editor_widths": [
+      1590,
+      360
+    ]
   }
 }
