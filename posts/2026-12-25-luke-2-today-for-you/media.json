@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "lead_id": "manger-light-hero",
+  "items": [
+    {
+      "id": "manger-light-hero",
+      "kind": "image",
+      "origin": "generated",
+      "role": "lead",
+      "claim_ids": [],
+      "actor": "GPT 이미지 생성 (저자가 별도로 생성)",
+      "source_url": "",
+      "raw_path": "assets/manger-light-hero.png",
+      "publish_path": "assets/manger-light-hero.png",
+      "rights": "이 글을 위해 저자가 GPT로 생성한 이미지",
+      "alt": "아이보리 종이 위에 가는 연필 선으로 그린 언덕과 구유, 구유 위의 작은 노란 빛과 오른쪽 언덕의 목자 지팡이 두 개",
+      "caption": "구유 위의 작은 빛과 언덕의 목자 지팡이.",
+      "placement": "representative-only",
+      "processing": [],
+      "redactions": [],
+      "width": 1672,
+      "height": 941,
+      "sha256": "e982340cf20f7eef8085246e9b73e6bdfc502474fa53743a6619abfa506f724a",
+      "status": "captured"
+    }
+  ]
+}

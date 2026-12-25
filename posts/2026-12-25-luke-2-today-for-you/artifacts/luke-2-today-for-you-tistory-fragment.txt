@@ -1,0 +1,483 @@
+<style>
+.devlog-rich,
+.devlog-rich * {
+  box-sizing: border-box;
+}
+
+/* v2: source-frozen article surface validated by one final light/dark gate. */
+.devlog-rich {
+  --rich-canvas: 980px;
+  --rich-reading: 760px;
+  --rich-surface: #ffffff;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #1d1d1f;
+  --rich-body: #333333;
+  --rich-muted: #636366;
+  --rich-link: #0066cc;
+  --rich-border: #e0e0e0;
+  --rich-alt: #f5f5f7;
+  --rich-code-bg: #f0f0f0;
+  --rich-code-text: #333333;
+  --rich-pre-bg: #f6f6f6;
+  width: min(100%, var(--rich-canvas));
+  margin: 0 auto;
+  background: var(--rich-surface);
+  color: var(--rich-text);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+  line-height: 1.47;
+}
+
+/* hELLO 스킨의 다크모드(html.dark) 대응 */
+.dark .devlog-rich {
+  --rich-surface: #1e1f21;
+  --rich-image-surface: #f5f5f7;
+  --rich-text: #f5f5f7;
+  --rich-body: #d1d1d6;
+  --rich-muted: #a1a1aa;
+  --rich-link: #66b3ff;
+  --rich-border: #3a3a3c;
+  --rich-alt: #2a2b2e;
+  --rich-code-bg: #333438;
+  --rich-code-text: #f5f5f7;
+  --rich-pre-bg: #252629;
+}
+
+.devlog-rich a {
+  color: var(--rich-link);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.devlog-rich a:hover {
+  text-decoration: underline;
+}
+
+/* Native benchmark figures retain readable labels in both publication themes. */
+.devlog-rich__benchmark {
+  width: min(100%, var(--rich-reading));
+  margin: 32px auto;
+  padding: 24px 20px;
+  border: 1px solid var(--rich-border);
+  border-radius: 14px;
+  background: var(--rich-surface);
+  color: var(--rich-body);
+}
+.devlog-rich__benchmark-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--rich-text);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.devlog-rich__benchmark-axis,
+.devlog-rich__benchmark-cost {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--rich-muted);
+}
+.devlog-rich__benchmark-group { margin: 24px 0; }
+.devlog-rich__benchmark-group-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.devlog-rich__benchmark-row { margin: 0 0 16px; }
+.devlog-rich__benchmark-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.devlog-rich__benchmark-label strong { flex-shrink: 0; }
+.devlog-rich__benchmark-track {
+  height: 12px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--rich-border);
+}
+.devlog-rich__benchmark-track > span { display: block; height: 100%; }
+.devlog-rich__benchmark-track .is-sol { background: #c18a20; }
+.devlog-rich__benchmark-track .is-opus { background: #426be0; }
+.devlog-rich__benchmark-track .is-astra { background: #9365cf; }
+.devlog-rich__benchmark-track .is-neutral { background: #85858e; }
+.devlog-rich__benchmark > .devlog-rich__caption { margin-bottom: 0; }
+
+.devlog-rich__section {
+  padding: 56px 32px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__section.is-alt {
+  background: var(--rich-alt);
+}
+
+.devlog-rich__section.is-intro {
+  padding-top: 72px;
+  padding-bottom: 48px;
+}
+
+.devlog-rich__section.is-toc {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.devlog-rich__section > p,
+.devlog-rich__section > h2,
+.devlog-rich__section > h3,
+.devlog-rich__section > h4,
+.devlog-rich__section > ul,
+.devlog-rich__section > ol,
+.devlog-rich__section > blockquote,
+.devlog-rich__section > .rich-table-wrap,
+.devlog-rich__toc {
+  width: min(100%, var(--rich-reading));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Markdown conversion puts a margin directly on <pre>. Override only code
+   blocks so their left and right edges follow the reading column in Tistory. */
+.devlog-rich__section > pre {
+  width: min(100%, var(--rich-reading)) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.devlog-rich__section > h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--rich-text);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  word-break: keep-all;
+  scroll-margin-top: 24px;
+}
+
+.devlog-rich__section > h3,
+.devlog-rich__section > h4 {
+  color: var(--rich-text);
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.devlog-rich__section > p {
+  margin-top: 0;
+  margin-bottom: 1.15em;
+  color: var(--rich-body);
+  font-size: 17px;
+  letter-spacing: -0.018em;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.devlog-rich__section > ul,
+.devlog-rich__section > ol {
+  color: var(--rich-body);
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+/* Tistory skins often reset list markers globally. Restore them inside the
+   rich fragment so Markdown bullets remain visible after HTML paste. */
+.devlog-rich__section > ul {
+  list-style: disc outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ol,
+.devlog-rich__toc ol {
+  list-style: decimal outside !important;
+  padding-left: 1.45em !important;
+}
+
+.devlog-rich__section > ul > li,
+.devlog-rich__section > ol > li,
+.devlog-rich__toc li {
+  display: list-item !important;
+}
+
+.devlog-rich__section > ul > li + li,
+.devlog-rich__section > ol > li + li {
+  margin-top: 0.4em !important;
+}
+
+.devlog-rich__section > ul + p,
+.devlog-rich__section > ol + p {
+  margin-top: 1.15em !important;
+}
+
+.devlog-rich :not(pre) > code {
+  background: var(--rich-code-bg);
+  color: var(--rich-code-text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Markdown blockquotes are neutral quote/input boxes. No prompt labels are added. */
+.devlog-rich .devlog-rich__section > blockquote {
+  box-sizing: border-box !important;
+  width: min(100%, var(--rich-reading)) !important;
+  max-width: 100% !important;
+  margin: 24px auto !important;
+  padding: 18px 20px !important;
+  border: 1px solid var(--rich-border) !important;
+  border-left: 3px solid var(--rich-link) !important;
+  border-radius: 12px !important;
+  background: var(--rich-pre-bg) !important;
+  color: var(--rich-body) !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 735px) {
+  .devlog-rich .devlog-rich__section > blockquote {
+    padding: 16px !important;
+  }
+}
+
+.devlog-rich__toc {
+  padding: 24px 26px;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-surface);
+}
+
+.devlog-rich__toc-title {
+  margin: 0 0 12px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.devlog-rich__toc ol {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.devlog-rich__figure {
+  width: min(100%, var(--rich-media-width, 916px));
+  margin: 36px auto;
+}
+
+.devlog-rich__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: clip;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__media-scroll {
+  width: 100%;
+}
+.devlog-rich__native-image.devlog-rich__image {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.devlog-rich__native-image figure.imageblock {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  transform: none !important;
+}
+.devlog-rich__native-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rich-border);
+  border-radius: 18px;
+  background: var(--rich-image-surface);
+}
+
+.devlog-rich__poster {
+  display: none;
+}
+
+.devlog-rich__caption {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  color: var(--rich-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.devlog-rich__credit {
+  white-space: normal;
+}
+
+.devlog-rich .rich-table-wrap {
+  margin-top: 28px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.devlog-rich .rich-table-wrap table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: var(--rich-body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.devlog-rich .rich-table-wrap th,
+.devlog-rich .rich-table-wrap td {
+  padding: 11px 13px;
+  border: 1px solid var(--rich-border);
+  text-align: left;
+  vertical-align: top;
+  word-break: keep-all;
+}
+
+.devlog-rich .rich-table-wrap th {
+  background: var(--rich-alt);
+  color: var(--rich-text);
+  font-weight: 700;
+}
+
+.devlog-rich pre {
+  max-width: var(--rich-reading);
+  overflow-x: auto;
+  background: var(--rich-pre-bg);
+  color: var(--rich-body);
+}
+
+/* Tistory/Markdown inline styles must not pin the article to light colors. */
+.dark .devlog-rich a[style] {
+  color: var(--rich-link) !important;
+}
+
+.dark .devlog-rich :not(pre) > code[style] {
+  background: var(--rich-code-bg) !important;
+  color: var(--rich-code-text) !important;
+}
+
+.dark .devlog-rich pre[style] {
+  background: var(--rich-pre-bg) !important;
+  border-color: var(--rich-border) !important;
+  color: var(--rich-body) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .devlog-rich__motion {
+    display: none;
+  }
+
+  .devlog-rich__poster {
+    display: block;
+  }
+}
+
+@media (max-width: 735px) {
+  .devlog-rich {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .devlog-rich__section,
+  .devlog-rich__section.is-intro {
+    padding: 48px 20px;
+  }
+
+  .devlog-rich__section.is-toc {
+    padding: 28px 20px 40px;
+  }
+
+  .devlog-rich__section > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .devlog-rich__toc {
+    padding: 20px;
+  }
+
+  .devlog-rich__figure {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__media-scroll {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .devlog-rich__figure--scroll-mobile .devlog-rich__image {
+    width: var(--rich-mobile-scroll-width, 720px);
+    max-width: none;
+  }
+}
+
+</style>
+<article class="devlog-rich">
+<section class="devlog-rich__section is-intro">
+<p>안녕하세요. dev.log입니다.</p>
+<p>2026년 12월 20일 성탄 주일, 서울드림교회 넥스트드림 오후 3시 예배에서 김한나 목사님은 <a href="https://www.youtube.com/watch?v=TONAAeCbN7A&amp;t=1972s" style="color:#1a73e8;text-decoration:none;" target="_blank">‘오늘 너희를 위하여’</a>라는 제목으로 설교하시며, 아기 예수님을 만나고 돌아가던 목자들이 왜 그렇게 기뻐했는지 들려주셨습니다.</p>
+</section>
+<section class="devlog-rich__section is-toc">
+<nav class="devlog-rich__toc" aria-label="글 목차"><p class="devlog-rich__toc-title">목차</p><ol>
+<li><a href="#본문-요약-누가복음-2820">본문 요약 | 누가복음 2:8–20</a></li>
+<li><a href="#설교-요약-김한나-목사님">설교 요약 - 김한나 목사님</a></li>
+<li><a href="#thoughts">Thoughts</a></li>
+</ol></nav></section>
+<section class="devlog-rich__section" aria-labelledby="본문-요약-누가복음-2820">
+<h2 id="본문-요약-누가복음-2820">본문 요약 | 누가복음 2:8–20</h2>
+<p>10절에서 천사는 모든 백성이 기뻐할 소식을 전한다고 말합니다. 그런데 이어지는 11절에서는 그 소식을 듣고 있는 목자들을 향해 ‘너희를 위하여’라고 말합니다.</p>
+<p><strong>8–10절</strong> 밤에 들에서 양을 지키던 목자들 앞에 주님의 천사가 나타났습니다. 주님의 영광이 사방을 비추자 목자들은 몹시 두려워했습니다. 천사는 두려워하지 말라며 기쁜 소식을 전했습니다.</p>
+<blockquote>11 오늘 다윗의 마을에 너희를 위하여 구세주께서 태어나셨다. 그는 곧 그리스도 주님이시다.<br><br><a href="https://www.youtube.com/watch?v=TONAAeCbN7A&amp;t=1856s" style="color:#1a73e8;text-decoration:none;" target="_blank">누가복음 2장 11절 (쉬운성경·예배 영상 봉독)</a></blockquote>
+<p><strong>12–14절</strong> 천사는 아기를 어떻게 알아볼 수 있는지도 알려 주었습니다. 포대기에 싸여 구유에 누워 있는 아기를 찾으면 된다고 했습니다. 그때 하늘 군대가 나타나 천사와 함께 하나님을 찬양했습니다. 높은 곳에서는 하나님께 영광을, 땅에서는 하나님이 기뻐하시는 사람들에게 평화를 노래했습니다.</p>
+<p><strong>15–17절</strong> 천사들이 하늘로 떠나자 목자들은 주님께서 알려 주신 일을 직접 보려고 서둘러 베들레헴으로 갔습니다. 그곳에서 마리아와 요셉, 그리고 구유에 누인 아기를 만났습니다. 아기를 본 목자들은 천사에게 들은 이야기를 전했습니다.</p>
+<p><strong>18–20절</strong> 그 이야기를 들은 사람들은 모두 놀랐고, 마리아는 그 말을 마음에 간직했습니다. 목자들이 보고 들은 것은 모두 천사들이 일러 준 그대로였습니다. 그들은 하나님께 영광을 돌리고 찬양하며 돌아갔습니다.</p>
+</section>
+<section class="devlog-rich__section is-alt" aria-labelledby="설교-요약-김한나-목사님">
+<h2 id="설교-요약-김한나-목사님">설교 요약 - 김한나 목사님</h2>
+<p>목사님은 11절에서 아기를 부르는 세 가지 호칭에 표시해 보라고 하셨습니다. 우리를 구원하시는 구세주, 기름 부음을 받은 메시아이신 그리스도, 우리를 다스리시는 주님입니다.</p>
+<p><strong>1. 구유에 누인 구세주</strong></p>
+<p>이런 호칭으로 불리는 분이 태어나셨다고 하면 왕궁이나 성전부터 떠올릴지도 모릅니다. 그런데 천사가 알려 준 곳은 짐승의 먹이를 담아 두는 구유였습니다. 목사님은 그곳에 누운 아기를 보고 나를 구원하실 분이라고 믿을 수 있겠느냐고 물으셨습니다.</p>
+<p>이어서 목사님은 마태복음 1장에 나오는 예수님의 족보를 짚으셨습니다. 누가 누구를 낳았다는 말이 이어지다가 16절에 이르면 표현이 달라집니다. 요셉을 마리아의 남편으로 소개한 뒤, 마리아에게서 예수님이 나셨다고 기록합니다. 그 이유는 18절에 나옵니다. 마리아가 성령으로 예수님을 잉태했기 때문입니다.</p>
+<p>하나님께서 사람의 몸을 입고 오셨다는 건 어떤 일일까요? 목사님은 빈센트 반 고흐의 〈별이 빛나는 밤〉을 보여 주셨습니다. 이 그림을 볼 때면 마을 한가운데 불 꺼진 교회에 들어가 등불을 켜 주고 싶으셨다고 합니다.</p>
+<p>고흐라면 붓을 들어 교회 창문에 빛을 그려 넣을 수 있었을 겁니다. 목사님은 여기서 한 가지 상상을 더 하셨습니다. 고흐가 자신이 그린 마을의 길을 걸어 교회 안으로 들어가 직접 등불을 켠다면 어떨까요?</p>
+<p>목사님은 성탄절에 그 상상보다 더 놀라운 일이 일어났다고 하셨습니다. 세상을 지으신 하나님께서 친히 사람이 되어 그 세상 안으로 들어오셨습니다.</p>
+<p><strong>2. 누군가 내 빚을 다 갚아 주었다면</strong></p>
+<p>하나님께서는 왜 굳이 사람이 되어 오셨을까요? 목사님은 마태복음 1장 21절에서 천사가 요셉에게 아기의 이름을 예수라고 지으라고 한 이유를 짚으셨습니다. 자기 백성을 죄에서 구원하실 분이기 때문입니다.</p>
+<p>사람이 지은 죄는 사람이 감당해야 하는데, 정작 사람에게는 그럴 능력이 없습니다. 목사님은 그래서 하나님이신 예수님께서 사람으로 오셨다고 설명하셨습니다. 마리아의 품에 안겨 있던 그 아기가 훗날 우리 죄를 지고 십자가에서 죽으시고 사흘 만에 부활하셨습니다.</p>
+<p>이 복음이 왜 기쁜 소식인지 이야기하시면서 목사님은 가정 형편이 어려웠던 때를 떠올리셨습니다. 그때 주변 분들이 빚을 어떻게 갚으면 좋을지 여러 가지 조언을 해 주셨다고 합니다. 그런데 누군가 찾아와 그 빚을 이미 다 갚아 주었다고 말한다면 어떨까요?</p>
+<p>아무리 좋은 조언을 들어도 갚아야 할 빚은 그대로 남습니다. 누군가 대신 갚아 주었다는 소식은 다릅니다. 더는 갚을 빚이 없으니 기쁘고, 한편으로는 궁금해집니다. 그 사람은 왜 나를 위해 그렇게까지 해 주었을까요?</p>
+<p>목사님은 천사가 목자들에게 전한 복음도 이와 같다고 하셨습니다. 천사는 목자들에게 음식을 준비하거나 청소를 하라고 시키지 않았습니다. 그들을 위해 구세주께서 이미 태어나셨다고 알려 주었습니다. 목사님은 11절을 다시 읽으며 예수님께서 오늘 이 말씀을 듣는 한 사람 한 사람을 위해 오셨다고 하셨습니다.</p>
+<p><strong>3. 다시 양을 치러 가는 길에 부른 찬양</strong></p>
+<p>목사님은 20절을 다시 읽으며 목자들이 돌아간 곳이 양을 치던 그 들판이었다고 말씀하셨습니다. 일터도 형편도 그대로였지만, 자신들을 위해 예수님이 태어나셨다는 소식이 기뻐서 돌아가는 길에 찬양이 터져 나왔다고 하셨습니다.</p>
+<p>해마다 성탄절에 같은 소식을 듣는 우리도 목자들처럼 기뻐하고 있을까요? 목사님은 이 질문을 던지고는 평소 좋아하시는 빵 이야기를 꺼내셨습니다. 좋아하는 빵이 몇 시에 나오는지, 무엇과 함께 먹으면 더 맛있는지까지 알고 계신다고 합니다.</p>
+<p>무언가를 좋아하면 자꾸 궁금해지고, 알아 갈수록 기쁨도 커집니다. 목사님은 성탄을 맞은 청년들에게 예수님에 관해서는 얼마나 더 알고 싶은지 물으셨습니다.</p>
+<p>넥스트드림도 올 한 해 여러 사역을 했습니다. 목사님은 한 해를 마무리하며 각자 예수님을 얼마나 사랑했는지, 더 알기 위해 얼마나 애썼는지, 예수님으로 인해 얼마나 기뻐했는지 돌아보자고 하셨습니다.</p>
+<p>설교를 마칠 무렵 목사님은 고흐의 그림을 다시 보여 주셨습니다. 온 세상이 예수님의 탄생을 기뻐하는데, 정작 그 소식을 들은 우리의 마음은 그림 속 불 꺼진 교회처럼 어둡고 무뎌져 있지는 않은지 물으셨습니다.</p>
+<p>그리고 한 해 동안 기도한 일이 하나도 이루어지지 않았다고 느낄 때에도, 목자들처럼 예수님이 오신 기쁨으로 찬양할 수 있기를 바라셨습니다.</p>
+</section>
+<section class="devlog-rich__section" aria-labelledby="thoughts">
+<h2 id="thoughts">Thoughts</h2>
+<p>구유에 누인 구세주 이야기를 들으며 예전에도 했던 생각이 다시 떠올랐습니다.</p>
+<p>만약 누군가 사이비 종교를 만들듯이 사람들을 설득하려고 성경 이야기를 꾸며 냈다면, 굳이 신을 마구간에서 태어나게 했을까요? 드라마나 영화였다면 갓 태어난 구세주를 짐승의 먹이통에 눕혀 놓았을까요?</p>
+<p>저는 성경에 나오는 이런 의외의 장면들 때문에 오히려 그 기록에 더 믿음이 갑니다. 이번에도 성경은 누군가 미리 짜 놓은 각본이라기보다, 실제로 일어난 일을 있는 그대로 남기려고 쓴 책이라는 생각이 들었습니다.</p>
+<p>12월 25일 크리스마스는 예수님의 탄생을 기념하는 날입니다. 그런데 솔직히 저도 크리스마스 하면 산타가 먼저 떠오르는 것 같습니다. 그런 제 모습을 돌아보니 반성하게 됩니다.</p>
+<p>물론 성탄의 의미가 제게 전혀 와닿지 않는다는 뜻은 아닙니다. 다만 크리스마스가 예수님의 탄생을 조금 더 직접적으로, 또 진심으로 느낄 수 있는 날이었으면 좋겠습니다.</p>
+</section>
+</article>

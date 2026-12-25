@@ -1,0 +1,31 @@
+{
+  "status": "published",
+  "post_id": null,
+  "url": "https://dop3n.tistory.com/entry/%EB%88%84%EA%B0%80%EB%B3%B5%EC%9D%8C-28%E2%80%9320-%EC%98%A4%EB%8A%98-%EB%84%88%ED%9D%AC%EB%A5%BC-%EC%9C%84%ED%95%98%EC%97%AC",
+  "title": "누가복음 2:8–20, 오늘 너희를 위하여",
+  "visibility": "public",
+  "published_at": null,
+  "publication_reported_on": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "published_with": "저자가 티스토리에서 직접 게시",
+  "prepared_fragment_path": "artifacts/luke-2-today-for-you-tistory-fragment.txt",
+  "prepared_fragment_sha256": "fc791750b52696427abbc01413c04346b319c73add65c1e4231933b5188747fe",
+  "representative_image": {
+    "path": "assets/manger-light-hero.png",
+    "sha256": "e982340cf20f7eef8085246e9b73e6bdfc502474fa53743a6619abfa506f724a",
+    "placement": "representative-only (저자가 직접 지정)"
+  },
+  "post_publication_qa": "omitted by standing author preference; author handles live-page checks",
+  "notes": [
+    "공개 발행 사실과 URL은 저자가 알려 준 내용입니다. 게시 화면과 공개 페이지는 열어 보지 않았습니다.",
+    "정확한 게시 시각, 글 ID, 실제 입력된 HTML이 준비한 fragment와 같은지는 확인하지 않았습니다.",
+    "독립 원고 검토(source-pass), 대표 이미지 독립 검수, 최종 화면 검수(final-page)는 하지 않았습니다."
+  ],
+  "search_console": {
+    "indexing_request": "requested",
+    "displayed_message": "Indexing requested",
+    "reported_on": "2026-12-25",
+    "indexed": null,
+    "note": "저자가 알려 준 요청 접수 상태입니다. 색인 완료는 확인되지 않았습니다."
+  }
+}

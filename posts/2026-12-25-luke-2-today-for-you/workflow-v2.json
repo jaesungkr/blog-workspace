@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "profile": "standard-rich",
+  "scope": "complete",
+  "primary_reader": "12월 20일 넥스트드림 예배에서 들은 성탄 설교를 누가복음 본문과 함께 다시 읽으려는 분",
+  "direct_capture": false,
+  "gif": false,
+  "generated_lead": true,
+  "infographic": false,
+  "complex_layout": false,
+  "high_risk_remote_media": false,
+  "include_390": false,
+  "include_768": false,
+  "second_remote_fetch": false,
+  "decision_note": "말씀 묵상 한 편입니다. 본문과 설교의 관계는 절 번호와 설교 요약으로 확인할 수 있어 본문 그림과 도표를 넣지 않습니다. 대표 이미지는 저자가 GPT로 생성해 티스토리에 직접 지정했습니다. 게시도 저자가 직접 했으므로 에이전트 브라우저를 뜻하는 publication_mode는 비워 둡니다.",
+  "publication_mode": null
+}
