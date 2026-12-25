@@ -10,9 +10,9 @@
     "path": "assets/home-after.png",
     "sha256": "ad0ab803ff00977b7e57e0cfc8fbe9f8424175e1085e80f9b11ffb435bb8fe85"
   },
-  "revision_submitted_sha256": "52ab3401ac379511b34619802df4e6c3fddeb31f3e2728de192f5b4985aedaa3",
-  "approval_record_sha256": "88d8595291aaff00e8d6fef51917330cbca87e28d23ea8fedf759861069907a1",
-  "article_content_sha256": "fe7bf4d4d5d9210fef56b3b6ea69ec5e1ffb1c09abfdec5f0db67466c892dd5c",
+  "revision_submitted_sha256": "1b60ed894ca8b63595ee6cdbd3e297d26c1542d3585f2eddaea527243f981d9e",
+  "approval_record_sha256": "2514a55ab16bf3a309ecb6e24f6ab16f7ac64fd6eca6aab60c67231f702ff1c4",
+  "article_content_sha256": "82b3082bf1fc093d3a213422d7b0ac8441d14388813b6d21c39656d47afcb07e",
   "fragment_archive": "delivery/game-devlog-part-03-tistory-fragment-sanitized.txt",
   "fragment_archive_note": "Signed URL parameters removed from Git archive only. The complete HTML is preserved locally.",
   "body_media": [
@@ -47,9 +47,9 @@
       "sha256": "4f61bc6df6ab9b57b790a2ec6fac6b33ee35019be7efc3c49af4843697e3eb7d"
     }
   ],
-  "confirmation": "Tistory returned to Manage Posts for 207. The public list showed the revised opening and all three new section headings.",
-  "fragment_archive_sha256": "02568b0c3a998873259afc7e80b31e00370ca917b1f76a87ab7f4af5c1b44e01",
-  "revision_confirmed_at": "2026-12-26T00:19+09:00",
+  "confirmation": "The public article for 207 showed the revised opening and the level 4 result immediately before the reference list.",
+  "fragment_archive_sha256": "8bb7dcf1a15cdbcb68f004d53a177aaa9ae2bd16bae4eca15e138eeb4723f6c5",
+  "revision_confirmed_at": "2026-12-26T00:41+09:00",
   "post_publication_qa": "Publication confirmation only. PC and mobile Tistory preview checks preceded the update.",
-  "previous_revision_sha256": "135f54e259575e53b59808d85c4e7cb3f185089ff8905e09e4eb518270deeef3"
+  "previous_revision_sha256": "52ab3401ac379511b34619802df4e6c3fddeb31f3e2728de192f5b4985aedaa3"
 }
