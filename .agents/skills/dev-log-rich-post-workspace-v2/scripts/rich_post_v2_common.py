@@ -137,6 +137,35 @@ def outside_fenced_text(text: str) -> str:
     )
 
 
+# Narrow, high-confidence signals. The reviewer still checks meaning and scope.
+_AFTERTHOUGHT = re.compile(
+    r"(?:아직(?:까지)?(?:은)?\s*(?:직접\s*)?(?:확인|검증|시험|테스트|점검)"
+    r"(?:을|를)?\s*(?:하(?:지|진)\s*(?:못했|않았)|못\s*했|해\s*보지\s*못했)"
+    r"|(?:실기기|실제\s*기기|실사용|실제\s*환경)(?:에서(?:는|의)?|로는)?\s*(?:직접\s*)?"
+    r"(?:확인|검증|시험|테스트)(?:을|를)?\s*(?:하지\s*(?:못했|않았)|못\s*했)"
+    r"|(?:확인|테스트|시험|검증|점검)(?:은|는|이|가|을|를)?\s*(?:아직\s*)?"
+    r"(?:(?:다음|추후|향후)\s*과제로\s*남(?:겨\s*(?:두었|뒀)|았)|남아\s*있)"
+    r"|여전히\s+[^.!?。\n]{0,64}(?:번갈아|따로|일일이)[^.!?。\n]{0,48}해야\s*합)"
+    r"(?:습니다|니다|어요|아요|다)(?=[.!?。…]|$)"
+)
+
+
+def check_editorial_endings(text: str, source: str, errors: list[str]) -> None:
+    """Review public prose throughout, including paragraphs before reference lists."""
+    prose = outside_fenced_text(text)
+    for line_no, line in enumerate(prose.splitlines(), 1):
+        if line.lstrip().startswith(">"):
+            continue
+        line = re.sub(r"`+[^`]*`+|“[^”]*”|「[^」]*」|\"[^\"]*\"", " ", line)
+        line = re.sub(r"\]\([^)]*\)", "]", line).replace("**", "").strip()
+        match = _AFTERTHOUGHT.search(line)
+        if match:
+            errors.append(
+                f"{source}:{line_no}: 부정적 부연 검토 {match.group()!r}. "
+                "검수용 뒷말을 삭제하고 판단에 필요한 조건은 관련 주장에 명시하세요."
+            )
+
+
 def is_https_url(value: str) -> bool:
     try:
         parsed = urlparse(value)
@@ -2244,6 +2273,7 @@ def validate_bundle(
             body = ""
 
     publication_body = outside_fenced_text(body)
+    check_editorial_endings(body, "article.md body", errors)
     if meta.get("format") != "rich-post-v2":
         errors.append("article.md frontmatter must contain `format: rich-post-v2`")
     slug = meta.get("slug")
@@ -2357,6 +2387,8 @@ def validate_bundle(
         else:
             items_by_id[item_id] = raw_item
 
+        if isinstance(raw_item.get("caption"), str):
+            check_editorial_endings(raw_item["caption"], f"{item_id} caption", errors)
         kind = _required_string(raw_item, "kind", item_id, errors)
         origin = _required_string(raw_item, "origin", item_id, errors)
         role = _required_string(raw_item, "role", item_id, errors)

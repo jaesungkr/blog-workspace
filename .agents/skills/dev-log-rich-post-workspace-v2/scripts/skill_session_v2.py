@@ -12,7 +12,9 @@ import os
 import sys
 from pathlib import Path
 
-from rich_post_v2_common import REPO_ROOT, SKILL_DIR, atomic_write_json
+from rich_post_v2_common import (
+    REPO_ROOT, SKILL_DIR, atomic_write_json, check_editorial_endings, split_frontmatter,
+)
 
 SKILLS = Path(".agents/skills")
 V2 = SKILL_DIR.relative_to(REPO_ROOT)
@@ -181,7 +183,13 @@ def main():
             return 0
     try:
         if args.command == "handoff":
-            sys.stdout.buffer.write((args.post / "article.md").read_bytes())
+            article = (args.post / "article.md").read_bytes()
+            _, body = split_frontmatter(article.decode("utf-8"))
+            check_editorial_endings(body, "article.md body", errors)
+            if errors:
+                print("\n".join(errors), file=sys.stderr)
+                return 1
+            sys.stdout.buffer.write(article)
         else:
             read_source(args.post.resolve(), args.document)
     except (OSError, ValueError) as exc:

@@ -23,6 +23,7 @@ sys.path.insert(0, str(SCRIPTS))
 from render_rich_post_v2 import render_outputs
 from rich_post_v2_common import (
     CAPTURE_VIEWPORTS,
+    check_editorial_endings,
     merge_browser_capture_viewports,
     validate_bundle,
     validate_source_pass,
@@ -642,6 +643,44 @@ summary: "v2 게이트를 검증합니다."
                 read = self.session_cli("skill_session_v2.py", "read", self.post, name)
                 self.assertEqual((ROOT / name).read_text(), read.stdout)
         self.assertEqual([], session.check_session(self.post, "handoff"))
+
+    def test_no_defensive_postscript_at_handoff_freeze_or_render(self):
+        self.article_session("handoff")
+        with (self.post / "article.md").open("a", encoding="utf-8") as out:
+            out.write("\n실제로 iPhone을 가로로 쥐었을 때 엄지로 상점 버튼을 누르기 편한지는 "
+                      "아직 확인하지 못했습니다.\n\n### 참고 자료\n\n- [자료](https://example.org)\n")
+        for command in [
+            ("skill_session_v2.py", "handoff", self.post),
+            ("record_source_pass_v2.py", self.post, "--by", "reader", *REVIEW_ARGS),
+        ]:
+            result = self.session_cli(*command)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("부정적 부연", result.stderr)
+        self.assertFalse((self.post / "artifacts/qa-v2/source-pass.json").exists())
+        self.assertTrue(any("부정적 부연" in e for e in validate_bundle(self.post)["errors"]))
+
+    def test_postscript_in_caption_and_prose(self):
+        path = self.post / "media.json"
+        data = json.loads(path.read_text())
+        data["items"][0]["caption"] = "실기기에서의 확인은 다음 과제로 남겨 뒀습니다."
+        path.write_text(json.dumps(data))
+        self.assertTrue(any("caption" in e and "부정적 부연" in e
+                            for e in validate_bundle(self.post)["errors"]))
+        for phrase in ("아직 검증하지 않았습니다.", "실기기에서는 확인하지 못했습니다.",
+                       "검증은 아직 남아 있습니다.", "여전히 둘을 번갈아 눌러 가며 사거리를 확인해야 합니다."):
+            errors = []
+            check_editorial_endings("본문입니다. " + phrase + "\n\n### 다음 절", "body", errors)
+            self.assertTrue(errors, phrase)
+
+    def test_preserve_failure_safety_scope_and_examples(self):
+        errors = []
+        check_editorial_endings(
+            "수정 전 사진 자리에 물음표가 떴습니다. 그래서 경로를 고쳤습니다.\n"
+            "Mac 개발 빌드에서 확인했습니다. 전원을 끄기 전에는 덮개를 열지 마세요.\n"
+            "아직 개발 중입니다. “아직 확인하지 못했습니다.”라는 문장을 삭제합니다.\n"
+            "> 아직 확인하지 못했습니다.\n`아직 검증하지 않았습니다.`\n"
+            "~~~text\n실기기에서는 확인하지 못했습니다.\n~~~", "body", errors)
+        self.assertEqual([], errors)
 
     def test_freeze_requires_review_and_rechecks_excerpts(self):
         self.article_session("handoff")

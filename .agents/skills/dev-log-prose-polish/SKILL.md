@@ -54,6 +54,8 @@ the request explicitly includes revising the published source, preserve
 `published_url`, record that the live page may now differ, and route the edited
 bundle through the orchestrator's validation and delivery gates.
 
+- **필수** 문단, 절, 캡션과 글 전체에서 답을 전달한 뒤에 미검증 사항이나 불편, 아쉬움, 예외, 추후 과제를 뒷말로 붙이지 않는다. 참고 자료 직전 두 문단은 따로 다시 읽는다. 한 곳이라도 발견하면 수정한다. 검수 기록은 내부에 남기고, 판단과 안전에 필요한 조건은 관련 주장 안에 명시한다. 글의 주제인 실패나 부정적인 결과는 정확히 전달한다.
+
 ## Find the post's own shape
 
 Write one private spine sentence:
@@ -63,9 +65,9 @@ Write one private spine sentence:
 Choose the structure that follows the material:
 
 - case or retrospective: trigger -> constraint -> first choice -> collision or
-  failure -> revision -> observed result -> remaining risk;
+  failure -> revision -> observed result;
 - explanation or argument: common belief -> counterexample -> principle ->
-  concrete case -> applicable range and limit;
+  concrete case with its applicable range -> supported answer;
 - tutorial: destination and prerequisite -> shortest path -> checkpoints and
   likely failures -> alternatives;
 - reflection: scene -> change in thought -> grounded episode -> present

@@ -9,6 +9,15 @@ Produce a reader-first article and publish it through the runtime browser (the C
 after the author approves that article and asks to publish. Keep the original
 rich-post skill and its artifacts untouched.
 
+## Mandatory rule for every draft, revision and publication
+
+**결론 뒤에 부정적인 부연을 붙이지 않는다. 한 곳이라도 남으면 수정한 뒤에만 원고를 전달하거나 발행한다.** 이 규칙은 Codex와 Claude의 초안, 외부 윤문본, 사진 설명에도 똑같이 적용한다.
+
+- 글 전체에서 문단과 절이 끝나는 지점을 읽는다. 참고 자료와 링크 목록을 걷어 내고 실제 마지막 두 문단을 다시 읽는다. 핵심이 이미 전달됐다면 거기서 멈춘다.
+- 뒤늦게 추가한 미확인 항목, 아쉬움, 남은 불편, 예외 목록, 향후 계획은 삭제한다. 앞 문단으로 옮기거나 긍정적인 다짐으로 바꿔 남기지 않는다. 내부 검수 정보는 `evidence.md`와 `audit.md`에 기록한다.
+- 독자의 판단이나 안전을 바꾸는 조건은 해당 주장에 직접 명시한다. 검증한 범위만 서술한다. 글의 핵심인 실패와 원인, 대응은 보존한다. 성공이나 실사용 경험을 꾸며 내지 않는다.
+- 독립 검토자는 실제 마지막 문장과 그 문장을 남긴 이유를 확인한다. 표현 검사에 걸리지 않는 우회적인 뒷말도 반려한다. 사례와 판정 기준은 [편집 지침](references/editorial-voice-v2.md#end-on-the-answer)을 따른다.
+
 ## Runtime adapters
 
 This skill runs unchanged under Codex and Claude Code. Only the execution

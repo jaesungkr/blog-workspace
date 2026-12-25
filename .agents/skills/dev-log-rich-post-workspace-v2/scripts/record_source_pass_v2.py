@@ -14,6 +14,7 @@ from rich_post_v2_common import (
     ANY_DIRECTIVE_RE,
     DIRECTIVE_RE,
     article_content_sha256,
+    check_editorial_endings,
     atomic_write_json,
     review_text,
     sha256_file,
@@ -102,6 +103,7 @@ def main() -> int:
 
     review = {"passage": args.passage.strip(), "basis": args.basis.strip(),
               "finding": args.finding.strip()}
+    check_editorial_endings(article_body, "article.md body", errors)
     validate_reader_review(review, article_body, evidence, errors)
     if errors:
         for error in errors:

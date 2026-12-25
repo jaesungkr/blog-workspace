@@ -9,6 +9,8 @@ Produce the evidence-complete written post bundle. Leave the focused
 title-heading-flow pass, image creation, final validation, commit, and push to
 their owning skills.
 
+- **필수** 문단, 절, 캡션과 글 전체에서 답을 전달한 뒤에 미검증 사항이나 불편, 아쉬움, 예외, 추후 과제를 뒷말로 붙이지 않는다. 참고 자료 직전 두 문단은 따로 다시 읽는다. 한 곳이라도 발견하면 수정한다. 검수 기록은 내부에 남기고, 판단과 안전에 필요한 조건은 관련 주장 안에 명시한다. 글의 주제인 실패나 부정적인 결과는 정확히 전달한다.
+
 ## Load context
 
 1. Resolve the canonical repository as the directory three levels above this

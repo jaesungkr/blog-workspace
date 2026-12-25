@@ -34,6 +34,14 @@ verify:
   definitions and genuine criteria; do not reject `~입니다` by itself or
   require tentative endings for established facts. Check that the closing
   answers the article's question rather than repeating an earlier check;
+- **blocking author preference**. Inspect every section ending and caption,
+  then read the final two prose paragraphs before references. Reject even one
+  appended negative qualification, including a deferral disguised as a plan.
+  Check the final sentence and why it belongs in `audit.md`. Use
+  [End on the answer](editorial-voice-v2.md#end-on-the-answer) even when
+  the pattern check is silent. Preserve consequential scope at the claim and
+  genuine failure evidence in context.
+
 - the primary reader, plain identity, easiest start, and evidence boundary;
 - for a broad explainer, a locked map of the questions created by the title and
   opening, one owner section for each question, and explicit adjacent-topic

@@ -173,7 +173,7 @@
   fact, step, distinction, evidence boundary, or necessary transition, remove
   it. Do not use target word counts or sentence-length quotas as a substitute
   for this judgment.
-- Let the closing add only the next action or the hard technical limit. Do not
+- State any hard technical limit with the affected step. Do not
   restate the whole troubleshooting sequence after a summary table already
   shows it.
 - Prefer direct verbs and spoken-natural Korean.
@@ -283,7 +283,8 @@ Remove hedges such as `~라고 할 수 있다`, `~인 것으로 생각된다`, a
 
 ## Closing
 
-- Close with a concrete next action when natural.
+- **필수** 문단, 절, 캡션과 글 전체에서 답을 전달한 뒤에 미검증 사항이나 불편, 아쉬움, 예외, 추후 과제를 뒷말로 붙이지 않는다. 참고 자료 직전 두 문단은 따로 다시 읽는다. 한 곳이라도 발견하면 수정한다. 검수 기록은 내부에 남기고, 판단과 안전에 필요한 조건은 관련 주장 안에 명시한다. 글의 주제인 실패나 부정적인 결과는 정확히 전달한다.
+- End on the supported answer, observation, or a directly useful reader action.
 - A Log analysis may instead end with one or two plain personal observations.
 - A Trends post ends with relevance to Korean readers and one or two restrained
   personal observations. Only here may `~것 같다` be used sparingly.

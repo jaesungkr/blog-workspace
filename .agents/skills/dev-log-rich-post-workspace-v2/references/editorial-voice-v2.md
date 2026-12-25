@@ -419,9 +419,20 @@ the reader must make a distinct safety decision, and preserve every material
 medical, legal, financial, security, or operational warning even when the
 article is being compressed.
 
-The closing must change or settle the reader's decision. Do not repeat the
+### End on the answer
+
+본문과 캡션을 읽으며 독자가 답을 얻는 문장에 표시한다. 그 뒤에 붙인 말이 답의 정확성이나 안전에 꼭 필요한지 판단한다. 꼭 필요한 조건은 해당 결과나 행동을 설명할 때 한 번만 밝힌다. 검수자의 걱정, 확인하지 않은 환경과 남은 과제를 관성적으로 붙인 문장은 삭제한다. 소제목을 새로 붙이거나 다음 계획으로 돌려 쓰더라도 같은 기준으로 검토한다.
+
+- “실제로 iPhone을 가로로 쥐었을 때 엄지로 상점 버튼을 누르기 편한지는 아직 확인하지 못했습니다.” 같은 사족은 삭제한다. 모바일 조작감에 관한 주장을 추가하지 않는다.
+- “Mac 개발 빌드에서 구매부터 잠수까지 자동으로 테스트했습니다. 상점에서 산 진주 발사기를 장착하고 잠수하니 무기 카드에 적힌 대로 레벨 4로 시작했습니다.”에서 멈춘다. “실기기에서의 확인은 다음 과제로 남겨 뒀습니다.”를 덧붙여도 반려한다.
+- “수정 전 사진 자리에 물음표가 떴습니다.”는 다시 작업한 이유를 설명하므로 그 과정에서 다룬다. 실패가 핵심 결과인 실험도 관찰한 사실로 끝낼 수 있다.
+- 안전에 영향을 주는 금기나 적용 조건, 독자가 요청한 한계 분석은 필요한 위치에서 명확히 설명한다. 내부 메모에만 감춰서 의미를 바꾸지 않는다.
+
+자동 검사는 명백한 패턴을 찾는다. 지적된 문장을 동의어로 바꾸는 데 그치지 말고, 글 전체에서 같은 기능을 하는 문장을 직접 다시 읽는다.
+
+A decision guide should settle the reader's decision. Do not repeat the
 article outline, copy the comparison table into prose, or restate every safety
-rule. Finish with the supported judgment or a specific unresolved question.
+rule. Finish with the supported answer to the question the reader came with.
 Include a next check only when it is needed for this article's actual task.
 
 ### Results that answer the title
